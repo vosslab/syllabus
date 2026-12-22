@@ -81,29 +81,42 @@ configuration.
 
 ## Common automation
 
-### Open a local HTML file
+### Open served output
+
+Build and serve the site using the repository's normal commands. Use the HTTP URL reported by
+that server.
 
 ```javascript
 import { chromium } from "playwright";
-import path from "node:path";
-
-const html_path = path.resolve("index.html");
 
 const browser = await chromium.launch();
 const page = await browser.newPage();
 
-await page.goto(`file://${html_path}`);
+await page.goto("http://127.0.0.1:8000/");
 await browser.close();
 ```
 
 ### Take a screenshot
 
+Save the final named screenshot as WebP at quality 90, following the screenshot policy in
+`docs/REPO_STYLE.md`. Playwright's
+[screenshot API](https://playwright.dev/docs/api/class-page#page-screenshot) captures PNG or JPEG;
+pass a PNG buffer directly to [cwebp](https://developers.google.com/speed/webp/docs/cwebp) so only
+the WebP file is retained. Install the WebP command-line tools so `cwebp` is available on `PATH`.
+
 ```javascript
-await page.screenshot({
-	path: "capture.png",
+import { execFileSync } from "node:child_process";
+
+const screenshot = await page.screenshot({
+	type: "png",
 	fullPage: true,
 });
+execFileSync("cwebp", ["-quiet", "-q", "90", "-o", "capture.webp", "--", "-"], {
+	input: screenshot,
+});
 ```
+
+Inspect `capture.webp` and use that filename in documentation, reports, and artifact manifests.
 
 ### Generate a PDF
 
@@ -123,11 +136,11 @@ const value = await page.evaluate(() => {
 });
 ```
 
-### Wait for animations
+### Wait for a result
 
 ```javascript
-await page.click("#start");
-await page.waitForTimeout(500);
+await page.getByRole("button", { name: "Start" }).click();
+await page.getByText("Ready", { exact: true }).waitFor({ state: "visible" });
 ```
 
 ### Measure layout

@@ -12,6 +12,7 @@ Read this before writing a browser test. For install and run mechanics
 `PLAYWRIGHT_USAGE.md` doc where it ships. For the fast unit lane and the e2e
 folder layout, see the `PYTEST_STYLE.md` and `E2E_TESTS.md` docs, which land
 beside this one in a consumer repo's docs/ folder.
+For implementation and rendered accessibility checks, follow [WEB_STYLE.md](WEB_STYLE.md).
 
 Prefer fewer, stronger permanent browser tests. Protect intentionally stable user behavior rather
 than incidental page structure, and use `tests/_temp/` for one-time browser checks. Before plan
@@ -131,7 +132,10 @@ Assert visible behavior and app state, and signal pass or fail one way per file.
 - Run headless Chromium (`chromium.launch()` with no arguments defaults to
   headless).
 - Write screenshots to `test-results/`, which is gitignored.
-- Number per-step screenshots (`00_initial.png`, `01_after_click.png`) for
+- Save final named screenshots as WebP at quality 90 (`cwebp -q 90`). Use the buffer conversion
+  example in [PLAYWRIGHT_USAGE.md](PLAYWRIGHT_USAGE.md#take-a-screenshot); retain PNG only as a
+  transient capture intermediate when required by the tool.
+- Number per-step screenshots (`00_initial.webp`, `01_after_click.webp`) for
   walkthroughs so the sequence is readable.
 - Sweep a matrix with `browser.newContext({ viewport, colorScheme })` when you
   need desktop and mobile across light and dark.

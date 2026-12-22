@@ -1,10 +1,11 @@
 # This file is vendored. Local changes can and will be overwritten by propagation.
 
-"""Enforce a maintainable line-count limit for tracked source files."""
+"""Enforce source file line counts and Python line lengths."""
 
 # Standard Library
 import os
 import pathlib
+import warnings
 
 # PIP3 modules
 import pytest
@@ -14,6 +15,8 @@ import file_utils
 
 
 LINE_LIMIT = 1000
+PYTHON_LINE_LENGTH_LIMIT = 120
+WARNING_MINIMUM = 900
 OVERRIDE_LIST = "tests/source_file_line_limit_overrides.txt"
 
 # Authored code, templates, queries, and documentation. Generic text/data,
@@ -69,8 +72,11 @@ EXCLUDED_MARKDOWN_TREES = frozenset({
 })
 
 REPORT_NAME = file_utils.report_name(__file__)
+WARNING_REPORT_NAME = REPORT_NAME.replace(".txt", "_warnings.txt")
 HEADER = "Source file line-limit violations:"
+WARNING_HEADER = "Source files approaching the line limit:"
 VIOLATIONS_BY_FILE: dict[str, list[str]] = {}
+WARNINGS_BY_FILE: dict[str, list[str]] = {}
 
 
 #============================================
@@ -189,25 +195,73 @@ def violations_for_line_count(rel: str, line_count: int) -> list[str]:
 	"""
 	if line_count < LINE_LIMIT:
 		return []
-	message = f"{rel}: {line_count} lines"
+	message = (
+		f"{rel}: {line_count} lines. Split this file into cohesive modules by responsibility; "
+		"trimming to 999 lines defers the problem to the next edit."
+	)
+	return [message]
+
+
+#============================================
+def is_rotation_managed(rel: str) -> bool:
+	"""Return whether the changelog rotation policy manages this Markdown file."""
+	path = pathlib.PurePosixPath(rel)
+	if not path.parts or path.parts[0] != "docs":
+		return False
+	name = path.name
+	return name == "CHANGELOG.md" or (name.startswith("CHANGELOG-") and name.endswith(".md"))
+
+
+#============================================
+def warnings_for_line_count(rel: str, line_count: int) -> list[str]:
+	"""Return one advisory for a source file in the 900-999 line band."""
+	if line_count < WARNING_MINIMUM or line_count >= LINE_LIMIT or is_rotation_managed(rel):
+		return []
+	remaining = LINE_LIMIT - line_count
+	message = (
+		f"{rel}: {line_count} lines, within {remaining} of the {LINE_LIMIT}-line limit. "
+		"Plan a cohesive split now."
+	)
 	return [message]
 
 
 #============================================
 def check_file(rel: str) -> list[str]:
 	"""
-	Check one source file against the exclusive line limit.
+	Check one source file for line-count and Python line-length violations.
 
 	Args:
 		rel: Repo-relative POSIX path to check.
 
 	Returns:
-		list[str]: One formatted violation when the file is too long, otherwise empty.
+		list[str]: Formatted violations for the file and its overlong lines.
 	"""
 	abs_path = os.path.join(file_utils.get_repo_root(), rel)
-	line_count = count_file_lines(abs_path)
-	violations = violations_for_line_count(rel, line_count)
+	is_python = rel.lower().endswith(".py")
+	line_count = 0
+	violations = []
+	with open(abs_path, "rb") as handle:
+		for line_count, raw_line in enumerate(handle, start=1):
+			if not is_python:
+				continue
+			line = raw_line.removesuffix(b"\n").removesuffix(b"\r")
+			length = len(line.decode("utf-8", errors="surrogateescape"))
+			if length > PYTHON_LINE_LENGTH_LIMIT:
+				violations.append(
+					f"{rel}:{line_count}: {length} characters (limit {PYTHON_LINE_LENGTH_LIMIT}). "
+					"Wrap this line at logical boundaries."
+				)
+	violations += violations_for_line_count(rel, line_count)
 	return violations
+
+
+#============================================
+def check_file_warning(rel: str) -> list[str]:
+	"""Check one source file for a non-blocking near-limit advisory."""
+	abs_path = os.path.join(file_utils.get_repo_root(), rel)
+	line_count = count_file_lines(abs_path)
+	advisories = warnings_for_line_count(rel, line_count)
+	return advisories
 
 
 #============================================
@@ -217,9 +271,14 @@ def collect_report() -> None:
 	file_utils.clear_stale_reports()
 	VIOLATIONS_BY_FILE.clear()
 	VIOLATIONS_BY_FILE.update(file_utils.collect_file_violations(FILES, check_file))
+	WARNINGS_BY_FILE.clear()
+	WARNINGS_BY_FILE.update(file_utils.collect_file_violations(FILES, check_file_warning))
 	lines = file_utils.format_violation_report(HEADER, VIOLATIONS_BY_FILE)
 	if lines:
 		file_utils.write_report_lines(REPORT_NAME, lines)
+	warning_lines = file_utils.format_violation_report(WARNING_HEADER, WARNINGS_BY_FILE)
+	if warning_lines:
+		file_utils.write_report_lines(WARNING_REPORT_NAME, warning_lines)
 
 
 #============================================
@@ -232,6 +291,37 @@ def test_source_file_line_limit_boundary(line_count: int, should_fail: bool) -> 
 	"""Pin the requested exclusive boundary: 999 passes and 1000 fails."""
 	violations = violations_for_line_count("sample.py", line_count)
 	assert bool(violations) is should_fail
+
+
+#============================================
+def test_python_source_line_length(tmp_path: pathlib.Path, monkeypatch: pytest.MonkeyPatch) -> None:
+	"""Count literal newline escapes and exclude CRLF from the measured length."""
+	monkeypatch.setattr(file_utils, "get_repo_root", lambda: str(tmp_path))
+	line = b'"' + b"text\\n" * 19 + b'abcd"'
+	(tmp_path / "fixture.py").write_bytes(line + b"\r\n" + b" " + line)
+	violations = check_file("fixture.py")
+	assert len(violations) == 1
+	assert violations[0].startswith("fixture.py:2: 121 characters")
+
+
+#============================================
+@pytest.mark.parametrize(
+	("line_count", "should_warn"),
+	((899, False), (900, True), (999, True)),
+	ids=("899-lines-silent", "900-lines-warns", "999-lines-warns"),
+)
+def test_source_file_line_limit_warning_boundary(
+	line_count: int, should_warn: bool,
+) -> None:
+	"""Warn only within the non-blocking 900-999 line band."""
+	advisories = warnings_for_line_count("sample.py", line_count)
+	assert bool(advisories) is should_warn
+
+
+#============================================
+def test_source_file_line_limit_warning_exempts_rotated_changelog() -> None:
+	"""Leave rotation-managed changelog files out of the advisory band."""
+	assert not warnings_for_line_count("docs/CHANGELOG-2026-08a.md", 950)
 
 
 #============================================
@@ -284,8 +374,10 @@ def test_source_file_line_limit_document_tree_selection(
 #============================================
 @pytest.mark.parametrize("path", FILES, ids=file_utils.rel_id)
 def test_source_file_line_limit(path: str) -> None:
-	"""Fail when a tracked authored source file contains 1000 or more lines."""
+	"""Fail when a tracked source file exceeds its line count or Python line length."""
 	rel = file_utils.rel_to_root(path)
 	assert rel not in VIOLATIONS_BY_FILE, file_utils.format_violation_assert_message(
 		rel, VIOLATIONS_BY_FILE.get(rel, []), REPORT_NAME
 	)
+	if rel in WARNINGS_BY_FILE:
+		warnings.warn(WARNINGS_BY_FILE[rel][0], UserWarning)

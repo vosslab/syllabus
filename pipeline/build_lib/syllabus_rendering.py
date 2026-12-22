@@ -10,11 +10,13 @@ import pathlib
 import zipfile
 import subprocess
 import importlib.util
+import urllib.parse
 
 # PIP3 modules
 import docx
 import pypdf
 import markdown
+import PIL.Image
 import docx.enum.table
 import docx.enum.text
 import docx.oxml
@@ -29,6 +31,11 @@ import build_lib.table_layouts
 
 # Generated public artifacts are documents, never executable server-side content (ASVS 5.3.1).
 MANAGED_DOWNLOAD_SUFFIXES = {".docx", ".pdf"}
+PDF_SIZE_LIMIT_BYTES = 1_048_576
+PDF_IMAGE_WIDTHS = {
+	"ai_forklift.png": 1300,
+	"neil_profile_pastel_white_2026.png": 700,
+}
 
 
 #============================================
@@ -459,6 +466,7 @@ def run_markdown_html(
 		output_format="html5",
 	)
 	body_html = converter.convert(markdown_text)
+	body_html = downsample_pdf_images(body_html, manifest, html_path.parent)
 	expected_table_count = build_lib.syllabus_content.count_markdown_tables(markdown_text)
 	rendered_table_count = body_html.count("<table")
 	if rendered_table_count != expected_table_count:
@@ -508,6 +516,61 @@ def run_markdown_html(
 
 
 #============================================
+def downsample_pdf_images(
+	body_html: str,
+	manifest: build_lib.syllabus_model.SyllabusManifest,
+	temporary_dir: pathlib.Path,
+) -> str:
+	"""Use compact PDF-only copies of the recurring large syllabus illustrations."""
+	image_tag_pattern = re.compile(r'(<img\b[^>]*\bsrc=")([^"]+)(")')
+	image_output_dir = temporary_dir / "pdf_images"
+	image_output_dir.mkdir(parents=True, exist_ok=True)
+	docs_root = manifest.docs_root.resolve()
+
+	def replace_image_source(match: re.Match[str]) -> str:
+		image_url = match.group(2)
+		parsed_url = urllib.parse.urlsplit(image_url)
+		if parsed_url.scheme or parsed_url.netloc or parsed_url.query or parsed_url.fragment:
+			return match.group(0)
+		image_relative_path = pathlib.Path(urllib.parse.unquote(parsed_url.path))
+		if image_relative_path.is_absolute():
+			return match.group(0)
+		# Keep every source and temporary PDF asset inside the documented local render path.
+		image_source_path = (manifest.path.parent / image_relative_path).resolve()
+		if not image_source_path.is_relative_to(docs_root):
+			return match.group(0)
+		image_name = image_source_path.name
+		if image_name not in PDF_IMAGE_WIDTHS:
+			return match.group(0)
+
+		image_output_path = image_output_dir / f"{image_source_path.stem}_pdf.jpg"
+		with PIL.Image.open(image_source_path) as source_image:
+			resized_image = source_image.convert("RGB")
+			if resized_image.width > PDF_IMAGE_WIDTHS[image_name]:
+				resized_height = round(
+					resized_image.height * PDF_IMAGE_WIDTHS[image_name] / resized_image.width
+				)
+				resized_image = resized_image.resize(
+					(PDF_IMAGE_WIDTHS[image_name], resized_height),
+					PIL.Image.Resampling.LANCZOS,
+				)
+			resized_image.save(
+				image_output_path,
+				format="JPEG",
+				quality=88,
+				optimize=True,
+				progressive=True,
+				subsampling=0,
+			)
+		compact_image_url = image_output_path.as_uri()
+		rewritten_tag = f"{match.group(1)}{compact_image_url}{match.group(3)}"
+		return rewritten_tag
+
+	body_html = image_tag_pattern.sub(replace_image_source, body_html)
+	return body_html
+
+
+#============================================
 def run_weasyprint_pdf(
 	html_path: pathlib.Path,
 	pdf_path: pathlib.Path,
@@ -534,6 +597,12 @@ def verify_pdf_output(
 	manifest: build_lib.syllabus_model.SyllabusManifest,
 ) -> None:
 	"""Require a usable PDF and report non-blocking accessibility findings."""
+	pdf_size = pdf_path.stat().st_size
+	if pdf_size >= PDF_SIZE_LIMIT_BYTES:
+		raise RuntimeError(
+			f"{pdf_path}: PDF is {pdf_size:,} bytes; complete syllabus PDFs must be under 1 MiB. "
+			"Reduce the size of embedded images or other PDF resources."
+		)
 	# ASVS 1.2.5: invoke fixed local tools with a validated generated artifact path.
 	metadata = subprocess.run(
 		["pdfinfo", str(pdf_path)],
@@ -663,6 +732,7 @@ def build_one_syllabus(
 	pdf_path = downloads_dir / f"{manifest.download_basename}.pdf"
 	run_weasyprint_pdf(html_path, pdf_path)
 	verify_pdf_output(pdf_path, manifest)
-	print(f"Built {docx_path.name} and {pdf_path.name}")
+	pdf_size_kib = pdf_path.stat().st_size / 1024
+	print(f"Built {docx_path.name} and {pdf_path.name} ({pdf_size_kib:.0f} KiB)")
 	outputs = (docx_path, pdf_path)
 	return outputs

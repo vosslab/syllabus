@@ -138,6 +138,8 @@ history. Those belong in the appropriate technical documentation or changelog.
   for 110 total points.
 - I want syllabus assignment pages to state concrete deliverables, expectations, and evaluation
   criteria while remaining enthusiastic about learning. Avoid promotional or explanatory fluff.
+- I use assignment names deliberately. Preserve names such as Shark Tank Assignment instead of
+  replacing them with generic descriptions of the activity.
 - Keep assignment-specific directions and links platform-neutral unless I explicitly confirm where
   I will post them.
 - Use "assignments," not "homework," in college course materials. Students do not necessarily

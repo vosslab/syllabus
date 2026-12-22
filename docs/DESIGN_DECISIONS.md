@@ -227,6 +227,22 @@ width. No renderer infers presentation from surrounding table text.
 `site_docs/fall_2026/shared/fragments/INSTRUCTOR_CONTACT_DETAILS.md`, and
 `pipeline/pandoc_filters/docx_image_layout.lua` plus the website/PDF stylesheets.
 
+### Keep complete course PDFs under 1 MiB
+
+**Decision.** Generate temporary, downsampled JPEG copies of the recurring instructor portrait and
+forklift illustration for PDF rendering only. Require every complete course PDF to remain below
+1 MiB.
+
+**Why.** The original PNGs each exceed 3 MiB, and WeasyPrint embeds their source pixel data even
+when CSS displays them smaller. PDF-sized copies preserve the full-resolution website and DOCX
+images while keeping student downloads small.
+
+**Consequence.** The PDF renderer owns the two image-size profiles and checks the finished PDF
+against the stated limit. If another image or font pushes an export to 1 MiB, reduce the embedded
+resource before publishing.
+
+**Owner.** `pipeline/build_lib/syllabus_rendering.py` and `docs/FILE_FORMATS.md`.
+
 ### Refresh online calendars through one command
 
 **Decision.** Use `launchers/sync_calendars.py` as the local command and

@@ -25,7 +25,9 @@ AI agents frequently get these wrong. Read the full sections below for details.
 
 ## Python version
 
-* I like using one of the latest versions of python, but not the latest, of python3, currently **3.12** on macOS; 3.13 on debian13, etc. Prefer using the system python, venv only as a last resort.
+* Prefer the latest Python release, following [REPO_STYLE.md](REPO_STYLE.md). Use the
+  repository-configured interpreter for commands until its environment is updated. Prefer the
+  system Python; use a venv only as a last resort.
 * In this repo, run python commands through the bootstrap pattern:
 * `source source_me.sh && python ...`
 
@@ -41,6 +43,13 @@ AI agents frequently get these wrong. Read the full sections below for details.
 * I disagree with PEP 8 requirement of spaces. Using spaces causes a lot more deleting and formatting work.
 * I use tabs exclusively.
 * Tabs provide flexibility, because I can change the tab size to 2, 3, 4, or 8 spaces depending on the complexity of the code.
+
+## LINE LENGTH
+
+- Prefer lines under 100 characters.
+- `tests/test_source_file_line_limit.py` rejects tracked Python lines over 120 characters and
+  reports the path, line number, and measured length. Wrap expressions at logical boundaries
+  and lay out multiline fixtures across source lines.
 
 ## CODE STRUCTURE
 
@@ -232,7 +241,6 @@ export PYTHONDONTWRITEBYTECODE=1
 ```
 
 * Use Google style documentation style for functions. https://github.com/google/styleguide
-* I prefer to keep line lengths less than 100 characters
 * Comments should be on a line of their own before the code they are commenting
 * No emoji or special characters in comments, only ascii characters
 
@@ -310,6 +318,7 @@ If you add a new third-party import, add the package to the appropriate requirem
 ### ARGPARSE MINIMALISM
 
 Be conservative. Only add arguments users frequently need to change between runs.
+Apply the **Keep configuration simple** principle in [REPO_STYLE.md](REPO_STYLE.md).
 
 **Good candidates:**
 - Input/output file paths
@@ -378,7 +387,8 @@ def parse_args():
 * YAML favorite, readable, editable
 * CSV spreadsheet input/output
 * JSON good for large, wordy data
-* PNG images, graphics, figures, pixel data
+* WebP at quality 90 for final named screenshots; see [REPO_STYLE.md](REPO_STYLE.md#screenshot-format).
+* Choose other image and scientific pixel-data formats for the artifact's requirements.
 
 ## AVAILABLE MODULES
 

@@ -299,6 +299,11 @@ retain their student-facing wording. PDF footers use running strings and page co
 footers use standard Word fields. Both place course and term information on the left, the current
 student-facing section heading in the center, and `Page X of Y` on the right.
 
+Every complete syllabus PDF must be smaller than 1 MiB. The PDF renderer downscales the shared
+forklift illustration and instructor portrait to print-appropriate widths and encodes temporary
+JPEG copies. The website and DOCX keep the full-resolution source images. A PDF at or above 1 MiB
+fails the build with its measured byte size so its embedded resources can be reduced.
+
 The builder verifies that all expected files exist before publishing them and removes obsolete
 managed downloads. `--archive` packages the current generated documents as ZIP files under
 `output/archive/`; it does not create a historical Markdown source tree.

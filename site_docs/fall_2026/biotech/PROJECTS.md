@@ -1,39 +1,39 @@
 # Biotechnology company projects
 
-These projects are the centerpiece of the course. You will turn biotechnology knowledge into a
-hypothetical company twice: first by developing and pitching your own proposal, then by joining a
-team to build one proposal into a deeper scientific presentation and business plan. The challenge
-is to make an ambitious idea scientifically specific, plausible, and worth pursuing.
+The company project is the centerpiece of the course. First, you will develop your own
+biotechnology proposal for a hypothetical company and present it in the Shark Tank Assignment.
+Then you will join a team to develop one proposal into a scientific presentation and business
+plan. Your idea should be ambitious, scientifically specific, plausible, and worth pursuing.
 
-Follow the directions and links provided for each project component for its deadline, submission
-method, format limits, and any required forms or detailed rubric. The expectations on this page
-remain the same throughout the project.
+The directions and links for each assignment give its deadline, submission method, format limits,
+and any required form or rubric. The expectations on this page apply throughout the project.
 
 ## Project feedback sequence
 
-Feedback is built into the dated project sequence. Initial feedback on the three proposed ideas is
-provided before the project-response and project-selection steps. Evaluation of the individual
-pitch informs the later group-company work. The [course schedule](SCHEDULE.md) identifies the dated
-steps where students receive, respond to, and apply project feedback.
+I will give you feedback on your three proposed ideas before you choose one. Your instructor and
+classmates evaluate the Shark Tank Assignment separately. Use that evaluation as your group develops
+the proposal into a company. The [course schedule](SCHEDULE.md) shows when you receive, respond to,
+and use the feedback.
 
 ## Individual company project
 
-Your individual project is worth 88 points. It moves from several possible ideas to one supported
-proposal and a recruitment pitch. Your goal is to convince classmates that the problem matters,
-the biotechnology can work, and the company is worth developing during the group project.
+The individual company project is worth 88 points. You will move from several possible ideas to
+one supported proposal, then present it in the Shark Tank Assignment. Convince your classmates that
+the problem matters, the biotechnology can work, and the company is worth developing in the group
+project.
 
 ### Required work and points
 
 | Required work | What is expected | Points |
 | --- | --- | ---: |
-| Submit three project ideas on time | Three distinct modern-biotechnology products addressing specific problems | 2 |
+| Three Project Ideas | Propose three distinct modern-biotechnology products that address specific problems | 2 |
 | Instructor evaluation of the ideas | Scientific fit, practicality, specificity, market need, and competition | 10 |
-| Complete the selected-idea form | Choose one proposal and respond to the initial feedback | 2 |
-| Write the executive summary | Present the problem, product, science, market, competition, and milestones | 25 |
-| Complete the milestones and competition form | Identify development steps and compare direct and indirect alternatives | 2 |
-| Give the company pitch | Explain and defend the proposal in a clear, visual, persuasive presentation | 20 |
-| Complete the peer-evaluation forms | Give useful evaluations of your classmates' pitches | 2 |
-| Receive the peer pitch score | Classmates evaluate the proposal and presentation | 25 |
+| One Great Idea Form | Choose one proposal and respond to the initial feedback | 2 |
+| Executive Summary | Present the problem, product, science, market, competition, and milestones | 25 |
+| Milestones and Competition Form | Identify development steps and compare direct and indirect alternatives | 2 |
+| Shark Tank Assignment | Explain and defend the proposal in a clear, visual, persuasive presentation | 20 |
+| Shark Tank Assignment peer-evaluation forms | Give useful evaluations of your classmates' presentations | 2 |
+| Shark Tank Assignment peer grade | Classmates evaluate the proposal and presentation | 25 |
 | **Total** |  | **88** |
 
 ### Project idea requirements
@@ -76,13 +76,12 @@ specific language, accurate science, readable formatting, and genuine belief in 
 matter. Follow the shared
 [academic-integrity policy](../shared/policies/ACADEMIC_INTEGRITY.md) when using AI or other help.
 
-### Company pitch requirements
+### Shark Tank Assignment
 
-Each Shark Tank pitch lasts four minutes. Slides are due six hours before class, as shown in the
-[course schedule](SCHEDULE.md).
+Your Shark Tank Assignment is a four-minute company pitch. Slides are due six hours before class,
+as shown in the [course schedule](SCHEDULE.md).
 
-The pitch recruits classmates to the group project; it is not a compressed technical lecture. It
-must:
+The pitch should recruit classmates to the group project. It must:
 
 - identify you, the company, and the proposed product;
 - establish the problem before presenting the product as the solution;
@@ -93,14 +92,14 @@ must:
 - use your own spoken words instead of reading the slides; and
 - prepare you to answer questions about the proposal.
 
-The instructor and your classmates score the pitch separately. Strong work combines scientific
-depth with clarity and visible enthusiasm: make the audience understand both how the idea works and
-why you care about it.
+Your instructor and classmates score the Shark Tank Assignment separately. A strong presentation
+combines scientific depth, a clear story, and visible enthusiasm. Help the audience understand how
+the idea works and why you care about it.
 
 ## Group company project
 
 The group project is worth 91 points. Your team selects one company from the individual proposals
-and may revise its name, product, market, or scientific strategy. The group version must go beyond
+and may revise its name, product, market, or scientific strategy. Develop the group proposal beyond
 the original pitch by adding scientific depth, evidence, milestones, management, and investment
 logic.
 
@@ -108,19 +107,18 @@ logic.
 
 | Required work | What is expected | Points |
 | --- | --- | ---: |
-| Complete the group vision report | Define the shared company, product, problem, scientific direction, and member contributions | 2 |
-| Give the group presentation | Present an integrated scientific and commercial case | 25 |
-| Complete the presentation peer-evaluation form | Evaluate the other groups' presentations | 2 |
-| Receive the peer presentation score | Classmates evaluate the group's proposal and presentation | 25 |
-| Complete the contribution form | Document how each member supported the shared work | 2 |
-| Receive the contribution peer score | Teammates evaluate each member's contribution | 10 |
-| Submit the complete business plan | Combine the scientific, market, management, and investment case | 25 |
+| Company Vision Report (Form) | Define the shared company, product, problem, scientific direction, and member contributions | 2 |
+| Group Presentation | Present an integrated scientific and commercial case | 25 |
+| Group Presentation Peer-Evaluation Form | Evaluate the other groups' presentations | 2 |
+| Group Presentation peer grade | Classmates evaluate the group's proposal and presentation | 25 |
+| Member Contribution Form | Document how each member supported the shared work | 2 |
+| Contribution peer score | Teammates evaluate each member's contribution | 10 |
+| Business Plan | Combine the scientific, market, management, and investment case | 25 |
 | **Total** |  | **91** |
 
 ### Teamwork requirements
 
-The presentation and business plan are shared products, not separate pieces placed beside one
-another at the end. Your team is expected to:
+Build the presentation and business plan together. Your team is expected to:
 
 - begin both products early and keep them in shared documents;
 - agree on the company's terminology, evidence, visual style, and strategy;
@@ -131,7 +129,7 @@ another at the end. Your team is expected to:
 
 Peer contribution scores reflect the quality and reliability of each person's work, including
 research, writing, review, coordination, problem solving, and support for the team. A name on the
-final submission is not evidence of an equal contribution.
+final submission does not show how much each person contributed.
 
 ### Group presentation requirements
 

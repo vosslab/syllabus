@@ -1,3 +1,31 @@
+## 2026-12-22
+
+### Behavior or Interface Changes
+
+- Restored the named Shark Tank Assignment across the BIOL 480 point plan and project directions.
+  Reworked surrounding passages into direct student instructions without changing the rubric,
+  points, or deliverables.
+
+### Fixes and Maintenance
+
+- The syllabus renderer now downsamples the instructor portrait and AI forklift illustration for
+  PDF output while leaving website and DOCX source images at full resolution.
+- Recorded the Banner facts for Spring 2027 BCHM 355/455, BCHM 356/456, and BIOL 301-20A/B in an
+  internal rollover plan. Fall 2026 remains the only live term until archival and site selection
+  behavior are defined and implemented.
+- Synchronized shared style guides, tests, and repository support files from the starter template.
+
+### Decisions and Failures
+
+- Set the complete-syllabus PDF size contract to less than 1 MiB. Oversized output fails with its
+  measured byte size so the embedded resources can be corrected.
+
+### Developer Tests and Notes
+
+- The HTML and WeasyPrint path rendered the three complete PDFs at 860,343, 915,737, and 882,716
+  bytes; all passed PDF verification. The full document build stopped before rendering because
+  Pandoc is not installed. Automated tests were not run.
+
 ## 2026-10-14
 
 ### Fixes and Maintenance

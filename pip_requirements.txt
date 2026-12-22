@@ -4,5 +4,6 @@ mkdocs-material  # Material theme for MkDocs
 Markdown  # shared MkDocs-compatible parser for print HTML
 python-docx  # accessible DOCX post-processing and reference document generation
 pypdf  # PDF metadata and bookmark verification
+Pillow  # downsample large illustrations for compact PDF exports
 PyYAML  # syllabus manifest parsing
 weasyprint  # lightweight tagged PDF rendering from semantic HTML and print CSS
