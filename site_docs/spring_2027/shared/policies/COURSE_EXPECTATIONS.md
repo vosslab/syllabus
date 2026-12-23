@@ -6,8 +6,9 @@
   three times a week for announcements and course materials.
 - Plan on about 3 hours of coursework and studying for each credit hour. Review lecture notes
   regularly and work through problems with classmates outside class.
-- Turn in assignments on time. Late work requires a valid reason. If a deadline is going to
-  be a problem, [contact me right away](ASSESSMENT.md#make-up-work-and-extensions).
+- Check each assignment's instructions for the required format, where to submit the work
+  and whether to submit individually or as a group.
+- Turn in assignments on time. Contact me promptly if a deadline or exam is a problem.
 - Bring questions to office hours or email me. A good place to start is the first step in a
   problem that stopped making sense.
 
@@ -23,6 +24,8 @@ course goals.
 [Instructor information](../INSTRUCTOR_INFORMATION.md) lists my usual response times.
 
 ## Feedback timing
+
+The time I need to grade work by hand varies by assignment.
 
 Automatically graded assignments show scores on the platform after each submission. I transfer
 scores from outside Blackboard to the official gradebook at midterm and at the end of the semester.

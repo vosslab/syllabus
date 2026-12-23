@@ -2,15 +2,20 @@
 
 ## Course point plan
 
-Spring 2027 points and due dates are pending. The lab and lecture have separate grades. I am
-still confirming whether those grades can be combined when doing so would benefit a student.
-The Major Extra Credit assignment applies to the lecture only.
+Daily Preparation is worth 5 points per lab. Other point values and due dates are pending.
+
+**BIOL 301 lab has no extra credit.** Students taking both sections can earn extra credit
+in lecture only.
+
+--8<-- "spring_2027/shared/fragments/BIOL_301_GRADES.md"
 
 ## Preparation, worksheets and assessments
 
 **Daily Preparation (notebook check).** Students review the lab manual, prepare their
 notebooks before lab and bring them for the notebook check. During lab, they record their
-measurements and observations for the worksheets and reports.
+measurements and observations for the worksheets and reports. See
+[Lab attendance and preparation](COURSE_DETAILS.md#lab-attendance-and-preparation)
+for how missed labs affect the score.
 
 **Worksheets.** The worksheets are the Solutions Worksheet, Pipet Worksheet, Electrophoresis
 Worksheet, Culturing Worksheet and Bioinformatics Worksheet. Students support their

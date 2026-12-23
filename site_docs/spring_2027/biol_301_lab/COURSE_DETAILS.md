@@ -24,6 +24,9 @@ during lab. Those records are the basis for the
 [worksheets, presentations and reports](ASSIGNMENTS_AND_GRADING.md). The lecture section,
 BIOL 301-20A, meets separately.
 
+I don't expect a dedicated teaching assistant for this lab. A graduate assistant may
+help occasionally. Please contact me directly with lab questions.
+
 ## Catalog description
 
 Biological principles relating to cellular and subcellular levels of organization. Topics

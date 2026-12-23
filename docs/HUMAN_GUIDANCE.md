@@ -24,6 +24,19 @@ history. Those belong in the appropriate technical documentation or changelog.
 - Give each course landing page a clear, clickable table of contents so students can find what
   they need quickly.
 - I want numbered headings in the Spring 2027 syllabi.
+- BIOL 301 is undergraduate only. I message students with separate and combined grades,
+  each option's credit-weighted GPA and a reply deadline. Students can choose either option.
+  I recommend the higher GPA and use it if they don't reply by the deadline.
+- BCHM 355/455 and BCHM 356/456 are separate courses. I cannot combine their grades.
+- Only BCHM 355 students get 1 bonus point on every quiz. I curve exam scores separately
+  for BCHM 355 and BCHM 455.
+- BCHM 455 students often get a harder assignment or version of an assignment. BCHM 355
+  students can complete the graduate assignment for bonus points.
+- BCHM 356/456 has no teaching assistant. Students set up their own labs and make their
+  own buffers. Sometimes we finish one lab and prepare for the next on the same day.
+- After a few planned labs, BCHM 356/456 students pursue their own interests. Enrollment
+  varies by semester. I expect graduate students to work more independently and mentor
+  undergraduates in mixed classes.
 - For future Fall course URLs, use `genetics` for BIOL 351/451 and `biostats` for BIOL 318/418.
   I teach the Genetics lecture only. Either `480` or `480tech` works for BIOL 480.
 - Treat source page filenames as the concise instructor titles used for generated-document
@@ -135,7 +148,19 @@ history. Those belong in the appropriate technical documentation or changelog.
 - For Spring 2027, I plan to try my experimental Peptidyle Learning Engine (PLE) for assignments.
   Blackboard Ultra assignments are my fallback. Leave LibreTexts ADAPT out of the Spring courses.
 - All my Spring 2027 classes meet in person. I use Zoom only for office hours.
+- I won't know Spring 2027 office hours until the semester starts.
+- Use the BCHM 356/456 lab absence policy for BIOL 301 lab as well.
+- Avoid a shared extension policy. I want students to finish overdue lab work and keep
+  to the BIOL 301 writing schedule without skipping any steps. I set the deadlines.
+- [Paper Snapshot](https://vosslab.github.io/research-paper-analyzer/) sets the W2
+  article selection requirements for BIOL 301 lecture.
 - In Spring 2027, all my quizzes and exams will be face-to-face again.
+- Grade lecture attendance only, with 1 point per week. Students must attend at least
+  two-thirds of lecture days to pass. BIOL 301 counts Tuesday and Thursday as half a point
+  each, with both Thursday periods counted together. BCHM counts Thursday as 1 point.
+- Plan for three exams and about five group quizzes in each Spring 2027 lecture.
+  Start with 100 points per exam and 20 per quiz. Back-to-back quizzes usually count
+  for 20 and then 10 points. The number of assignment problems varies.
 - I spend about the first hour of each course reviewing the syllabus, shared course policies, and
   student resources. Use that review and students' confirmation of awareness for the department
   acknowledgment item; do not turn it into a contract or platform-dependent graded activity.
@@ -170,6 +195,9 @@ history. Those belong in the appropriate technical documentation or changelog.
   remote/video-conference discussion. Share the criticism, scoring, and no-make-up wording between
   the two modes that award marks.
 - When a course selects no discussion, omit the Discussion marks content and page entirely.
+- BIOL 301 lab has no extra credit. Students taking both sections can earn it in lecture only.
+- Reuse the four extra-credit Google Forms each semester. The final deadline is midnight on
+  the Monday after the Friday of finals week.
 - Keep the complete extra-credit guide and approved science-movie list in this repository instead
   of making students depend on Google Docs.
 - Keep the approved science-movie list in a global website-only location outside the active term.
@@ -183,6 +211,7 @@ history. Those belong in the appropriate technical documentation or changelog.
 
 - Keep a blank "Your points" column in course point plans so students can calculate their own
   grades.
+- Use short notation in points tables, such as Exams (3x100) and Group Quizzes (5x20).
 - Make the Total row in a course point plan visually prominent like the table header because it is
   a sum.
 - Use Roosevelt University's green palette for the main website and favicon because Roosevelt is

@@ -73,7 +73,7 @@ LAB_FRAGMENT_PATHS = {
 
 COURSE_POINT_PLAN_KEYS = frozenset(("assessment", "points"))
 COURSE_POINT_PLAN_LABEL_PATTERN = re.compile(
-	r"[A-Za-z0-9][A-Za-z0-9 &'()+,./:-]{0,99}"
+	r"[A-Za-z0-9][A-Za-z0-9 &'()+,./:\u00bd-]{0,99}"
 )
 MAX_COURSE_POINT_PLAN_ENTRIES = 100
 MAX_COURSE_POINT_VALUE = 1_000_000
@@ -395,7 +395,7 @@ def resolve_course_point_plan(
 			or COURSE_POINT_PLAN_LABEL_PATTERN.fullmatch(assessment) is None
 		):
 			raise ValueError(
-				f"{manifest_path}: {entry_label} assessment must be 1-100 plain ASCII characters"
+				f"{manifest_path}: {entry_label} assessment must be a plain label of 1-100 allowed characters"
 			)
 		if assessment in seen_assessments:
 			raise ValueError(f"{manifest_path}: duplicate point-plan assessment: {assessment}")

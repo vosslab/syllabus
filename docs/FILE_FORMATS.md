@@ -61,7 +61,10 @@ lowercase slug, such as `https://biologyproblems.org/biochemistry/`.
 
 Fall 2026 assessment names and points are preserved in frozen [points fragments](#synchronized-points-and-dates).
 The optional older `course_point_plan` field and its coursework marker are unused in Fall.
-Spring has no registered course points worksheets yet; preserve its preliminary course Markdown.
+The two Spring lecture manifests use `course_point_plan` for draft points. The coursework
+marker `<!-- course point plan from syllabus.yml -->` renders totals and percentage shares.
+When the Google Sheets points tables are registered, replace these draft entries and markers
+with the synchronized tables.
 
 `assessments` is a non-empty ordered list containing one or more of `assignments`,
 `group_quizzes`, `f2f_exams`, and `online_exams`, with no duplicates. The model maps every key to

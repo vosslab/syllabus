@@ -16,9 +16,10 @@ dates.
 
 ## Preliminary lab sequence
 
-Meeting-by-meeting topics and assignment deadlines are still being confirmed. The outline follows
-the earlier course sequence. The four Lactalbumin sessions follow one protein through isolation and
-analysis.
+The list below shows an earlier semester's sequence. After the first few planned labs,
+student interests help determine which experiments we do. Some Fridays include both the
+end of one experiment and preparation for the next. Spring dates for specific activities
+and assignment deadlines are still pending.
 
 1. Dilutions Lecture
 2. Pipetting techniques (lab check-in)

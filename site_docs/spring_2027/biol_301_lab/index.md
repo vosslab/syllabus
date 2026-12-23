@@ -26,7 +26,7 @@ deadlines and which activity goes with each lab date.
   <span class="course-page-links__description">Tuesday lab dates and the proposed order of
   activities.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  <span class="course-page-links__description">Grading, attendance, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">University dates</span>
   <span class="course-page-links__description">Registration, holidays and withdrawal

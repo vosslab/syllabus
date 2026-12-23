@@ -14,7 +14,7 @@ dates, and assignment deadlines.
 
 - [<span class="course-page-links__title">Course information</span>
   <span class="course-page-links__description">Class meetings and the
-  Campbell Biology textbook.</span>](COURSE_DETAILS.md)
+  free OpenStax Biology 2e textbook.</span>](COURSE_DETAILS.md)
 - [<span class="course-page-links__title">Instructor information</span>
   <span class="course-page-links__description">Office hours and ways to reach me.</span>](../shared/INSTRUCTOR_INFORMATION.md)
 - [<span class="course-page-links__title">Learning Objectives, Outcomes, and Goals</span>
@@ -24,10 +24,10 @@ dates, and assignment deadlines.
   <span class="course-page-links__description">Exams, quizzes, assignments and the six CREATE
   Writing Assignment steps.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Lecture dates, planned topics and Campbell Biology
-  chapters.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Lecture dates, topics and links to OpenStax
+  Biology 2e readings.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  <span class="course-page-links__description">Grading, attendance, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">University dates</span>
   <span class="course-page-links__description">Registration, holidays and withdrawal

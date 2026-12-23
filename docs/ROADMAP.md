@@ -6,15 +6,13 @@ future rollovers.
 
 ## Spring 2027 rollover
 
-- Confirm and register the Spring points and schedule worksheet IDs. Keep course Markdown
-  preliminary until the sources and values are confirmed.
+- Replace the preliminary lecture point plans in the two Spring lecture manifests with
+  data from the instructor's Google Sheets when available. Register Spring points and
+  schedule worksheet IDs.
 - Confirm course point plans, assessment credit and sequence, quiz and exam dates, and
   assignment deadlines.
-- BIOL 301 lecture and lab have separate grades. Confirm whether they can be combined when
-  doing so would benefit a student.
-- Confirm whether graduate sections of BCHM 355/455 and BCHM 356/456 have different requirements
-  or point totals.
-- Confirm lab rules and office-hour arrangements. Recheck university dates. Track the campus
+- Check the Spring point plans for any grading differences between BCHM 356 and BCHM 456.
+- Post office hours when the semester starts. Recheck university dates. Track the campus
   directions and peer-tutoring follow-ups in [TODO.md](TODO.md).
 
 See [spring_2027_rollover.md](active_plans/active/spring_2027_rollover.md) for the detailed

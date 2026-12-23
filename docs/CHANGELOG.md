@@ -2,6 +2,33 @@
 
 ### Behavior or Interface Changes
 
+- Replace lecture participation points with attendance and require two-thirds of lecture
+  days to pass. Count both BIOL 301 Thursday periods as one day.
+- Draft Spring lecture point tables with three 100-point exams and about five 20-point
+  quizzes. Document the usual 20/10 split for back-to-back quizzes.
+- Use Paper Snapshot as the source of BIOL 301 W2 article selection requirements.
+- Align BIOL 301 lecture CREATE instructions with the current Djot lessons, including
+  vocabulary, article approval and the W5 worksheet.
+- Direct students to each assignment for submission details. Clarify that feedback timing
+  varies for work graded by hand.
+- Remove the general extension policy. Explain how students should finish overdue lab
+  work and stay on schedule for all six BIOL 301 CREATE steps.
+- Direct BIOL 301 lab questions to Dr. Voss. No dedicated teaching assistant is expected.
+- Apply the BCHM 356/456 missed-lab preparation scores to both Spring labs. Mark regular
+  office hours as pending until the semester starts.
+- Restore the four reusable Google Forms and the finals-week deadline for extra credit.
+  Clarify that BIOL 301 lab has no extra credit.
+- Explain how BCHM 355 students can earn bonus points by completing BCHM 455 assignments.
+- Explain how BCHM 356/456 students prepare their labs, choose experiments and work together.
+  Identify the previous lab sequence as an example.
+- Specify the 1-point bonus on every BCHM 355 quiz and separate exam curves for BCHM 355 and 455.
+- Carry the Fall 2026 extra-credit limit into Spring 2027. Students can earn 3 points
+  in each of four categories, up to 12 points per eligible course.
+- Let BIOL 301 students choose separate or combined grades after seeing both GPA calculations.
+  Use the higher GPA if a student does not reply by the deadline in the message.
+  Keep BCHM 355/455 and BCHM 356/456 grades separate.
+- Switch BIOL 301-20A to OpenStax Biology 2e and link the
+  [lecture schedule](../site_docs/spring_2027/biol_301_lecture/SCHEDULE.md) to the readings.
 - Shorten Spring learning statements and use Learning Outcomes consistently across courses.
   Preserve the existing heading links and the Fall 2026 wording.
 - Publish short Spring course URLs for lecture slides and preserve prior Spring links.

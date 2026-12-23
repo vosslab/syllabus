@@ -9,7 +9,7 @@
 | Telephone | (847) 619-7966 (SCH); *voice message goes to email* |
 | Mailbox | SCH 600 |
 | Response time | I read email within 24 hours and reply within two business days. I like to think about my answers. |
-| Office hours | I post times and Zoom instructions in Blackboard. Contact me to arrange a meeting. |
+| Office hours | I'll post times and Zoom instructions in Blackboard when the semester starts. Contact me to arrange a meeting. |
 
 ## How to contact me
 

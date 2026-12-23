@@ -12,6 +12,31 @@ sections:
   - COURSE_LEARNING_FRAMEWORK.md
   - ASSIGNMENTS_AND_GRADING.md
   - SCHEDULE.md
+course_point_plan:
+  - assessment: "Exams (3x100)"
+    points: 300
+  - assessment: "Group Quizzes (5x20)"
+    points: 100
+  - assessment: "Chapter assignments (est.)"
+    points: 83
+  - assessment: "W1: Concept Map 1"
+    points: 10
+  - assessment: "W2: Article Selection"
+    points: 2
+  - assessment: "W3: Concept Map 2"
+    points: 10
+  - assessment: "W4: Read and Elucidate"
+    points: 10
+  - assessment: "W5: Analyze and Interpret"
+    points: 5
+  - assessment: "W6: Next Experiment"
+    points: 5
+  - assessment: "Discord Registration"
+    points: 2
+  - assessment: "Student Profile"
+    points: 3
+  - assessment: "Attendance (28x\u00BD)"
+    points: 14
 assessments:
   - course_specific
 discussion: no_discussion

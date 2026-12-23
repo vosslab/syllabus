@@ -2,18 +2,25 @@
 
 ## Course point plan
 
-The Spring 2027 point plan is still being confirmed, including assignment counts, point values and
-any differences between BCHM 356 and BCHM 456. Blackboard is the official gradebook. The
+BCHM 355/455 lecture and BCHM 356/456 lab are separate courses. I grade them separately
+and cannot combine their grades.
+
+Weekly Lab Prep is worth 5 points per lab. Assignment counts and other point values are pending.
+Blackboard is the official gradebook. The
 [grading policy](../shared/policies/ASSESSMENT.md#grades) explains how I round percentages and
-assign letter grades. See the [extra credit policy](../shared/policies/EXTRA_CREDIT.md) for
-write-up instructions.
+assign letter grades.
+
+Earn up to **12 points** for [extra-credit write-ups](../shared/policies/EXTRA_CREDIT.md).
+Each of the four categories is worth **3 points**.
 
 ## Weekly Lab Prep
 
 Students read the assigned lab materials before class, prepare their lab notebooks and complete
-any assigned prep questions. In lab, I look for students to arrive on time, take an active part
+any assigned prep questions. In lab, students set up their experiments and prepare their own
+buffers. I look for students to arrive on time, take an active part
 in the work and keep a record of their observations and data. See
-[Course information](COURSE_DETAILS.md) for materials and attendance.
+[Lab attendance and preparation](COURSE_DETAILS.md#lab-attendance-and-preparation)
+for how missed labs affect the score.
 
 ## Lab Summaries
 

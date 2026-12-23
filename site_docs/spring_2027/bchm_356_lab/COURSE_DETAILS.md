@@ -18,9 +18,16 @@
 
 ## Course format (face-to-face)
 
-The two sections are cross-listed and meet together in the lab. Blackboard houses the lab manual
-and preparation materials. Students read the materials before class so they can explain the purpose
-of the day's work and discuss questions with their lab partners.
+BCHM 356 and 456 meet together. The mix of undergraduate and graduate students varies each
+semester. There is no teaching assistant. I expect graduate students to work more independently
+and to mentor undergraduates when both groups are in the lab.
+
+I plan the first few experiments. After that, the lab is open-ended. Students choose questions
+that interest them and decide which biochemical methods to use.
+
+The lab manual and preparation materials are in Blackboard. Students set up their own
+experiments and make their own buffers. Some Fridays we finish one experiment and use the
+rest of the session to prepare for the next.
 
 Students use their lab notebooks to record what they observe and what changes during the lab. In a
 series such as Lactalbumin, the record from one meeting helps explain results in the next. Students

@@ -1,8 +1,8 @@
 # BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology
 
 What can an enzyme assay tell us? How can we tell what we have isolated from a mixture?
-In this lab, students use biochemical methods to answer those questions, write up their
-results and explain a laboratory technique to the class.
+We start with a few experiments I've planned. Then students choose biochemical questions
+that interest them and decide how to investigate them in the lab.
 
 **Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, assignment
 deadlines and which activity goes with each lab date.
@@ -27,7 +27,7 @@ deadlines and which activity goes with each lab date.
   <span class="course-page-links__description">Friday lab dates and the proposed order of
   activities.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  <span class="course-page-links__description">Grading, attendance, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">University dates</span>
   <span class="course-page-links__description">Registration, holidays and withdrawal

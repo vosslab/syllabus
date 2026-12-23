@@ -1,11 +1,11 @@
 # Extra credit
 
-When a course offers these write-ups, each category is worth **3 extra-credit points**, for
-up to **12 points**. Check the course grading page for which opportunities are available.
+Each of the four categories is worth **3 extra-credit points**, for a maximum of **12 points**.
 Choose up to one activity per category. The activity has to take place this semester.
 
-If a student is taking more than one of my courses that offer this extra credit, **submit the
-form once** and select each eligible course that should receive credit.
+These write-ups count toward BIOL 301 lecture, BCHM 355/455 lecture and BCHM 356/456 lab.
+**BIOL 301 lab has no extra credit.** Students taking more than one eligible course should
+**submit the form once** and select each course that should receive credit.
 
 ## Category 1: Live seminar { .extra-credit-category .extra-credit-category--1 }
 
@@ -22,6 +22,8 @@ or psychology may also qualify if it uses the scientific method or addresses a s
   poster presentations are too short.
 - **Submit the form within two weeks of the seminar** unless I grant an extension.
 
+[Submit Category 1: Live seminar](https://forms.gle/fJzgmkYfDZThgNmN8){ .extra-credit-submit .extra-credit-submit--1 }
+
 ## Category 2: Creative science project { .extra-credit-category .extra-credit-category--2 }
 
 Make something related to the course. Design and 3D-print a biological molecule, make a
@@ -31,6 +33,8 @@ cookies with DNA. Lego and Play-Doh work too. A podcast or comic also qualifies.
 **Take pictures along the way.** The form asks for evidence of how the project came together.
 This category covers original models, art, media and other creative work. Lab projects, research
 projects and work for a course the student is taking don't count.
+
+[Submit Category 2: Creative science project](https://forms.gle/PhatGitf2cCFAJ7B9){ .extra-credit-submit .extra-credit-submit--2 }
 
 ## Category 3: Science movie { .extra-credit-category .extra-credit-category--3 }
 
@@ -44,6 +48,8 @@ Students can ask me to approve another title.
 - After watching, read several synopses and reviews or listen to podcasts that analyze the movie.
 - Record the title, release year and viewing date. Include the IMDb score, Rotten Tomatoes range
   and Roger Ebert rating when available.
+
+[Submit Category 3: Science movie](https://forms.gle/FSbWLhRf4ccLvTsS6){ .extra-credit-submit .extra-credit-submit--3 }
 
 ## Category 4: Science-related volunteering { .extra-credit-category .extra-credit-category--4 }
 
@@ -65,6 +71,8 @@ These sites also list volunteer opportunities.
 - [Illinois disaster volunteers](https://www2.illinois.gov/sites/serve/Disaster/Pages/default.aspx).
 - [American Red Cross volunteer roles](https://www.redcross.org/volunteer/volunteer-role-finder.html).
 
+[Submit Category 4: Science-related volunteering](https://forms.gle/U5WEcxXbwSMMtxJCA){ .extra-credit-submit .extra-credit-submit--4 }
+
 ## What the forms collect
 
 Open the form for the activity before writing. The questions vary by category. Be ready to
@@ -83,9 +91,10 @@ word, character, date and number limits.
 
 ## Submission and grading
 
-Check Blackboard for the current submission form before starting a write-up. Enter the answers
-in the form for the category and keep the confirmation. Please don't email me the write-up.
+Enter answers directly in the Google Form for the category. There's no separate title page,
+heading, document upload or SafeAssign submission. Please don't email me the write-up.
+Keep the confirmation that Google Forms sends after submission.
 
-Check the course schedule and Blackboard for the final deadline. Remember the two-week deadline
-for a live seminar. I grade extra credit at the end of the semester. An activity that doesn't
-meet the requirements for its category may earn no credit.
+**The final deadline is midnight on the Monday after the Friday of finals week.**
+Remember the two-week deadline for a live seminar. I grade extra credit at the end of the
+semester. An activity that doesn't meet the requirements for its category may earn no credit.

@@ -45,15 +45,6 @@ For more information, see Roosevelt University's
 [undergraduate course and credit policies](https://catalog.roosevelt.edu/undergraduate/policies/course-and-credit/)
 and [graduate course and credit policies](https://catalog.roosevelt.edu/graduate/policies/course-and-credit/).
 
-## Make-up work and extensions
-
-**Contact me as soon as a deadline looks like a problem.** I don't need every detail of an
-illness, personal emergency or other serious event. Tell me which assignment, quiz or exam is
-affected and enough about the situation for us to discuss what would help.
-
-I consider extension and make-up requests based on individual circumstances. Each assignment,
-quiz or exam lists its deadline and explains how to complete the work.
-
 ## Graded percentage vs total percentage
 
 Blackboard can show two different percentages for the same student.

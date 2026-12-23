@@ -15,8 +15,8 @@ for its own deadlines and graded work.
   and response times.
 - [Course format and online tools](COURSE_DELIVERY.md) explains where to find announcements,
   changes to the syllabus and assignments.
-- [Grades and graded work](ASSESSMENT.md) covers letter grades, Blackboard percentages,
-  make-up work and extensions.
+- [Grades and graded work](ASSESSMENT.md) covers letter grades, Blackboard percentages
+  and incomplete grades.
 - [Extra credit write-ups](EXTRA_CREDIT.md) explains which activities count and how to submit them.
 - [Attendance, absences, and accommodations](ATTENDANCE_AND_ACCOMMODATIONS.md) covers disability
   accommodations, religious holidays, caregiving and athletic competition.
