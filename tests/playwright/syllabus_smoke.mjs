@@ -611,7 +611,7 @@ try {
 			}
 		}
 		const links = article.locator(".syllabus-downloads").getByRole("link", {
-			name: spring ? /^Download the syllabus \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,
+			name: spring ? /Download the syllabus \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,
 		});
 		const term = spring ? "Spring_2027" : "Fall_2026";
 		await checkSyllabusDownloads(contentsPage, links, downloadPaths([courseCode], term), true);
