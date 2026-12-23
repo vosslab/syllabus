@@ -9,8 +9,8 @@ Campus parking is free. Check the
 
 ![Tower and curved row of white columns at the circular drive](../../assets/images/schaumburg_entrance.jpg){ width="1440" height="900" }
 
-<figcaption>Look for the tower. The doors to the rotunda are behind it, under the covered walkway.
-Photo from <a href="https://www.roosevelt.edu/campuses/conference-events/schaumburg">Roosevelt University</a>.</figcaption>
+<figcaption markdown="span">Look for the tower. The doors to the rotunda are behind it, under the covered walkway.
+Photo from [Roosevelt University](https://www.roosevelt.edu/campuses/conference-events/schaumburg).</figcaption>
 </figure>
 
 ## Find your room

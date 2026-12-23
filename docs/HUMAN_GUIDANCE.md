@@ -24,6 +24,8 @@ history. Those belong in the appropriate technical documentation or changelog.
 - Give each course landing page a clear, clickable table of contents so students can find what
   they need quickly.
 - I want numbered headings in the Spring 2027 syllabi.
+- For future Fall course URLs, use `genetics` for BIOL 351/451 and `biostats` for BIOL 318/418.
+  I teach the Genetics lecture only. Either `480` or `480tech` works for BIOL 480.
 - Treat source page filenames as the concise instructor titles used for generated-document
   navigation. Keep the Markdown headings as student-facing titles, and derive the instructor
   titles mechanically instead of maintaining a separate mapping.

@@ -107,6 +107,7 @@ pipeline/
 |   `-- docx_line_breaks.lua             Documented HTML breaks to native DOCX breaks
 `-- build_lib/
     |-- terms.py                         Approved terms, courses, and sole active term
+    |-- course_urls.py                   Short course paths and static redirects for shared links
     |-- calendar_sync.py                 Active Sheets refresh and archive comparison coordination
     |-- course_points.py                 Course totals, subtotals and student points tables
     |-- external_links.py                Static website external-link attributes

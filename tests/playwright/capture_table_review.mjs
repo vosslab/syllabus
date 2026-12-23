@@ -16,6 +16,7 @@ const OUTPUT_ROOT = path.join(OUTPUT_PARENT, "table_review");
 const SCREENSHOT_ROOT = path.join(OUTPUT_ROOT, "screenshots");
 const TERMS = new Map([
 	["spring_2027", "Spring 2027"],
+	["sp27", "Spring 2027 courses"],
 	["fall_2026", "Fall 2026 archive"],
 ]);
 

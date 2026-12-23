@@ -25,10 +25,10 @@ import { REPO_ROOT } from "./repo_root.mjs";
 import { startStaticServer } from "./helper_server.mjs";
 
 const SPRING_COURSES = new Map([
-	["/spring_2027/biol_301_lecture/", "BIOL 301-20A"],
-	["/spring_2027/biol_301_lab/", "BIOL 301-20B"],
-	["/spring_2027/bchm_355_lecture/", "BCHM 355/455"],
-	["/spring_2027/bchm_356_lab/", "BCHM 356/456"],
+	["/sp27/301/", "BIOL 301-20A"],
+	["/sp27/301lab/", "BIOL 301-20B"],
+	["/sp27/biochem/", "BCHM 355/455"],
+	["/sp27/bchm_lab/", "BCHM 356/456"],
 ]);
 const FALL_COURSES = new Map([
 	["/fall_2026/biostats/", "BIOL 318/418"],
@@ -37,9 +37,12 @@ const FALL_COURSES = new Map([
 ]);
 const COURSES = new Map([...SPRING_COURSES, ...FALL_COURSES]);
 const COURSE_ROUTES = [...COURSES.keys()];
-const COURSE_INFORMATION_ROUTES = COURSE_ROUTES.map((route) => `${route}COURSE_DETAILS/`);
-const COURSE_GRADING_ROUTES = COURSE_ROUTES.map((route) => `${route}ASSIGNMENTS_AND_GRADING/`);
-const COURSE_SCHEDULE_ROUTES = COURSE_ROUTES.map((route) => `${route}SCHEDULE/`);
+function coursePages(spring, fall) {
+	return COURSE_ROUTES.map((route) => `${route}${SPRING_COURSES.has(route) ? spring : fall}/`);
+}
+const COURSE_INFORMATION_ROUTES = coursePages("info", "COURSE_DETAILS");
+const COURSE_GRADING_ROUTES = coursePages("grades", "ASSIGNMENTS_AND_GRADING");
+const COURSE_SCHEDULE_ROUTES = coursePages("schedule", "SCHEDULE");
 const FALL_POSSIBLE_POINTS = new Map([
 	["/fall_2026/biostats/ASSIGNMENTS_AND_GRADING/", [2, 3, 10, 24, 20, 5, 5, 5, 35, 25, 12, 109, 134]],
 	["/fall_2026/genetics/ASSIGNMENTS_AND_GRADING/", [100, 100, 90, 116, 2, 3, 3, 0, 12, 414]],
@@ -294,12 +297,12 @@ async function checkCourseContentsNavigation(page, siteOrigin, courseRoute) {
 		await instructorLink.getAttribute("href"),
 		page.url(),
 	);
-	const termRoute = `/${courseRoute.split("/")[1]}/`;
+	const termRoute = spring ? "/spring_2027/" : "/fall_2026/";
 	assert.equal(instructorDestination.pathname, `${termRoute}shared/INSTRUCTOR_INFORMATION/`);
 	const requiredPaths = [
-		...[
+		...(spring ? ["info", "goals", "grades", "schedule"] : [
 			"COURSE_DETAILS", "COURSE_LEARNING_FRAMEWORK", "ASSIGNMENTS_AND_GRADING", "SCHEDULE",
-		].map((segment) => `${courseRoute}${segment}/`),
+		]).map((segment) => `${courseRoute}${segment}/`),
 		`${termRoute}shared/policies/`,
 		`${termRoute}shared/STUDENT_RESOURCES/`,
 		...(spring ? [SCHAUMBURG_ROUTE] : []),
@@ -601,7 +604,7 @@ try {
 		if (spring) {
 			const articleText = await article.innerText();
 			assert.match(articleText, /preliminary|preview/i);
-			if (courseRoute === "/spring_2027/biol_301_lecture/") {
+			if (courseRoute === "/sp27/301/") {
 				assert.match(articleText, /\bSCH\s+612\b/, "BIOL 301 lecture must list its classroom");
 				assert.match(articleText, /\bin[- ]person\b/i, "BIOL 301 lecture must meet in person");
 				assert.doesNotMatch(articleText, /\b(?:Zoom|hybrid)\b/i, "BIOL 301 lecture offers in-person meetings only");
@@ -682,6 +685,9 @@ try {
 	await gradingPage.close();
 
 	const termPage = await browser.newPage();
+	await termPage.goto(`${staticServer.baseUrl}/spring_2027/biol_301_lecture/SCHEDULE/?slide=1#unit-2`);
+	await termPage.waitForURL(`${staticServer.baseUrl}/sp27/301/schedule/?slide=1#unit-2`);
+	await termPage.locator("#unit-2").waitFor();
 	await termPage.goto(`${staticServer.baseUrl}/spring_2027/`);
 	await checkTermCourseList(termPage, SPRING_COURSES, "Spring_2027", "preliminary syllabus");
 	await termPage.goto(`${staticServer.baseUrl}/fall_2026/`);

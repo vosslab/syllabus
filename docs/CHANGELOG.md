@@ -2,8 +2,15 @@
 
 ### Behavior or Interface Changes
 
+- Publish short Spring course URLs for lecture slides and preserve prior Spring links.
+  See the [sharing examples](USAGE.md#share-links-in-slides).
 - Expand the [BIOL 301-20A learning framework](../site_docs/spring_2027/biol_301_lecture/COURSE_LEARNING_FRAMEWORK.md)
   to cover all three lecture units and the reasoning students practice in CREATE.
+
+### Fixes and Maintenance
+
+- Derive short URLs from registered semesters and course names. Include future Fall examples
+  in the [sharing guide](USAGE.md#share-links-in-slides).
 
 ## 2026-12-22
 

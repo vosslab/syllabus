@@ -5,11 +5,13 @@ import pathlib
 import collections.abc
 
 # local repo modules
+import build_lib.course_urls
 import build_lib.external_links
 import build_lib.syllabus_model
 import build_lib.syllabus_content
 import build_lib.markdown_includes
 import build_lib.syllabus_numbering
+import build_lib.terms
 
 
 SITE_SECTION_NUMBERS: dict[pathlib.Path, str] = {}
@@ -45,7 +47,7 @@ def on_config(config: dict[str, object]) -> dict[str, object]:
 def on_page_markdown(
 	markdown: str,
 	page: object,
-	config: collections.abc.Mapping[str, str],
+	config: collections.abc.Mapping[str, object],
 	files: object,
 ) -> str:
 	"""Validate course colors and expand authorized fragments before page rendering."""
@@ -125,4 +127,49 @@ def on_page_markdown(
 			expanded = build_lib.syllabus_numbering.number_headings(
 				expanded, 1, (number,), build_lib.syllabus_numbering.parent_numbers(SITE_SECTION_NUMBERS),
 			)
+	if 'class="term-course-link"' in expanded:
+		expanded = build_lib.course_urls.shorten_course_links(
+			expanded, source_path.relative_to(docs_root), config["extra"]["course_paths"],
+		)
 	return expanded
+
+
+#============================================
+def on_files(files: object, config: dict[str, object]) -> None:
+	"""Set published destinations before MkDocs builds navigation, links and search."""
+	if not config["use_directory_urls"]:
+		raise ValueError("Course links require directory URLs")
+	routes = build_lib.course_urls
+	courses, redirects = routes.public_paths(
+		build_lib.terms.TERM_COURSES, pathlib.Path(config["docs_dir"]),
+	)
+	config["extra"]["course_paths"] = courses
+	occupied = {file.dest_uri for file in files}
+	for alias in redirects:
+		if alias + "index.html" in occupied:
+			raise ValueError(f"Duplicate shared destination: {alias}")
+		occupied.add(alias + "index.html")
+	for course, short in courses.items():
+		for name, segment in (routes.PAGE_PATHS | routes.OPTIONAL_PAGES).items():
+			file = files.get_file_from_path(f"{course}/{name}")
+			if file is None:
+				if name in routes.OPTIONAL_PAGES:
+					continue
+				raise ValueError(f"Missing course page: {course}/{name}")
+			url = f"{short}/{segment}"
+			if url + "index.html" in occupied:
+				raise ValueError(f"Duplicate course destination: {url}")
+			occupied.add(url + "index.html")
+			redirects[file.url] = url
+			file.dest_uri = url + "index.html"
+			file.url = url
+	config["extra"]["syllabus_redirects"] = redirects
+	return None
+
+
+#============================================
+def on_post_build(config: dict[str, object]) -> None:
+	"""Publish static redirects outside the search index."""
+	for old, new in config["extra"]["syllabus_redirects"].items():
+		build_lib.course_urls.write_redirect(pathlib.Path(config["site_dir"]), old, new)
+	return None

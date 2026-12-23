@@ -3,6 +3,36 @@
 Maintain the active Spring 2027 syllabus sources, then regenerate the student website and complete
 PDF and DOCX documents. Students use the published site; these commands are for maintainers.
 
+## Share links in slides
+
+Use the Spring 2027 prefix `https://vosslab.github.io/syllabus/sp27/`. These schedule links
+also work as course links when you remove the final `schedule/`.
+
+- BIOL 301-20A lecture uses `https://vosslab.github.io/syllabus/sp27/301/schedule/`.
+- BIOL 301-20B lab uses `https://vosslab.github.io/syllabus/sp27/301lab/schedule/`.
+- BCHM 355/455 uses `https://vosslab.github.io/syllabus/sp27/biochem/schedule/`.
+- BCHM 356/456 uses `https://vosslab.github.io/syllabus/sp27/bchm_lab/schedule/`.
+
+Replace `schedule/` with `grades/` for coursework and grades, `info/` for course information,
+or `goals/` for objectives, outcomes and goals. To jump to a unit, copy its heading link,
+such as `https://vosslab.github.io/syllabus/sp27/301/schedule/#unit-2`.
+
+Shared links use `dates/`, `policies/`, `instructor/`, `campus/` or `help/` directly after
+`sp27/`. For example, use `https://vosslab.github.io/syllabus/sp27/policies/`.
+
+Keep using relative Markdown links in the source. MkDocs derives the prefix from each
+registered semester and redirects the original course addresses. Add new course directory
+names to [course_urls.py](../pipeline/build_lib/course_urls.py) when registering a term.
+The Fall 2026 archive keeps its original URLs.
+
+For example, registering Fall 2027 with the existing Fall course directories would produce
+these schedule links. These examples are for planning future slides.
+
+- BIOL 351/451 lecture (`genetics`) uses `https://vosslab.github.io/syllabus/fa27/genetics/schedule/`.
+- BIOL 318/418 (`biostats`) uses `https://vosslab.github.io/syllabus/fa27/biostats/schedule/`.
+- BIOL 480 (`biotech`) uses `https://vosslab.github.io/syllabus/fa27/480/schedule/`.
+  Its projects and talking points pages use `projects/` and `talking-points/` when present.
+
 ## Source ownership and lifecycle
 
 `site_docs/spring_2027/` is the sole active course authority. Its course directories are
