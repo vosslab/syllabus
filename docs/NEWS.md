@@ -1,28 +1,29 @@
 # News
 
-## Current rolling publication - 26.08
+## Current syllabus build
 
-The Fall 2026 syllabus is maintained as a rolling publication. `VERSION` identifies the current
-publication series; there is no formal release or tag boundary.
+[VERSION](../VERSION) identifies the rolling publication series. Spring 2027 is the active
+syllabus term. The highlights describe the preliminary sources and the site built from them.
 
 ### Highlights
 
-- Fall 2026 students now have one public syllabus website with direct course pages and complete
-  PDF/DOCX downloads generated from the same sources.
-- Extra credit now uses category-specific Google Forms, while the movie catalog stays available as
-  a separate website-only reference rather than inflating every complete syllabus.
-- Help and student services now follow a clearer academic-to-personal order and retain the often
-  omitted Schaumburg contacts.
-- The student site adds more visible destination cues, including distinct Roosevelt and external
-  link marks, plus accessible Roosevelt-themed light and dark presentation.
+- The home page and Spring overview link directly to four preliminary syllabi with PDF and
+  Word downloads. BIOL 301 lecture and lab have separate syllabi. Course point plans and
+  assessment deadlines still await confirmation.
+- Fall 2026 retains its three syllabi and downloads in a frozen public archive.
+- Spring syllabus sections and subsections use the same numbering on the website and in
+  PDF and Word. Course overviews remain unnumbered.
+- The Spring Schaumburg campus guide gives directions to classrooms and faculty offices and
+  lists main desk and library contacts. The guide is website-only.
+- For Spring extra credit, check Blackboard for the current form for the assignment category.
+  The approved movie catalog remains a global website-only reference.
 
 ### Publication model
 
-- One active-term source authority generates the website and complete PDF/DOCX syllabi.
-- GitHub Pages regenerates important dates and all complete syllabi before publishing the strict
-  MkDocs artifact.
-- Local pytest, export E2E, and Playwright lanes provide semantic, document, privacy,
-  accessibility, and responsive-layout evidence without defining a formal release.
+- The build uses active Spring sources and frozen Fall snapshots. It generates seven PDF/DOCX
+  pairs alongside the site.
+- The GitHub Pages workflow refreshes the configured active-term dates and builds the strict
+  MkDocs artifact with all registered syllabus downloads.
 
 See [RELEASE_HISTORY.md](RELEASE_HISTORY.md) for rolling publication milestones and
 [CHANGELOG.md](CHANGELOG.md) for the complete engineering record.

@@ -1,8 +1,20 @@
 # Rolling publication history
 
-This repository is continuously published rather than formally released. `VERSION` identifies the
-current publication series, and the dated entries below record rolling publication milestones;
-they do not imply tags or official releases.
+This repository uses rolling publication. [VERSION](../VERSION) identifies the current series.
+The dates below record repository milestones.
+
+## 26.12 publication series - preliminary Spring rollover built locally on 2026-12-22
+
+- Made Spring 2027 the active term with four preliminary syllabi for Cellular and Molecular
+  Biology Lecture and Lab, Biochemistry, and Experimental Methods in Biochemistry and
+  Biotechnology. Preserved original assignment names from the course materials and derived
+  section numbers from the same manifests for the website, PDF, and Word.
+- Preserved Fall 2026 as a frozen public archive with its original download names. Spring builds
+  refreshed university dates from Google Sheets. Spring course worksheets awaited confirmation.
+- Added a separate Spring website guide to the Schaumburg campus with classroom directions and
+  campus contacts. [SCHAUMBURG.md](../site_docs/spring_2027/shared/SCHAUMBURG.md)
+- Set the complete syllabus PDF limit to under 1 MiB. The local rollover review checked seven
+  PDF and Word pairs against the download and PDF size requirements.
 
 ## 26.08 publication series - started 2026-08-26
 

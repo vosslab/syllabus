@@ -35,6 +35,9 @@
 
 ### Fixes and Maintenance
 
+- Aligned maintainer docs on term and review status. Wrote guidance for the next term rollover,
+  Schaumburg classroom map maintenance, and troubleshooting for syllabus PDFs and section
+  numbering. [USAGE.md](USAGE.md)
 - Visually clip shared new-tab descriptions while preserving their article and footer accessibility
   relationships, eliminating the stray notice text at the bottom of published pages.
 - Correct the BCHM 355 DNA Videos Evaluation Form film credits to *The Race for the Double Helix*

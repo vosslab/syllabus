@@ -1,6 +1,6 @@
 # Install
 
-Students use the published [Fall 2026 course syllabi](https://vosslab.github.io/syllabus/) in a
+Students use the published [course syllabi](https://vosslab.github.io/syllabus/) in a
 browser and do not install this repository. These steps prepare a maintainer checkout for public
 course authoring, PDF and DOCX generation, and local validation.
 
@@ -15,6 +15,9 @@ course authoring, PDF and DOCX generation, and local validation.
 The supported maintainer workflow uses macOS and Homebrew. The repository `Brewfile` declares the
 required system tools. Node.js and Playwright Chromium are optional and are needed only for the
 browser audit.
+
+Updating the Schaumburg floor plan uses Poppler's `pdftoppm` and the optional `cwebp` encoder from
+Homebrew's `webp` package. Routine builds use the existing WebP image.
 
 ## Install steps
 

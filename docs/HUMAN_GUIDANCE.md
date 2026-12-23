@@ -77,6 +77,9 @@ history. Those belong in the appropriate technical documentation or changelog.
   title case.
 - Divide Help and student services into task-focused subpages behind one overview, like the policy
   topics, so students do not have to scroll through one long page.
+- I want to explore a Schaumburg campus resource page with arrows to my classrooms and labs, my
+  office, and the department chair's office. Give students friendly introductions to the main
+  desk staff, including Kurt's comics, and to faculty research.
 - Do not add deans or unrelated directors, advisors, or coordinators just to fill a checklist. Keep
   the department chair and mark program director not applicable unless an overlap is confirmed.
   Public contact information for department-specific advisors is a useful student resource.
@@ -220,6 +223,7 @@ history. Those belong in the appropriate technical documentation or changelog.
 
 ## Publication and validation
 
+- I want the PDF downloads to be under 1 MiB.
 - I want GitHub Pages builds to succeed when the production artifact can be generated, uploaded,
   and deployed. Do not make pytest, export E2E, Playwright, or their semantic findings CI release
   gates; enforce those expectations through local maintainer checks.

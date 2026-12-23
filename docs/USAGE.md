@@ -17,19 +17,6 @@ Its schedules remain tracked Markdown; its former generated date and points snip
 historical text in `site_docs/fall_2026/shared/fragments/archive/`. Normal builds do not read Fall
 worksheets.
 
-`pipeline/build_lib/terms.py` registers approved terms and course
-directories and selects exactly one active term. Register a new course there, create its manifest
-and public pages, and add navigation and download links. Creating a directory alone does not
-register a course. All seven registered manifests are built together: three Fall archive courses
-and four Spring courses produce seven PDF/DOCX pairs, or 14 unique downloads. Fall filenames are
-preserved; BIOL 301-20A and BIOL 301-20B produce distinct filenames.
-
-Migrate the instructor's existing Drive syllabi without changing course substance. Instructor
-provided Banner facts govern logistics; points sources govern graded work when schedule and
-points disagree. Spring 2024 PDFs are references, not current deadlines. Preliminary editions may
-mark unresolved grading and date details instead of inventing them. Track migration and review
-status in [spring_2027_rollover.md](active_plans/active/spring_2027_rollover.md).
-
 The global [site_docs/EXTRA_CREDIT_MOVIES.md](../site_docs/EXTRA_CREDIT_MOVIES.md) is the approved
 website-only exception; omit it from complete-document manifests. Keep public sources and
 published outputs public-only. Ignored `raw/` may hold private internal references; private course
@@ -38,6 +25,40 @@ delivery belongs in Blackboard.
 `site/`, `site_docs/downloads/`, `site_docs/generated/`, `department_checklists/`, and `output/`
 are generated output. Regenerate them rather than editing them as content sources. See
 [FILE_FORMATS.md](FILE_FORMATS.md) for manifest, table, and restricted include contracts.
+
+## Roll a term forward
+
+1. Create the new term's public pages and manifests. Carry forward the instructor's course
+   substance from the existing syllabi. Preserve the instructor's original assignment names from
+   the course materials, such as Shark Tank Assignment, even before a points sheet is available.
+   Review shared policies and services against the latest applicable term guidance before reusing
+   them.
+2. Use current Banner logistics and apply the instructor's confirmed updates when they supersede
+   earlier syllabus wording or Banner delivery notes. Confirm current dates and use the points
+   source for graded work, scores and exact assignment labels when it differs from the schedule.
+   Mark unresolved details as preliminary pending confirmation. For Spring 2027, the instructor
+   confirmed that all lectures, labs, quizzes and exams take place in person and that Zoom is only
+   for office hours. This update supersedes the earlier Banner Zoom note for the Tuesday BIOL 301
+   lecture, which meets in SCH 612.
+3. Add the term and its course directories in `pipeline/build_lib/terms.py`, select it as the sole
+   active term, and update navigation and download links. Opt the new term into generated section
+   numbers by adding its key to `NUMBERED_TERMS` when approved. Keep Markdown headings unnumbered
+   so the renderer can derive numbers from the manifest order.
+4. Before building, pin the new term's university calendar tab `gid` and allowed date windows in
+   `UNIVERSITY_WORKSHEETS` in `pipeline/build_lib/important_dates.py`. When course worksheets are
+   confirmed, register schedule parsers that expose `prepare_output()` in `COURSE_SCHEDULES` in
+   `pipeline/build_lib/calendar_sync.py`. In `pipeline/build_lib/course_points.py`, register the
+   points worksheets in `POINTS_SHEETS` and their course headers in `EXPECTED_HEADERS`. Check
+   each worksheet format against its parser before enabling the refresh.
+5. Archive the outgoing term at its existing public routes and filenames. Preserve its schedule
+   Markdown and freeze any generated date and points fragments as tracked public text. Update its
+   includes to read those snapshots. Preserve existing `NUMBERED_TERMS` entries for frozen
+   numbered terms. Set `search.exclude` to `true` in the outgoing term's `.meta.yml`, following the
+   [Fall 2026 example](../site_docs/fall_2026/.meta.yml).
+6. Build and preview the active pages and all registered downloads. The current registry builds
+   three Fall and four Spring PDF/DOCX pairs, or 14 unique files, including distinct BIOL 301-20A
+   and BIOL 301-20B filenames. For the Spring migration and review, see
+   [spring_2027_rollover.md](active_plans/active/spring_2027_rollover.md).
 
 ## Edit content
 
@@ -49,8 +70,43 @@ are generated output. Regenerate them rather than editing them as content source
 - Edit assessment choices, discussion mode and lab status in each course's `syllabus.yml`.
 - Until Spring course worksheets are configured, edit confirmed grading and preliminary schedules
   in course Markdown. Once configured, edit assignment names and scores in the points sheet and
-  dates and topics in the schedule. Points govern graded work when the two disagree. Keep student
-  data in Blackboard.
+  dates and topics in the schedule. Keep student data in Blackboard.
+
+## Maintain the Schaumburg guide
+
+Edit the [Schaumburg campus guide](../site_docs/spring_2027/shared/SCHAUMBURG.md) as one shared web
+page. Keep it linked from the website and outside the PDF and DOCX manifests. When rooms change,
+update the paths, labels and `<desc>` in
+[schaumburg_routes.svg](../site_docs/assets/images/schaumburg_routes.svg) alongside the page's map
+alt text and written directions. Verify routes from the public circular-drive entrance and end
+office directions at the verified suite entrance. Confirm any additional entrances or individual
+office positions before mapping them. See the open campus checks in [TODO.md](TODO.md).
+
+Each term, recheck links, names, roles, office locations, phone numbers and research summaries
+against the linked Roosevelt pages or public faculty lab profiles. Describe main desk sightings
+as the instructor's personal observations.
+
+The schematic places north at the top and the instructor-supplied 2017 first-floor plan places
+north at the bottom. Record provenance and orientation when a newer plan is available. Give any
+replacement plan a filename that includes its source year and update the guide's link. When maps
+change for a later term, publish revised maps at new paths so frozen terms keep their original
+assets. See the current asset and its source in
+[CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md#source-authority).
+
+To reproduce the first-floor image locally, place the instructor-supplied PDF at the example
+path under ignored `raw/` if available. Run these commands from the repository root. Both images
+go to ignored `output/` for review.
+
+```bash
+mkdir -p output/schaumburg &&
+pdftoppm -f 1 -l 1 -singlefile -r 300 -png raw/Campus_SCHaumburg_map-2017.pdf \
+  output/schaumburg/schaumburg_first_floor_2017 &&
+cwebp -lossless -z 9 output/schaumburg/schaumburg_first_floor_2017.png \
+  -o output/schaumburg/schaumburg_first_floor_2017.webp
+```
+
+Preview the guide at a phone width and check that both the map and directions fit. Tab to the
+enlarge-map link, check visible focus and press Enter to open the SVG.
 
 ## Refresh Google Sheets
 

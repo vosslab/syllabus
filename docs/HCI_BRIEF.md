@@ -15,13 +15,17 @@ offline reading and archival use.
 
 ## Interaction decisions
 
-- Make the active semester and its three course choices the homepage's dominant content. A student
+- Make the active semester and its course choices the homepage's dominant content. A student
   reaches a course in one click without first opening a term overview.
 - Put each complete PDF and DOCX directly below its course on both the homepage and term overview.
   Render both entry points from one shared term fragment so their choices cannot drift apart.
-- Show archive navigation only after an archived syllabus actually exists.
-- Explain Blackboard in terms of the private materials, announcements, and gradebook students
-  should expect to find there, rather than presenting it as the assessment platform.
+- Link earlier terms through labeled archive navigation. Keep the active courses and downloads
+  prominent.
+- Describe what students use Blackboard for in the active term. In Spring 2027 it holds
+  announcements, the official gradebook, and private course links. Blackboard Ultra is the
+  initial and fallback platform for online assignments. The planned Peptidyle pilot and
+  in-person exams and quizzes are described in
+  [COURSE_DELIVERY.md](../site_docs/spring_2027/shared/policies/COURSE_DELIVERY.md).
 - Organize navigation by term, course, and task-oriented section.
 - Use subject-based course paths so cross-listed students recognize the course topic without one
   section number appearing to own the shared route.
@@ -41,10 +45,13 @@ offline reading and archival use.
 - Embed instructor contact details and Roosevelt learning goals from canonical term-level
   fragments. Link each course landing page directly to the shared instructor-information wrapper;
   do not repeat that material on course-details pages.
-- Keep the letter-grade scale once in the shared grading policy; course grading pages link to it.
+- Keep the letter-grade scale in the shared grading policy and link to it from course grading pages.
 - Place task-oriented course links immediately after the introduction.
-- Place secondary complete PDF and DOCX links after the course summary and label them as complete
-  course-syllabus downloads.
+- Place secondary PDF and DOCX links after the course summary. Label preliminary downloads
+  clearly on the homepage, term overview, and course landing pages.
+- For Spring 2027, keep course titles and overview text unnumbered. Use manifest order for the
+  eight numbered syllabus cards and the corresponding page headings and export contents. Keep
+  supplementary cards, including the website-only Schaumburg campus guide, unnumbered.
 - Self-host Atkinson Hyperlegible Next for proportional website text while preserving a monospace
   stack for code and identifiers.
 - Use at least 17-pixel course text and 16-pixel navigation text at the standard browser zoom.
@@ -52,7 +59,8 @@ offline reading and archival use.
   on narrow screens.
 - Use literal schedule dates so every academic-calendar exception remains explicit and reviewable.
 - Keep private meeting links and credentials in Blackboard.
-- Present complete student-facing candidates; keep editorial uncertainty outside published pages.
+- Present confirmed course information and label preliminary details plainly where students look
+  for points, deadlines, and schedules. Keep internal editorial notes outside student pages.
 
 ## Student-facing information architecture
 
@@ -67,8 +75,8 @@ overview and the policy branch has no catch-all FAQ.
 | `COURSE_DELIVERY.md` | Course format and online tools | Where and how does the course operate? |
 | `ASSESSMENT.md` | Grades and graded work | How are grades, extensions, and gradebook percentages handled? |
 | Course `ASSIGNMENTS_AND_GRADING.md` | Coursework and grades | What do the five assessment types mean, and which detailed formats does this course use? |
-| `DISCUSSION_MARKS.md` | Discussion marks | How is live participation recognized and scored? |
-| `EXTRA_CREDIT.md` | Extra credit write-ups | What can earn extra credit, and how do I submit it? |
+| `DISCUSSION_MARKS.md` (where applicable) | Discussion marks | How is live participation recognized and scored? |
+| `EXTRA_CREDIT.md` | Extra credit | What can earn extra credit, and how do I submit it? |
 | [site_docs/EXTRA_CREDIT_MOVIES.md](../site_docs/EXTRA_CREDIT_MOVIES.md) | Approved science movies | Which movies may I use for extra credit? |
 | `ATTENDANCE_AND_ACCOMMODATIONS.md` | Attendance, absences, and accommodations | What happens if I miss class or need an accommodation? |
 | `ACADEMIC_INTEGRITY.md` | Academic integrity and AI | What work must be my own, and how may I use AI? |
@@ -119,10 +127,10 @@ Dr. Voss's shared policy branch controls.
 
 ## Homepage UX delta
 
-The primary homepage task is **open or download the syllabus for my current course**. The old path
-required two links: homepage to term, then term to course or download. The revised path offers each
-course page, PDF, and DOCX directly and removes placeholder sections that did not help a Fall 2026
-student.
+This historical review compares two Fall 2026 homepage layouts. The primary task was to open or
+download a syllabus for a current course. The earlier layout required a visit to the term overview.
+The revised layout linked directly to each course, PDF, and DOCX and removed placeholder sections.
+The scores below describe that Fall 2026 review.
 
 | Nielsen heuristic | Before | After | Evidence |
 | --- | ---: | ---: | --- |

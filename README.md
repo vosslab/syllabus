@@ -7,10 +7,10 @@ and complete PDF and DOCX syllabi from the same public course sources.
 
 **[Open the course syllabi on GitHub Pages](https://vosslab.github.io/syllabus/)**
 
-Students can use the public site without installing anything. It provides direct routes to
-Cellular and Molecular Biology lecture and lab, Biochemistry, and Experimental Methods in
-Biochemistry and Biotechnology, with shared dates, policies, resources, and syllabus downloads.
-The three Fall 2026 courses remain available as a public archive.
+Students can use the public site without installing anything. The current build contains
+preliminary Spring 2027 syllabi for Cellular and Molecular Biology lecture and lab, Biochemistry,
+and Experimental Methods in Biochemistry and Biotechnology. It includes shared dates, policies,
+resources, syllabus downloads, and the three Fall 2026 courses in a frozen public archive.
 
 The screenshots below show the Fall 2026 archive interface.
 
@@ -55,7 +55,7 @@ course Markdown + shared policies + student resources + Google Sheets
 - Course-specific colors provide a restrained website and PDF identity; DOCX remains neutral.
 - Atkinson Hyperlegible Next is self-hosted for predictable, readable website typography.
 - Credential scanning rejects common meeting links, passcodes, and private invitations.
-- Every successful build produces complete student-facing candidates without draft-state banners.
+- The build retains Spring's preliminary labels until the instructor confirms course details.
 
 ## Build the student-ready site
 
@@ -161,15 +161,16 @@ Accessibility findings guide improvement but do not claim legal or PDF/UA compli
 
 ## Status and validation
 
-Spring 2027 is the active public course authority; Fall 2026 is a frozen public archive. `VERSION`
-identifies 26.08 as the current rolling publication series; this repository does not require a
-formal release or tag. The local validation lane checks source behavior, document exports, the
-strict site build, and the rendered Pages-shaped interface. Accessibility findings guide improvement
-but do not claim legal or PDF/UA compliance. See [docs/NEWS.md](docs/NEWS.md) for the current
-summary and [docs/RELEASE_HISTORY.md](docs/RELEASE_HISTORY.md) for rolling publication milestones.
+Spring 2027 is the active public course authority. [VERSION](VERSION) identifies the current
+rolling publication series. Local validation checks source behavior, document exports, the strict
+site build, and the Pages build in a browser. The GitHub Pages workflow handles deployment.
+See [docs/NEWS.md](docs/NEWS.md) for the current build summary and
+[docs/RELEASE_HISTORY.md](docs/RELEASE_HISTORY.md) for repository milestones.
 
 ## Documentation
 
+- [docs/index.md](docs/index.md) - maintainer guide for term rollover, campus guide updates, and
+  export troubleshooting.
 - [docs/INSTALL.md](docs/INSTALL.md) - system tools, Python dependencies, fonts, and audit setup.
 - [docs/USAGE.md](docs/USAGE.md) - course authoring, generation, validation, and source ownership.
 - [docs/CODE_ARCHITECTURE.md](docs/CODE_ARCHITECTURE.md) - source, rendering, validation, and

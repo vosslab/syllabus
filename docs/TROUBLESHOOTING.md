@@ -100,6 +100,40 @@ instead of editing generated DOCX, PDF, download, or site output. The allowed in
 rules, and manifest contract are documented in [FILE_FORMATS.md](FILE_FORMATS.md); authoring
 locations are listed in [USAGE.md](USAGE.md).
 
+## Fix incorrect section numbers
+
+For wrong, duplicate, or missing section numbers, check the order of `sections` and
+`shared_sections` in each course's `syllabus.yml`. The first page is the unnumbered course
+overview. Numbering is enabled per term in `NUMBERED_TERMS` in `pipeline/build_lib/terms.py`.
+Within a numbered term, each shared page must have the same number in every syllabus that
+includes it. If MkDocs reports a mismatch, compare the page's position in those manifests.
+
+Keep headings in the source Markdown unnumbered and remove any manually added prefixes there.
+The build supplies the visible numbers and preserves the original heading anchors. After
+rebuilding, compare the website's course contents and section headings with the PDF and DOCX
+contents and their destinations. See [FILE_FORMATS.md](FILE_FORMATS.md#generated-documents) for
+the numbering rules.
+
+## Reduce oversized syllabus PDFs
+
+Every complete syllabus PDF must be strictly below 1 MiB (1,048,576 bytes). For a failed build,
+use the byte count in the error. Downloads are published only after all exports succeed, so an
+existing PDF in `site_docs/downloads/` can serve as a baseline from an earlier build.
+
+Use Poppler's `pdfimages -list` to inspect the embedded images and their pixel sizes in an
+existing complete download.
+
+```bash
+pdfimages -list site_docs/downloads/Voss-BIOL_301-20A-Spring_2027-Syllabus.pdf
+```
+
+CSS scaling changes how large an image looks on the page. The embedded image can still take
+up substantial space. For the portrait and forklift, check the `.instructor-portrait` or
+`.ai-forklift` class and the `data-document-width` on the source Markdown image. The PDF
+renderer uses these attributes to prepare smaller JPEGs. The website and DOCX use the original
+images. After correcting the source or PDF image settings, rebuild and check the size of the
+newly generated complete PDF.
+
 ## Diagnose link failures
 
 Check public HTTP(S) links without adding network work to pytest:
