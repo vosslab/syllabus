@@ -55,13 +55,15 @@ card after the eight numbered syllabus sections. The guide sits outside the cour
 their PDF and DOCX downloads. Desk staff times reflect informal instructor observations. Route
 directions end at suite 600 for Dr. Voss (SCH 600E) and Dr. Seiser (SCH 600A).
 
-The [schaumburg_routes.svg](../site_docs/assets/images/schaumburg_routes.svg) schematic places
-north at the top. The 2017 first-floor plan places north at the bottom. The instructor supplied
-`Campus_SCHaumburg_map-2017.pdf`. Page 1 was rasterized at 300 dpi with `pdftoppm` and encoded
-with `cwebp -lossless -z 9` as the 3300 x 2550
-[schaumburg_first_floor_2017.webp](../site_docs/assets/images/schaumburg_first_floor_2017.webp).
-The [PALETTE_CONTRAST_AUDIT.md](PALETTE_CONTRAST_AUDIT.md) measures four route SVG foreground
-colors on white at a target ratio of 5.5:1.
+The [route map](../site_docs/assets/images/schaumburg_routes.svg) overlays editable arrows and
+room numbers on the instructor's `Campus_SCHaumburg_map-2017.pdf`. Its embedded lossless WebP
+uses the same 300 dpi raster of page 1 as the
+[full plan](../site_docs/assets/images/schaumburg_first_floor_2017.webp). The SVG uses one unit
+per pixel of a 1120 x 1160 detail starting at (390, 650) from the top left of the 3300 x 2550
+plan. North points down, with the main entrance at the bottom. Embedding the detail keeps the
+plan visible both in a linked `img` and in the standalone SVG. See
+[USAGE.md](USAGE.md#maintain-the-schaumburg-guide) for conversion steps and
+[PALETTE_CONTRAST_AUDIT.md](PALETTE_CONTRAST_AUDIT.md) for route and label contrast.
 
 Instructor information follows the same edit-once boundary at
 `shared/INSTRUCTOR_INFORMATION.md`. Each course landing page links directly to that route, and each

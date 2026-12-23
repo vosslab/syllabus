@@ -411,6 +411,12 @@ async function checkMobileBiotechSchedule(page) {
 
 async function checkMobileSchaumburgGuide(page) {
 	const article = page.getByRole("article");
+	const entrance = article.locator('figure img[src$="/schaumburg_entrance.jpg"]');
+	await entrance.waitFor({ state: "visible" });
+	assert.ok((await entrance.getAttribute("alt"))?.trim(), "Entrance photo needs alternative text");
+	await entrance.evaluate((image) => image.decode());
+	const source = await entrance.evaluate((image) => image.currentSrc);
+	assert.equal(new URL(source).origin, new URL(page.url()).origin, "Serve the entrance photo locally");
 	const map = article.locator(".schaumburg-map a img");
 	await map.waitFor({ state: "visible" });
 	assert.ok((await map.getAttribute("alt"))?.trim(), "Route map needs alternative text");

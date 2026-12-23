@@ -5,38 +5,58 @@ Use the main entrance on the circular drive at
 Campus parking is free. Check the
 [building hours](https://www.roosevelt.edu/campuses/building-hours) before a weekend or holiday visit.
 
+<figure markdown="1">
+
+![Tower and curved row of white columns at the circular drive](../../assets/images/schaumburg_entrance.jpg){ width="1440" height="900" }
+
+<figcaption>Look for the tower. The doors to the rotunda are behind it, under the covered walkway.
+Photo from <a href="https://www.roosevelt.edu/campuses/conference-events/schaumburg">Roosevelt University</a>.</figcaption>
+</figure>
+
 ## Find your room
 
 <div class="schaumburg-guide" markdown="1">
 
 <div class="schaumburg-map" markdown="1">
 
-[![Enlarge the Schaumburg route map from the main entrance to SCH 612, SCH 550, SCH 552, and suite 600](../../assets/images/schaumburg_routes.svg)](../../assets/images/schaumburg_routes.svg)
+[![Enlarge the floor plan showing the walk from the main entrance at the bottom to SCH 612, labs 550 and 552, and offices A, C, D and E in suite 600](../../assets/images/schaumburg_routes.svg)](../../assets/images/schaumburg_routes.svg)
 
-Select the route map to enlarge it. The sketch is based on Roosevelt's
-[2017 first-floor plan](../../assets/images/schaumburg_first_floor_2017.webp), with north at the
-top of the sketch and at the bottom of the original plan. Once you're inside, follow the current
-room signs. If you get turned around, ask at the main desk.
+Select the map to enlarge it. The main entrance is at the bottom, with north pointing down
+as on Roosevelt's [full 2017 floor plan](../../assets/images/schaumburg_first_floor_2017.webp).
 
 </div>
 
 <div class="schaumburg-directions" markdown="1">
 
-Start at the main entrance, facing into the building.
+Walk in from the circular drive to the main desk. This is where the routes split.
 
-**Lectures in SCH 612 (BIOL 301 and BCHM 355/455).** Turn left at the main desk, go to the end
-of the hall, and turn right. Pass SCH 614. SCH 612 is on the right.
+**Lectures in SCH 612 (BIOL 301 and BCHM 355/455).** Turn left at the desk and follow the
+solid line. Walk the length of the hall, past rooms 628, 627, 624 and 620 on your left.
+Turn right by the restrooms. On your right you'll pass SCH 614, the classroom for
+videoconferenced courses. The next door on your right is SCH 612.
 
-**Labs in SCH 550 and SCH 552.** Go straight past the desk and turn left at the far cross hall.
-Continue past SCH 601. SCH 550 (BCHM 356/456) is on the right, followed by SCH 552 (BIOL 301).
+**Labs in SCH 550 and SCH 552.** Follow the dashed line straight past the desk. Keep going
+past SCH 126 and turn left at the large courtyard. Pass the curved wall of SCH 601 on your
+left. The first lab on your right is SCH 550, the green biology lab (BCHM 356/456).
+Keep going for SCH 552, the red chemistry lab (BIOL 301). SCH 558, the yellow lab,
+is for anatomy and physiology (A&P).
 
-**Offices in suite 600.** Take the same hall as the labs. The suite entrance is on the left near
-SCH 601. My office is SCH 600E. The department chair,
-[Dr. Robert (Bob) Seiser](https://www.roosevelt.edu/profile/rseiser), is in SCH 600A.
+**Offices in suite 600.** Follow the lab route as far as SCH 601. Look for suite 600 on
+your left. On the map, the office letters run counterclockwise from the upper left
+corner of the suite. My office is SCH 600E, just below the small courtyard.
+
+If the signs differ from the 2017 plan, follow the signs or ask at the main desk.
 
 </div>
 
 </div>
+
+## Faculty offices in suite 600
+
+- **SCH 600A** [Dr. Robert (Bob) Seiser](https://www.roosevelt.edu/profile/rseiser), department chair
+- **SCH 600C** Dr. Chien-An Hu
+- **SCH 600D** Dr. Graciela Perera
+- **SCH 600E** Dr. Neil Voss
 
 ## At the main desk
 
@@ -50,6 +70,13 @@ about [Barnsy Ink](https://www.barnsyink.com/), the comics he writes and draws.
 [(847) 619-8989](tel:+18476198989).
 
 ## Between classes
+
+**SCH 610 is the Science Student Resource Center.** If you have time between lecture and lab,
+there's a fridge for your lunch and couches where you can hang out. From SCH 612, walk past SCH 611
+and look to your left at the intersection.
+
+**SCH 506 has food and vending machines.** You'll find it across from SCH 505 and SCH 507,
+where students do research.
 
 If you have a paper title and can't find the full text, or your group has a pile of articles and
 isn't sure which ones answer your question, ask Research and Instruction Librarian

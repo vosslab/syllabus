@@ -35,6 +35,10 @@
 
 ### Fixes and Maintenance
 
+- Replaced the Schaumburg sketch with routes over the 2017 floor plan. The entrance stays at
+  the bottom, and the map and directions show the rooms students pass before each turn.
+  Thinned the routes, joined the lab arrows to the hallway and added a local copy of the entrance photo,
+  lab colors, suite 600 office letters and places to spend time between classes.
 - Aligned maintainer docs on term and review status. Wrote guidance for the next term rollover,
   Schaumburg classroom map maintenance, and troubleshooting for syllabus PDFs and section
   numbering. [USAGE.md](USAGE.md)

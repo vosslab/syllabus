@@ -80,6 +80,8 @@ history. Those belong in the appropriate technical documentation or changelog.
 - I want to explore a Schaumburg campus resource page with arrows to my classrooms and labs, my
   office, and the department chair's office. Give students friendly introductions to the main
   desk staff, including Kurt's comics, and to faculty research.
+- I put the main entrance at the bottom of the Schaumburg map. Keep the hallways in proportion
+  and show the rooms students pass so the walk doesn't look shorter than it is.
 - Do not add deans or unrelated directors, advisors, or coordinators just to fill a checklist. Keep
   the department chair and mark program director not applicable unless an overlap is confirmed.
   Public contact information for department-specific advisors is a useful student resource.

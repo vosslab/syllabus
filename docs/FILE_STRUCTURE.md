@@ -36,7 +36,7 @@ site_docs/
 |-- EXTRA_CREDIT_MOVIES.md           Global website-only approved movie catalog
 |-- assets/
 |   |-- fonts/                       Self-hosted text/icon fonts and licenses
-|   |-- images/                      Protein logo, instructor portraits, and Schaumburg maps
+|   |-- images/                      Protein logo, portraits, Schaumburg maps and entrance photo
 |   |-- javascripts/accessibility.js Accessible table behavior
 |   `-- stylesheets/                 Website and PDF presentation
 |-- spring_2027/

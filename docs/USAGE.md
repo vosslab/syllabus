@@ -79,18 +79,27 @@ page. Keep it linked from the website and outside the PDF and DOCX manifests. Wh
 update the paths, labels and `<desc>` in
 [schaumburg_routes.svg](../site_docs/assets/images/schaumburg_routes.svg) alongside the page's map
 alt text and written directions. Verify routes from the public circular-drive entrance and end
-office directions at the verified suite entrance. Confirm any additional entrances or individual
-office positions before mapping them. See the open campus checks in [TODO.md](TODO.md).
+the office route at the suite entrance. The instructor identified offices A, C, D and E and
+the red chemistry, green biology and yellow A&P labs. Confirm other offices before adding them.
+Before updating a path, compare intermediate rooms, corridor lengths, current signs, and doors.
+The plan gives no distance scale. See the open campus checks in
+[TODO.md](TODO.md).
+
+The guide serves [schaumburg_entrance.jpg](../site_docs/assets/images/schaumburg_entrance.jpg)
+locally so the photo loads even when Roosevelt's site is unavailable. Keep the credit in the
+caption. The 1440 x 900 JPEG matches [Roosevelt's original entrance photo](https://www.roosevelt.edu/sites/default/files/2023-06/Schaumburg-campus-at-sunset-edit.jpg).
 
 Each term, recheck links, names, roles, office locations, phone numbers and research summaries
 against the linked Roosevelt pages or public faculty lab profiles. Describe main desk sightings
 as the instructor's personal observations.
 
-The schematic places north at the top and the instructor-supplied 2017 first-floor plan places
-north at the bottom. Record provenance and orientation when a newer plan is available. Give any
-replacement plan a filename that includes its source year and update the guide's link. When maps
-change for a later term, publish revised maps at new paths so frozen terms keep their original
-assets. See the current asset and its source in
+The self-contained SVG layers editable route labels and paths over an unrotated, uniform-scale
+1120 x 1160 detail of the 2017 first-floor plan. The top edge is SVG y = -40. North is down and the
+main entrance is at the bottom. Keep the complete 2017 plan unchanged. Record provenance and
+orientation when a newer plan is available.
+Give any replacement plan a filename that includes its source year and update the
+guide's link. When maps change for a later term, publish revised maps at new paths so frozen terms
+keep their original assets. See the current asset and its source in
 [CODE_ARCHITECTURE.md](CODE_ARCHITECTURE.md#source-authority).
 
 To reproduce the first-floor image locally, place the instructor-supplied PDF at the example
@@ -104,6 +113,17 @@ pdftoppm -f 1 -l 1 -singlefile -r 300 -png raw/Campus_SCHaumburg_map-2017.pdf \
 cwebp -lossless -z 9 output/schaumburg/schaumburg_first_floor_2017.png \
   -o output/schaumburg/schaumburg_first_floor_2017.webp
 ```
+
+Use the same full-page raster for the route map so the pixels line up with the full plan.
+
+```bash
+cwebp -lossless -z 9 -crop 390 650 1120 1160 output/schaumburg/schaumburg_first_floor_2017.png \
+  -o output/schaumburg/detail.webp &&
+/usr/bin/base64 -b 128 -i output/schaumburg/detail.webp > output/schaumburg/detail.txt
+```
+
+Replace only the base64 lines in the SVG's `image#floor-plan` with the contents of
+`output/schaumburg/detail.txt`. The embedded image works both on its own and in the guide.
 
 Preview the guide at a phone width and check that both the map and directions fit. Tab to the
 enlarge-map link, check visible focus and press Enter to open the SVG.
