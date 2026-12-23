@@ -11,7 +11,7 @@ SAMPLE_CSV = (
 	"Wk,Lect,Date,Lecture,Quiz,\"In-Class\nActivity\",Quiz,\"Assign\nDue\"\n"
 	'1,1,"Tue, Sep 01, 2026","Syllabus, Chapter 1: Course introduction and genetic disorders",'
 	'1,"Genetic\nDisorders",,\u2014\n'
-	'4,4,"Tue, Sep 22, 2026","Mendelian genetics",2,"MultiGene\nCrossover",Q1,"01, 02, 03"\n'
+	'4,4,"Tue, Sep 22, 2026","Mendelian genetics",2,"MultiGene\nCrossover",Q1,"01, 02,\n03"\n'
 	'7,\u2014,"Tue, Oct 13, 2026","MID-TERM EXAM (Chapters 1\u20134)\n'
 	'In person written exam during class",,,,"06"\n'
 	',,"Fri, Oct 30, 2026","Last day to drop for a ""W""",,,,\n'
@@ -30,10 +30,12 @@ def test_parse_and_render_preserves_genetics_sheet_fields() -> None:
 	assert entries[0].activity == "Genetic\nDisorders"
 	assert entries[1].quiz_coverage == "2"
 	assert entries[1].quiz_due == "1"
-	assert entries[1].assignments_due == "01, 02, 03"
+	assert entries[1].assignments_due == "01, 02,\n03"
 	assert "| Week and date | Schedule details |" in markdown
 	assert "| Week 1<br>Lecture 1<br>Tue, Sep 1 |" in markdown
-	assert "**Activity:** Genetic<br>Disorders" in markdown
+	assert "**Activity:** Genetic Disorders" in markdown
+	assert "**Activity:** MultiGene Crossover" in markdown
+	assert ")<br>In person written exam during class" in markdown
 	assert (
 		'**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--2">Quiz 2</span>'
 		in markdown
@@ -42,7 +44,7 @@ def test_parse_and_render_preserves_genetics_sheet_fields() -> None:
 		'**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span>'
 		in markdown
 	)
-	assert "**Assignments due:** 01, 02, 03" in markdown
+	assert "**Assignments due:** 01, 02,<br>03" in markdown
 	assert "**Assignments due:** 06" in markdown
 	assert "| Week 7<br>Tue, Oct 13 |" in markdown
 	assert '| Fri, Oct 30 | **Topic:** Last day to drop for a "W" |' in markdown

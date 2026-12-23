@@ -21,6 +21,7 @@ import pypdf
 
 # local repo modules
 import build_lib.syllabus_model
+import build_lib.terms
 
 
 ALLOWED_STATUSES = {"covered", "needs_review", "not_applicable"}
@@ -138,11 +139,12 @@ def resolve_evidence_source_path(
 	course_route: str,
 	evidence_path: str,
 ) -> pathlib.Path:
-	"""Resolve one evidence route to its contained Fall 2026 Markdown source."""
+	"""Resolve one evidence route to its Markdown source in the active term."""
 	parsed = urllib.parse.urlsplit(evidence_path)
 	if parsed.scheme or parsed.netloc or parsed.query or not parsed.path.endswith("/"):
 		raise ValueError(f"Evidence path must name a syllabus page route: {evidence_path}")
-	term_root = (manifest.docs_root / "fall_2026").resolve()
+	term_directory = build_lib.terms.ACTIVE_TERM_DIRECTORY
+	term_root = manifest.docs_root.resolve() / term_directory
 	course_root = (term_root / course_route).resolve()
 	route_text = parsed.path.rstrip("/")
 	if route_text in ("", "."):
@@ -156,9 +158,10 @@ def resolve_evidence_source_path(
 				f"Evidence route must resolve to exactly one source page: {evidence_path}"
 			)
 		source_path = existing_candidates[0]
-	# ASVS 2.2.1 and 5.3.2: evidence routes resolve only to tracked term Markdown.
+	source_path = source_path.resolve()
+	# ASVS 2.2.1 and 5.3.2: evidence routes resolve only to active-term Markdown.
 	if not source_path.is_relative_to(term_root) or not source_path.is_file():
-		raise ValueError(f"Evidence route has no Fall 2026 source page: {evidence_path}")
+		raise ValueError(f"Evidence route has no {term_directory} source page: {evidence_path}")
 	return source_path
 
 
@@ -336,7 +339,7 @@ def render_checklist_html(
 		f'<body class="department-checklist" style="--course-accent: '
 		f'{escaped_course_color}">',
 		'<header class="document-header">',
-		'<p class="document-kind">Fall 2026 department syllabus review</p>',
+		f'<p class="document-kind">{escaped_term} department syllabus review</p>',
 		f'<h1 data-course-label="{escaped_course}">',
 		f'<span class="course-code">{escaped_course_code}</span>',
 		'<span class="title-stack">',
@@ -499,8 +502,13 @@ def check_tools() -> None:
 
 #============================================
 def rebuild_syllabi(repo_root: pathlib.Path) -> None:
-	"""Rebuild complete syllabi so checklist page references cannot be stale."""
+	"""Refresh worksheets and rebuild syllabi before looking up evidence pages."""
 	# ASVS 1.2.5: run the repository-owned builder with a fixed interpreter and no shell.
+	subprocess.run(
+		[sys.executable, "launchers/sync_calendars.py"],
+		cwd=repo_root,
+		check=True,
+	)
 	subprocess.run(
 		[sys.executable, "pipeline/build_syllabi.py"],
 		cwd=repo_root,
@@ -518,6 +526,39 @@ def load_configuration(config_path: pathlib.Path) -> dict[object, object]:
 	if set(configuration) != {"items", "courses"}:
 		raise ValueError(f"{config_path}: expected items and courses")
 	return configuration
+
+
+#============================================
+def resolve_course_items(
+	raw_courses: object,
+	items: list[dict[str, object]],
+) -> dict[str, list[dict[str, object]]]:
+	"""Resolve rubric overrides for exactly the registered active courses."""
+	term_directory = build_lib.terms.ACTIVE_TERM_DIRECTORY
+	registered_courses = build_lib.terms.TERM_COURSES[term_directory]
+	if not isinstance(raw_courses, list):
+		raise ValueError("courses must be a list")
+	course_items = {}
+	for index, raw_course in enumerate(raw_courses):
+		location = f"courses[{index}]"
+		course = require_mapping(raw_course, location)
+		if set(course) != {"directory", "overrides"}:
+			raise ValueError(f"{location} must contain exactly directory and overrides")
+		course_route = require_text(course, "directory", location)
+		if course_route not in registered_courses:
+			raise ValueError(f"{location}: {course_route!r} is not registered for {term_directory}")
+		if course_route in course_items:
+			raise ValueError(f"{location}: duplicate course {course_route!r}")
+		course_items[course_route] = apply_overrides(
+			items,
+			course["overrides"],
+			f"{location}.overrides",
+		)
+	missing_courses = set(registered_courses) - course_items.keys()
+	if missing_courses:
+		raise ValueError(f"Missing checklist configuration for {sorted(missing_courses)}")
+	ordered_items = {course_route: course_items[course_route] for course_route in registered_courses}
+	return ordered_items
 
 
 #============================================
@@ -553,7 +594,7 @@ def publish_checklists(
 
 #============================================
 def build_checklists(repo_root: pathlib.Path, output_dir: pathlib.Path) -> tuple[pathlib.Path, ...]:
-	"""Generate Markdown, DOCX, and PDF checklists for every configured course."""
+	"""Generate Markdown, DOCX, and PDF checklists for the active term."""
 	config_path = repo_root / "pipeline" / "department_checklists.yml"
 	configuration = load_configuration(config_path)
 	raw_items = configuration["items"]
@@ -563,9 +604,9 @@ def build_checklists(repo_root: pathlib.Path, output_dir: pathlib.Path) -> tuple
 	item_ids = [str(item["id"]) for item in items]
 	if len(item_ids) != len(set(item_ids)):
 		raise ValueError(f"{config_path}: item IDs must be unique")
-	raw_courses = configuration["courses"]
-	if not isinstance(raw_courses, list) or not raw_courses:
-		raise ValueError(f"{config_path}: courses must be a non-empty list")
+	items_by_course = resolve_course_items(configuration["courses"], items)
+	docs_root = repo_root / "site_docs"
+	term_root = docs_root / build_lib.terms.ACTIVE_TERM_DIRECTORY
 	output_root = (repo_root / "department_checklists").resolve()
 	resolved_output = output_dir.resolve()
 	# ASVS 2.2.1 and 5.3.2: writes stay within the documented output boundary.
@@ -588,20 +629,10 @@ def build_checklists(repo_root: pathlib.Path, output_dir: pathlib.Path) -> tuple
 	# ASVS 5.3.2: staged files stay inside the validated generated-output root.
 	with tempfile.TemporaryDirectory(prefix=".department_checklist_", dir=resolved_output) as temp_dir:
 		temporary_dir = pathlib.Path(temp_dir)
-		for index, raw_course in enumerate(raw_courses):
-			location = f"courses[{index}]"
-			course = require_mapping(raw_course, location)
-			if set(course) != {"directory", "overrides"}:
-				raise ValueError(f"{location} must contain exactly directory and overrides")
-			course_route = require_text(course, "directory", location)
-			if not course_route.isidentifier() or course_route.lower() != course_route:
-				raise ValueError(f"{location}.directory must be a lowercase identifier")
-			manifest_path = repo_root / "site_docs" / "fall_2026" / course_route / "syllabus.yml"
-			manifest = build_lib.syllabus_model.load_manifest(manifest_path, repo_root / "site_docs")
-			course_items = apply_overrides(items, course["overrides"], f"{location}.overrides")
-			syllabus_pdf_path = (
-				repo_root / "site_docs" / "downloads" / f"{manifest.download_basename}.pdf"
-			)
+		for course_route, course_items in items_by_course.items():
+			manifest_path = term_root / course_route / "syllabus.yml"
+			manifest = build_lib.syllabus_model.load_manifest(manifest_path, docs_root)
+			syllabus_pdf_path = docs_root / "downloads" / f"{manifest.download_basename}.pdf"
 			page_map = load_syllabus_page_map(syllabus_pdf_path)
 			markdown = render_checklist(manifest, course_route, course_items, page_map)
 			basename = build_lib.syllabus_model.format_course_document_basename(

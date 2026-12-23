@@ -1,39 +1,34 @@
 # BIOL 351/451 - General Genetics
 
-General Genetics examines inheritance through classical and molecular genetics, with an emphasis on
-problem solving, experimental evidence, gene interactions, chromosome behavior, and genetic
-mapping.
+How far apart are two genes on a chromosome? In General Genetics, we can answer that question
+by counting offspring. We'll use the results of genetic crosses to study inheritance, work
+out how genes interact and build genetic maps.
 
 ## Find what you need { #course-contents }
-
-The syllabus is divided into shorter pages so you can go directly to the information you need.
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
 
 - [<span class="course-page-links__title">Course information</span>
-  <span class="course-page-links__description">Section details, course format, catalog description,
-  and textbook and technology.</span>](COURSE_DETAILS.md)
+  <span class="course-page-links__description">The Tuesday lecture, separate lab registration and
+  free online textbook.</span>](COURSE_DETAILS.md)
 - [<span class="course-page-links__title">Instructor information</span>
-  <span class="course-page-links__description">Dr. Voss's contact methods, office hours, response
-  times, and department leadership.</span>](../shared/INSTRUCTOR_INFORMATION.md)
+  <span class="course-page-links__description">Office hours, ways to reach me and when to expect a
+  reply.</span>](../shared/INSTRUCTOR_INFORMATION.md)
 - [<span class="course-page-links__title">Learning Objectives, Outcomes, and Goals</span>
-  <span class="course-page-links__description">Roosevelt learning goals, learning objectives,
-  course learning outcomes, and overall learning goals.</span>](COURSE_LEARNING_FRAMEWORK.md)
+  <span class="course-page-links__description">What pedigrees, genetic crosses and chromosome maps
+  can tell us.</span>](COURSE_LEARNING_FRAMEWORK.md)
 - [<span class="course-page-links__title">Coursework and grades</span>
-  <span class="course-page-links__description">Assignments, points, and the letter-grade
-  scale.</span>](ASSIGNMENTS_AND_GRADING.md)
-- [<span class="course-page-links__title">Discussion marks</span>
-  <span class="course-page-links__description">Face-to-face participation, poker-chip tracking,
-  and scoring.</span>](DISCUSSION_MARKS.md)
+  <span class="course-page-links__description">Assignments, group quizzes and the two in-person
+  exams.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">The week-by-week course
-  schedule.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Chapters, activities, quiz coverage and due
+  dates.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, accommodations, academic
-  integrity, classroom expectations, safety, and withdrawal information.</span>](../shared/policies/index.md)
+  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">Help and student services</span>
-  <span class="course-page-links__description">Advising, tutoring, technology, disability
-  services, counseling, and other support.</span>](../shared/STUDENT_RESOURCES.md)
+  <span class="course-page-links__description">Where to find an advisor, tutor, counselor or help
+  with technology.</span>](../shared/STUDENT_RESOURCES.md)
 
 </nav>
 
@@ -52,7 +47,7 @@ The syllabus is divided into shorter pages so you can go directly to the informa
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
   <h2 id="complete-syllabus-downloads">Complete course syllabus</h2>
-  <p>Download all course pages, Dr. Voss course policies, and student resources as one file.</p>
+  <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"

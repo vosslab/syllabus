@@ -1,0 +1,36 @@
+title: Cellular and Molecular Biology Lab
+short_name: Cellular and Molecular Biology Lab
+course_code: BIOL 301-20B
+term: Spring 2027
+author: Neil R. Voss
+language: en-US
+assessment_examples_url: https://biologyproblems.org/laboratory/
+sections:
+  - index.md
+  - COURSE_DETAILS.md
+  - ../shared/INSTRUCTOR_INFORMATION.md
+  - COURSE_LEARNING_FRAMEWORK.md
+  - ASSIGNMENTS_AND_GRADING.md
+  - SCHEDULE.md
+assessments:
+  - course_specific
+discussion: no_discussion
+lab_status: has_lab
+shared_sections:
+  - ../shared/policies/index.md
+  - ../shared/policies/COURSE_DELIVERY.md
+  - ../shared/policies/ASSESSMENT.md
+  - ../shared/policies/EXTRA_CREDIT.md
+  - ../shared/policies/ATTENDANCE_AND_ACCOMMODATIONS.md
+  - ../shared/policies/ACADEMIC_INTEGRITY.md
+  - ../shared/policies/COURSE_EXPECTATIONS.md
+  - ../shared/policies/INCLUSION_AND_SAFETY.md
+  - ../shared/policies/COURSE_ENROLLMENT.md
+  - ../shared/IMPORTANT_DATES.md
+  - ../shared/STUDENT_RESOURCES.md
+  - ../shared/student_services/ACADEMIC_ADVISING.md
+  - ../shared/student_services/LEARNING_SUPPORT.md
+  - ../shared/student_services/PROGRAMS_AND_CAREER.md
+  - ../shared/student_services/TECHNOLOGY_AND_CAMPUS.md
+  - ../shared/student_services/MONEY_AND_ESSENTIAL_NEEDS.md
+  - ../shared/student_services/HEALTH_IDENTITY_AND_SAFETY.md

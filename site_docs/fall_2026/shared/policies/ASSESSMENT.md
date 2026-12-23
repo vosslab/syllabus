@@ -2,11 +2,11 @@
 
 ## Grades
 
-Your final grade for this course will be determined by the total points you've earned, compared to
-the maximum possible points. Percentages will be rounded to a single decimal place. For example,
-if you earn 500 points out of 715, your percentage would be 69.9%, resulting in a grade of D+.
-With 501 points out of 715, your percentage would be 70.1%, or a grade of C-. The percentage scale
-for letter grades is as follows:
+I divide the points earned, including extra credit, by the total points possible. I round
+the percentage to one decimal place before assigning a letter grade.
+
+One point can matter. A score of 500 out of 715 rounds to 69.9% (D+). Earn one more point
+and 501 out of 715 rounds to 70.1% (C-).
 
 | Percentage | Grade |
 | --- | :---: |
@@ -23,9 +23,8 @@ for letter grades is as follows:
 | 60.0-61.9% | D- |
 | Below 60.0% | F |
 
-Please note that Roosevelt University enables instructors to send Progress Reports, offering you
-insights into your performance. These reports may prompt Academic Advisors to connect you with
-additional support and university resources.
+I can send a Roosevelt Progress Report to let a student know how the course is going.
+An academic advisor may follow up to offer help or connect the student with university resources.
 
 ## Incomplete grade policy
 
@@ -48,33 +47,34 @@ For more information, see Roosevelt University's
 
 ## Make-up work and extensions
 
-In light of the changing needs of students, particularly highlighted by the experiences during the COVID pandemic, I have adopted a more flexible approach to managing make-up exams, quizzes, and assignments.
+**Contact me as soon as a deadline looks like a problem.** I don't need every detail of an
+illness, personal emergency or other serious event. Tell me which assignment, quiz or exam is
+affected and enough about the situation for us to discuss what would help.
 
-Graded work has a specified deadline and identifies whether you complete it in class or through the
-current course assessment link or submission method. I understand that illness, personal
-emergencies, and other significant events can make it challenging to meet these deadlines. If you
-may need an extension, **contact me immediately. I am always open to granting extensions based on
-individual circumstances.**
-
-Communication is crucial in these situations. I do not need all the details of your situation. However, being informed about your general circumstances is important, as it allows me to offer the necessary support and accommodations. Please reach out as soon as possible if you anticipate needing an extension. Being proactive and communicating is essential and ensures fairness for all students.
-
-The goal of this policy is to create a fair, consistent, and equitable learning environment. It is not designed to penalize you for situations beyond your control. By maintaining open communication and discussing your needs, we can work together to identify the best path forward.
+I became more flexible about make-ups and extensions during the COVID pandemic. I'm still open
+to granting extensions based on individual circumstances. Each assignment, quiz or exam lists
+its deadline and explains whether to complete the work in class, online or another way.
 
 ## Graded percentage vs total percentage
 
-The **Graded Percentage** shows your score based only on the work that has been graded. It does not include assignments that you have not submitted or items that still need grading. This percentage is useful when the instructor has not yet graded items. It gives you an idea of your current grade, focusing only on the work you have completed and that has been scored.
+Blackboard can show two different percentages for the same student.
 
-The **Total Percentage** includes all the items listed in the Blackboard gradebook. This includes
-every assignment, quiz, and exam, regardless of whether they are done, not submitted, or still
-waiting to be graded. In this percentage, any work that you have unfinished or have not submitted
-is counted as zero until it is completed and graded. The Total Percentage is more representative
-when you have assignments that you have not yet attempted. It provides an overview of your
-performance, factoring in both completed and pending assignments.
+**Graded Percentage** counts only work the student has submitted and I've graded. It leaves out
+missing work and work still waiting for a grade. This number is useful when the student is
+caught up and I'm still grading.
 
-In summary, the Total Percentage will be equal to or lower than the Graded Percentage, as it includes unattempted and ungraded assignments. The Graded Percentage is a better measure for students who are up to date with their work, reflecting only graded items. In contrast, the Total Percentage provides a better overview for students with incomplete assignments, as it incorporates all potential grades.
+**Total Percentage** counts every item in the gradebook. Missing, unfinished and ungraded work
+counts as zero until it's complete and graded. This number shows the effect of missed work,
+but it also counts work that's sitting on my desk.
+
+The Total Percentage will be the same as or lower than the Graded Percentage.
 
 ## Minor forms of credit (5 points)
 
-**Create a Discord account:** To encourage communication, I will award 2 credit points for posting a message on Discord anytime during the semester. Please create an account using a web browser or smartphone app. I'll host online office hours and answer questions through Discord.
+**Discord (2 points).** Create an account in a browser or the app and post a message in the
+course server. A message any time during the semester earns the points. I answer questions
+and hold online office hours there.
 
-**Student profile:** Help me learn your names\! You can earn 3 credit points for uploading a picture and answering simple questions about yourself on Google Forms. This profile is due within the first two weeks of class.
+**Student Profile (3 points).** Help me learn everyone's names! Upload a photo and answer a
+few questions in the Google Form. Complete it in the first two weeks unless the course
+schedule gives a different deadline.

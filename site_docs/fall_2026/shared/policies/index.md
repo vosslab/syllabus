@@ -1,43 +1,39 @@
 # Dr. Voss course policies
 
-These are Dr. Voss's shared policies for every Fall 2026 course on this site. Each course links to
-this same policy set, and every complete syllabus download includes each topic once. Discussion
-marks are course-specific and appear with each course's own pages.
+I use these policies in all my Fall 2026 courses. Each course has its own schedule and point plan.
 
 ## First-day review
 
-> During our first class meeting, we will review the syllabus, these course policies, and the
-> student resources together. At the end of the review, I will ask you to confirm that you know
-> where to find this information and have had an opportunity to ask questions. You should become
-> familiar with this material and ask me whenever anything is unclear.
+> We'll spend about the first hour of our first class going over the syllabus, these policies
+> and the student resources. I'll ask students to confirm that they know where to find this
+> information and have had a chance to ask questions. Questions are welcome all semester.
 
 ## Policy topics
 
-- [Instructor information](../INSTRUCTOR_INFORMATION.md): contact information, office hours,
-  response time, and what to do when something feels urgent.
-- [Course format and online tools](COURSE_DELIVERY.md): syllabus changes, the course-format
-  reference, and shared online tools.
-- [Grades and graded work](ASSESSMENT.md): letter grades, make-up work, and gradebook percentages.
-- [Extra credit write-ups](EXTRA_CREDIT.md): four eligible categories, write-up requirements,
-  submission, grading, point deductions, and frequently asked questions.
-- [Attendance, absences, and accommodations](ATTENDANCE_AND_ACCOMMODATIONS.md): class attendance,
-  disability accommodations, religious holidays, caregivers, and student athletes.
-- [Academic integrity and AI](ACADEMIC_INTEGRITY.md): plagiarism, academic dishonesty,
-  course consequences, the honor system, and responsible AI use.
-- [What students and instructors can expect](COURSE_EXPECTATIONS.md): shared
-  responsibilities, classroom participation, and conduct.
-- [Safety, inclusion, and belonging](INCLUSION_AND_SAFETY.md): Title IX, discrimination,
-  harassment, reporting, inclusion, and the Roosevelt land acknowledgement.
-- [Dropping or withdrawing from class](COURSE_ENROLLMENT.md): official withdrawal, late
-  withdrawal, tuition refunds, and financial-aid cautions.
+- [Instructor information](../INSTRUCTOR_INFORMATION.md) lists office hours, contact information
+  and response times.
+- [Course format and online tools](COURSE_DELIVERY.md) explains where to find announcements,
+  changes to the syllabus and assignments.
+- [Grades and graded work](ASSESSMENT.md) covers letter grades, Blackboard percentages,
+  make-up work and extensions.
+- [Extra credit write-ups](EXTRA_CREDIT.md) explains which activities count, what to write and
+  how I grade each submission.
+- [Attendance, absences, and accommodations](ATTENDANCE_AND_ACCOMMODATIONS.md) covers disability
+  accommodations, religious holidays, caregiving and athletic competition.
+- [Academic integrity and AI](ACADEMIC_INTEGRITY.md) covers plagiarism, the honor system, AI
+  and what happens when students submit work that isn't their own.
+- [What students and instructors can expect](COURSE_EXPECTATIONS.md) explains how to prepare
+  for class and when I post slides, grades and feedback.
+- [Safety, inclusion, and belonging](INCLUSION_AND_SAFETY.md) includes Title IX, reporting
+  discrimination and harassment, and Roosevelt's land acknowledgement.
+- [Dropping or withdrawing from class](COURSE_ENROLLMENT.md) explains the withdrawal process,
+  late petitions, refunds and possible effects on financial aid.
 
 ## Website-only reference
 
-- [Approved science movies](https://vosslab.github.io/syllabus/EXTRA_CREDIT_MOVIES/): categorized
-  approved and excluded choices, movies awaiting approval, and browsing resources. This long
-  reference remains on the website instead of appearing inside complete syllabus downloads.
+The [science movie list](https://vosslab.github.io/syllabus/EXTRA_CREDIT_MOVIES/) identifies
+approved movies, movies that don't qualify and titles that still need my approval.
 
 ## Student support
 
-Help outside the policy set remains under
-[Help and student services](../STUDENT_RESOURCES.md).
+[Help and student services](../STUDENT_RESOURCES.md) lists Roosevelt offices and how to reach them.

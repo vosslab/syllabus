@@ -1,0 +1,91 @@
+# Extra credit
+
+When a course offers these write-ups, each category is worth **3 extra-credit points**, for
+up to **12 points**. Check the course grading page for which opportunities are available.
+Choose up to one activity per category. The activity has to take place this semester.
+
+If a student is taking more than one of my courses that offer this extra credit, **submit the
+form once** and select each eligible course that should receive credit.
+
+## Category 1: Live seminar { .extra-credit-category .extra-credit-category--1 }
+
+Choose a live science seminar that lasts **at least 40 minutes** and gives the audience a
+chance to talk with the speaker and join the discussion. [Research Seminars](https://researchseminars.org/)
+lists live online talks. Students find their own seminar. Ask me if the topic is a close call.
+
+Talks about biology, chemistry or physics qualify. A seminar in economics, mathematics, medicine
+or psychology may also qualify if it uses the scientific method or addresses a science topic.
+
+- Record the speaker's name, date, time and location so I can verify the talk.
+- A multi-day conference counts as one event.
+- Recordings and guest speakers in a class the student is taking don't count. TED talks and
+  poster presentations are too short.
+- **Submit the form within two weeks of the seminar** unless I grant an extension.
+
+## Category 2: Creative science project { .extra-credit-category .extra-credit-category--2 }
+
+Make something related to the course. Design and 3D-print a biological molecule, make a
+physically accurate DNA bracelet, build a biology-themed Rube Goldberg machine or decorate
+cookies with DNA. Lego and Play-Doh work too. A podcast or comic also qualifies.
+
+**Take pictures along the way.** The form asks for evidence of how the project came together.
+This category covers original models, art, media and other creative work. Lab projects, research
+projects and work for a course the student is taking don't count.
+
+## Category 3: Science movie { .extra-credit-category .extra-credit-category--3 }
+
+Choose a documentary or science-related movie from the
+[approved science movies](https://vosslab.github.io/syllabus/EXTRA_CREDIT_MOVIES/).
+Students can ask me to approve another title.
+
+- Watch **more than 80 minutes**. For a television series, watch enough episodes to exceed
+  80 minutes in total.
+- A movie shown in this class or watched for another class doesn't count.
+- After watching, read several synopses and reviews or listen to podcasts that analyze the movie.
+- Record the title, release year and viewing date. Include the IMDb score, Rotten Tomatoes range
+  and Roger Ebert rating when available.
+
+## Category 4: Science-related volunteering { .extra-credit-category .extra-credit-category--4 }
+
+Try a new volunteer role or describe science-related volunteer work already underway.
+Only work done this semester counts.
+
+The Science Club has found opportunities at these events in the past.
+
+- Quest Academy Science Fair in Palatine in late January.
+- U-46 STEM Expo in the Elgin Area School District.
+- K-8 science-fair projects in late February.
+- American Association of University Women Tech Savvy in late March.
+- Chicago Area Undergraduate Research Symposium science-fair judging in April.
+
+These sites also list volunteer opportunities.
+
+- [VolunteerMatch](https://www.volunteermatch.org/).
+- [Serve Illinois volunteer opportunities](https://serve.illinois.gov/volunteer-opportunities.html).
+- [Illinois disaster volunteers](https://www2.illinois.gov/sites/serve/Disaster/Pages/default.aspx).
+- [American Red Cross volunteer roles](https://www.redcross.org/volunteer/volunteer-role-finder.html).
+
+## What the forms collect
+
+Open the form for the activity before writing. The questions vary by category. Be ready to
+provide the following information.
+
+- Name and other identifying information, plus each of my current courses that should receive credit
+- Date and enough detail for me to verify the activity
+- A rating
+- A description of the focus, plot or activity in **100 words or fewer**
+- A personal reflection in **200 words or fewer**
+- Five difficult words related to the activity, each with a definition of **100 characters or fewer**
+
+Some forms also ask for a recommendation, photographs, outside ratings or other evidence. A
+response about motivation or outside reviews has a **60-word limit**. Each form enforces its own
+word, character, date and number limits.
+
+## Submission and grading
+
+Check Blackboard for the current submission form before starting a write-up. Enter the answers
+in the form for the category and keep the confirmation. Please don't email me the write-up.
+
+Check the course schedule and Blackboard for the final deadline. Remember the two-week deadline
+for a live seminar. I grade extra credit at the end of the semester. An activity that doesn't
+meet the requirements for its category may earn no credit.

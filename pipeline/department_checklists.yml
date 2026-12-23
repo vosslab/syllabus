@@ -4,9 +4,9 @@ items:
     label: Institutional logo or identifier
     status: covered
     evidence:
-      - label: Published course page
+      - label: Course overview
         path: ./
-    note: The published syllabus uses Roosevelt identification and branding.
+    note: Dr. Voss is identified with Roosevelt University through his faculty affiliation.
   - id: instructor
     group: Required - Instructor and program information
     label: Instructor
@@ -30,7 +30,7 @@ items:
     evidence:
       - label: Instructor information
         path: ../shared/INSTRUCTOR_INFORMATION/
-    note: The Schaumburg office and secure online meeting location are identified.
+    note: The physical office is SCH 600E. Blackboard carries Zoom access instructions.
   - id: primary_contact
     group: Required - Instructor and program information
     label: Primary contact
@@ -44,18 +44,15 @@ items:
     label: Department chair information
     status: covered
     evidence:
-      - label: Department and program leadership
-        path: ../shared/INSTRUCTOR_INFORMATION/#department-and-program-leadership
+      - label: Department chair
+        path: ../shared/INSTRUCTOR_INFORMATION/#department-chair
     note: Dr. Robert Seiser is identified and linked to his Roosevelt profile.
   - id: program_director
     group: Required - Instructor and program information
     label: Program director information, if applicable
     status: not_applicable
     evidence: []
-    note: >-
-      The instructor confirmed that no program director overlaps these Biology courses. College
-      deans, unrelated program directors, academic advisors, and coordinators are outside this
-      checklist item.
+    note: No program director role has been identified for these course sections.
   - id: course_meetings
     group: Required - Course information
     label: Course meetings
@@ -71,7 +68,7 @@ items:
     evidence:
       - label: Section information
         path: COURSE_DETAILS/#section-information
-    note: Fall 2026 session dates are listed by section.
+    note: Spring 2027 session dates are listed by section.
   - id: course_hours
     group: Required - Course information
     label: Course hours
@@ -91,31 +88,29 @@ items:
   - id: office_hours
     group: Required - Course information
     label: Student drop-in hours or office hours
-    status: covered
+    status: needs_review
     evidence:
       - label: Instructor information
         path: ../shared/INSTRUCTOR_INFORMATION/
-    note: Weekly office hours and appointment availability are listed.
+    note: Appointment instructions are available. Confirm the regular Spring office-hour schedule.
   - id: required_texts
     group: Required - Course information
     label: Required texts
     status: covered
     evidence:
-      - label: Textbooks and technology
-        path: COURSE_DETAILS/#textbooks-and-technology
+      - label: Course materials
+        path: COURSE_DETAILS/
     note: The syllabus explicitly identifies the required text or states that no textbook is required.
   - id: required_materials
     group: Required - Course information
     label: Other required materials or technology
     status: covered
     evidence:
-      - label: Textbooks and technology
-        path: COURSE_DETAILS/#textbooks-and-technology
+      - label: Course materials
+        path: COURSE_DETAILS/
       - label: Course format and online tools
         path: ../shared/policies/COURSE_DELIVERY/
-    note: >-
-      Required devices, software, and the need for assignment-platform access are identified. The
-      specific assignment platform remains intentionally unnamed while it is being selected.
+    note: The course lists materials and technology. The shared policy describes Blackboard access.
   - id: prerequisites
     group: Required - Course information
     label: Course prerequisites
@@ -135,19 +130,18 @@ items:
   - id: schedule
     group: Required - Course information
     label: Course schedule
-    status: covered
+    status: needs_review
     evidence:
-      - label: Dates and topics
+      - label: Preliminary course schedule
         path: SCHEDULE/
-    note: A dated weekly schedule is provided.
+    note: The schedule outlines course topics. Confirm the final week-by-week sequence and dates.
   - id: core_attributes
     group: Required - Course information
     label: CORE attributes, as applicable
     status: not_applicable
     evidence: []
     note: >-
-      Apply this item only when an official Course Finder section lists a CORE attribute. No CORE
-      attribute is listed for the course unless a course override below records one.
+      Course Finder lists no CORE attribute for these sections.
   - id: university_goals
     group: Required - Learning goals and outcomes
     label: University learning goals
@@ -167,19 +161,19 @@ items:
   - id: assignments
     group: Required - Assignments and grading
     label: Assignments
-    status: covered
+    status: needs_review
     evidence:
       - label: Coursework and grades
         path: ASSIGNMENTS_AND_GRADING/
-    note: The course's assessment types are identified.
+    note: The syllabus describes the planned coursework. Confirm the final list of required assessments.
   - id: assignment_points
     group: Required - Assignments and grading
     label: Assignment points or weights
-    status: covered
+    status: needs_review
     evidence:
-      - label: Coursework and grades
-        path: ASSIGNMENTS_AND_GRADING/
-    note: A course point plan gives possible points and approximate shares.
+      - label: Course point plan
+        path: ASSIGNMENTS_AND_GRADING/#course-point-plan
+    note: Confirm the Spring point plan, including the points or weights for each graded item.
   - id: ai_policy
     group: Required - Assignments and grading
     label: AI policy
@@ -207,27 +201,21 @@ items:
   - id: major_due_dates
     group: Required - Assignments and grading
     label: Major due dates
-    status: covered
+    status: needs_review
     evidence:
-      - label: Dates and topics
+      - label: Preliminary course schedule
         path: SCHEDULE/
-    note: >-
-      Major assessments and milestones appear on dated schedule rows; current course information
-      and the assessment platform provide exact submission times.
+    note: Confirm the Spring deadlines for major assignments and assessments.
   - id: feedback_dates
     group: Required - Assignments and grading
     label: Assignment feedback dates
-    status: covered
+    status: needs_review
     evidence:
       - label: Coursework and grades
         path: ASSIGNMENTS_AND_GRADING/
       - label: Feedback timing
         path: ../shared/policies/COURSE_EXPECTATIONS/#feedback-timing
-    note: >-
-      Automatically graded assignments return a score on the assignment platform after each
-      submitted attempt. Assignment grades are transferred manually to the Blackboard gradebook at
-      midterm and semester end. Quiz and exam feedback follows the close of all authorized testing
-      arrangements.
+    note: The shared policy describes feedback after timed assessments. Confirm course-specific feedback dates.
   - id: withdrawal_date
     group: Required - University deadlines
     label: Withdrawal date
@@ -237,7 +225,7 @@ items:
         path: ../shared/IMPORTANT_DATES/
       - label: Withdrawal instructions
         path: ../shared/policies/COURSE_ENROLLMENT/
-    note: The synchronized university calendar supplies the Fall 2026 withdrawal deadline.
+    note: The Spring 2027 Session 1 withdrawal deadline is March 19.
   - id: policies_resources
     group: Required - Policies and resources
     label: Updated policies and resources information
@@ -247,7 +235,7 @@ items:
         path: ../shared/policies/
       - label: Help and student services
         path: ../shared/STUDENT_RESOURCES/
-    note: Shared Fall 2026 policies and Roosevelt resources are provided once for every course.
+    note: Spring 2027 course policies and Roosevelt resources appear in the shared sections.
   - id: policy_acknowledgment
     group: Required - Policies and resources
     label: Student acknowledgment of policies and resources
@@ -272,7 +260,7 @@ items:
     label: Accessible headings and document structure
     status: covered
     evidence:
-      - label: Published course page
+      - label: Course overview
         path: ./
     note: The HTML and generated documents use semantic heading levels and structured sections.
   - id: descriptive_links
@@ -280,7 +268,7 @@ items:
     label: Descriptive hyperlink text
     status: covered
     evidence:
-      - label: Published course page
+      - label: Course overview
         path: ./
     note: Student-facing links use destination or task names instead of raw URLs.
   - id: accessible_color
@@ -288,7 +276,7 @@ items:
     label: Accessible use of color
     status: covered
     evidence:
-      - label: Published course page
+      - label: Course overview
         path: ./
     note: Color reinforces labels and links; it is not the sole carrier of meaning.
   - id: accessible_tables
@@ -314,7 +302,7 @@ items:
     label: Captioned videos
     status: not_applicable
     evidence:
-      - label: Published course page
+      - label: Course overview
         path: ./
     note: The public syllabus currently embeds no instructional videos. Recheck this item if video is added.
   - id: other_contact
@@ -324,22 +312,20 @@ items:
     evidence:
       - label: Instructor information
         path: ../shared/INSTRUCTOR_INFORMATION/
-    note: Telephone, mailbox, community contact, email, and follow-up instructions are provided.
+    note: Telephone, mailbox, email, and follow-up instructions are provided.
   - id: teaching_assistant
     group: Suggested - Course information
     label: Teaching assistant information
     status: not_applicable
     evidence: []
-    note: >-
-      Teaching assistants are used only in laboratory courses. All Fall 2026 syllabi declare
-      no_lab, so this item is not applicable.
+    note: Teaching assistants are used only in laboratory courses.
   - id: optional_resources
     group: Suggested - Course information
     label: Optional texts or resources
     status: covered
     evidence:
-      - label: Textbooks and technology
-        path: COURSE_DETAILS/#textbooks-and-technology
+      - label: Course materials
+        path: COURSE_DETAILS/
     note: Optional references are identified separately from required materials.
   - id: teaching_methodology
     group: Suggested - Course design
@@ -396,11 +382,11 @@ items:
   - id: extra_credit
     group: Suggested - Course policies
     label: Extra credit
-    status: covered
+    status: needs_review
     evidence:
       - label: Extra credit
         path: ../shared/policies/EXTRA_CREDIT/
-    note: Categories, eligibility, submission, and grading are explained.
+    note: The shared guide explains available categories. Confirm course participation, point values, and submission details.
   - id: in_class_behavior
     group: Suggested - Course policies
     label: In-class behavior
@@ -414,22 +400,17 @@ items:
     label: Assignment formatting
     status: needs_review
     evidence: []
-    note: >-
-      Revisit this item after the assignment platform is selected. Use a public general statement
-      only if one rule applies across assignments; otherwise keep formatting in assignment-specific
-      directions.
+    note: Confirm formatting requirements for the coursework that will be assigned this Spring.
   - id: assignment_submission
     group: Suggested - Course policies
     label: Assignment submission
-    status: covered
+    status: needs_review
     evidence:
       - label: Course expectations
         path: ../shared/policies/COURSE_EXPECTATIONS/
       - label: Coursework and grades
         path: ASSIGNMENTS_AND_GRADING/
-    note: >-
-      The selected assignment platform will own submission, while the Blackboard gradebook remains
-      the authoritative score record.
+    note: Confirm how students will submit each type of graded work.
   - id: late_work
     group: Suggested - Course policies
     label: Late assignments or missed exams
@@ -441,131 +422,130 @@ items:
   - id: detailed_schedule
     group: Suggested - Course schedule
     label: Detailed weekly course schedule
-    status: covered
+    status: needs_review
     evidence:
-      - label: Dates and topics
+      - label: Preliminary course schedule
         path: SCHEDULE/
-    note: The schedule gives weekly dates, topics, and work due.
+    note: Confirm dated topics, activity milestones, and work due each week.
   - id: schedule_disclaimer
     group: Suggested - Course schedule
     label: Schedule-change disclaimer
     status: covered
     evidence:
-      - label: Dates and topics
-        path: SCHEDULE/
-    note: The schedule carries the unconditional subject-to-change notice; the shared course-format policy states the instructor's authority and communication process.
+      - label: Changes to the syllabus
+        path: ../shared/policies/COURSE_DELIVERY/#changes-to-the-syllabus
+    note: The shared course-format policy gives the syllabus change notice and explains when updates are communicated.
 
 courses:
-  - directory: biostats
-    overrides:
-      assignment_points:
-        status: covered
-        note: >-
-          The instructor-approved Fall 2026 plan gives tutorial assignments 50 points and three
-          group quizzes 20 points each, for 110 total points. The page derives approximate shares
-          from the manifest and keeps extra credit outside the denominator.
-      major_due_dates:
-        status: needs_review
-        note: Tutorial deliverable deadlines and the three group-quiz dates still need confirmation.
-      assignment_formatting:
-        status: covered
-        evidence:
-          - label: Sample assessment problems
-            path: ASSIGNMENTS_AND_GRADING/#regular-assignment-details
-        note: >-
-          The course-specific Biology Problems OER link shows representative problem formats.
-          Each released assignment provides its exact directions and settings.
-      optional_resources:
-        note: Two LibreTexts biostatistics OER books, OpenIntro, OpenStax, and the former Triola text are listed as optional.
-      teaching_methodology:
-        note: The assessment philosophy and Google Sheets rationale explain the course's applied, accessible teaching method.
-  - directory: genetics
+  - directory: biol_301_lecture
     overrides:
       core_attributes:
         status: covered
         evidence:
           - label: Section information
             path: COURSE_DETAILS/#section-information
-        note: >-
-          BIOL 351-24A carries the official Natural Science CORE attribute. BIOL 451-24A is a
-          graduate course, so the student-facing table omits an inapplicable undergraduate CORE
-          entry while linking BIOL 351-24A to Roosevelt's Natural Science CORE description.
+        note: Course Finder lists Natural Science CORE for BIOL 301-20A.
       required_texts:
         evidence:
           - label: Textbook and technology
             path: COURSE_DETAILS/#textbook-and-technology
-        note: >-
-          The course uses Dr. Voss's free online LibreTexts OER textbook; students do not have to
-          purchase a physical copy or pay extra for course materials.
+        note: The lecture uses Campbell Biology and lists acceptable editions.
       required_materials:
         evidence:
           - label: Textbook and technology
             path: COURSE_DETAILS/#textbook-and-technology
-          - label: Course format and online tools
-            path: ../shared/policies/COURSE_DELIVERY/
-        note: >-
-          Blackboard access for course information and the gradebook, a device capable of reading
-          the OER, and the need for assignment-platform access are identified. The specific
-          assignment platform remains under consideration.
+        note: The lecture identifies Blackboard and Zoom access for the Tuesday remote option.
       optional_resources:
         status: not_applicable
         evidence: []
-        note: >-
-          No separate optional resource is assigned. The required free LibreTexts OER remains a
-          required text and does not become optional to satisfy this suggested checklist item.
+        note: The listed alternate editions satisfy the textbook requirement.
       assignment_formatting:
-        status: covered
         evidence:
-          - label: Sample assessment problems
-            path: ASSIGNMENTS_AND_GRADING/#regular-assignment-details
-        note: >-
-          The course-specific Biology Problems OER link shows representative problem formats.
-          Each released assignment provides its exact directions and settings.
-  - directory: biotech
+          - label: CREATE Writing Assignment
+            path: ASSIGNMENTS_AND_GRADING/#create-writing-assignment
+        note: The CREATE Writing Assignment describes its required work. Confirm formats for the remaining graded work.
+  - directory: biol_301_lab
     overrides:
       core_attributes:
-        status: not_applicable
-        note: BIOL 480 is a graduate course, so undergraduate CORE attributes are not applicable.
-      feedback_dates:
         status: covered
         evidence:
-          - label: Project feedback sequence
-            path: PROJECTS/#project-feedback-sequence
-          - label: Dated project sequence
-            path: SCHEDULE/
-          - label: Feedback timing
-            path: ../shared/policies/COURSE_EXPECTATIONS/#feedback-timing
-        note: >-
-          The dated BIOL 480 project sequence identifies when initial idea feedback is applied to
-          the response and selection steps and when pitch evaluation informs the group project.
-          Automatically graded work and class-wide assessment feedback follow the shared timing.
+          - label: Section information
+            path: COURSE_DETAILS/#section-information
+        note: Course Finder lists Natural Science CORE for BIOL 301-20B.
       required_texts:
         evidence:
-          - label: Textbook and technology
-            path: COURSE_DETAILS/#textbook-and-technology
-        note: The syllabus explicitly states that no textbook is required.
+          - label: Lab materials and attire
+            path: COURSE_DETAILS/#lab-materials-and-attire
+        note: The required reading materials include the lab manuals available in Blackboard.
       required_materials:
         evidence:
-          - label: Textbook and technology
-            path: COURSE_DETAILS/#textbook-and-technology
-          - label: Course format and online tools
-            path: ../shared/policies/COURSE_DELIVERY/
-        note: >-
-          Blackboard access for course information and the gradebook, online presentation and
-          response tools, a suitable computer, and the need for assignment-platform access are
-          identified. The specific assignment platform remains under consideration.
+          - label: Lab materials and attire
+            path: COURSE_DETAILS/#lab-materials-and-attire
+        note: The syllabus lists required attire, PPE, a notebook, a marker, and the lab manuals.
+      optional_resources:
+        status: not_applicable
+        evidence: []
+        note: The course identifies required lab materials.
+      teaching_assistant:
+        status: needs_review
+        note: Confirm whether a teaching assistant is assigned to BIOL 301-20B and how students can contact them.
+      extra_credit:
+        evidence:
+          - label: Course point plan
+            path: ASSIGNMENTS_AND_GRADING/#course-point-plan
+          - label: Extra credit
+            path: ../shared/policies/EXTRA_CREDIT/
+        note: The Major Extra Credit assignment applies to the lecture. Confirm whether the lab offers other extra credit.
+      assignment_formatting:
+        evidence:
+          - label: Reports and presentations
+            path: ASSIGNMENTS_AND_GRADING/#reports-and-presentations
+        note: The preliminary syllabus describes lab reports and presentations. Confirm the Spring formats.
+  - directory: bchm_355_lecture
+    overrides:
+      required_texts:
+        evidence:
+          - label: Textbooks and technology
+            path: COURSE_DETAILS/#textbooks-and-technology
+        note: The course uses a free online LibreTexts biochemistry textbook.
+      required_materials:
+        evidence:
+          - label: Textbooks and technology
+            path: COURSE_DETAILS/#textbooks-and-technology
+        note: The syllabus identifies the course platforms and the molecular visualization software.
       optional_resources:
         evidence:
-          - label: Textbook and technology
-            path: COURSE_DETAILS/#textbook-and-technology
-        note: The current third edition of Clark et al. is clearly labeled as an optional background reference.
-      assignment_formatting:
-        status: covered
+          - label: Textbooks and technology
+            path: COURSE_DETAILS/#textbooks-and-technology
+        note: The syllabus lists the optional print textbook and supplemental references.
+      assignment_points:
+        note: Confirm the points or weights for each graded item and any differences between BCHM 355 and BCHM 455.
+  - directory: bchm_356_lab
+    overrides:
+      required_texts:
         evidence:
-          - label: Biotechnology company projects
-            path: PROJECTS/
-          - label: Talking points
-            path: TALKING_POINTS/
-        note: >-
-          The project and talking-point pages provide format, organization, visual, and submission
-          requirements for the course's major assignments.
+          - label: Lab materials and optional reading
+            path: COURSE_DETAILS/#lab-materials-and-optional-reading
+        note: The lab manual is available in Blackboard. The listed books are optional.
+      required_materials:
+        evidence:
+          - label: Lab materials and optional reading
+            path: COURSE_DETAILS/#lab-materials-and-optional-reading
+          - label: Lab attendance and preparation
+            path: COURSE_DETAILS/#lab-attendance-and-preparation
+        note: The syllabus identifies the lab manual, notebook, and protective equipment.
+      optional_resources:
+        evidence:
+          - label: Lab materials and optional reading
+            path: COURSE_DETAILS/#lab-materials-and-optional-reading
+        note: The syllabus distinguishes optional reading and video resources from required lab materials.
+      teaching_assistant:
+        status: needs_review
+        note: Confirm whether a teaching assistant is assigned to this lab and how students can contact them.
+      assignment_points:
+        note: Confirm the points or weights for each graded item and any differences between BCHM 356 and BCHM 456.
+      assignment_formatting:
+        evidence:
+          - label: Lab Summaries
+            path: ASSIGNMENTS_AND_GRADING/#lab-summaries
+        note: The preliminary syllabus explains the Lab Summaries format. Confirm the Spring formats for other work.

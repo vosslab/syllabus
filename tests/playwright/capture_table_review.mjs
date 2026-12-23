@@ -14,6 +14,10 @@ const SITE_ROOT = path.join(REPO_ROOT, "site");
 const OUTPUT_PARENT = path.join(REPO_ROOT, "output");
 const OUTPUT_ROOT = path.join(OUTPUT_PARENT, "table_review");
 const SCREENSHOT_ROOT = path.join(OUTPUT_ROOT, "screenshots");
+const TERMS = new Map([
+	["spring_2027", "Spring 2027"],
+	["fall_2026", "Fall 2026 archive"],
+]);
 
 const STATES = [
 	{
@@ -155,9 +159,18 @@ function renderIndex(records) {
 		return `<li><a href="contact_sheet_${state.name}.html">${escapeHtml(state.name)}</a></li>`;
 	}).join("\n");
 	const uniqueTables = new Set(records.map((record) => `${record.route}#${record.tableIndex}`));
+	const counts = [...TERMS].map(([term, name]) => {
+		const tables = [...uniqueTables].filter((table) => table.startsWith(`/${term}/`));
+		return `${name}: ${tables.length}`;
+	});
+	const sharedCount = [...uniqueTables].filter((table) => !TERMS.has(table.split("/")[1])).length;
+	if (sharedCount) {
+		counts.push(`Site-wide: ${sharedCount}`);
+	}
 	const profiles = [...new Set(records.map((record) => record.profile))].sort();
 	const body = `<h1>Rendered syllabus table review</h1>
 <p>${uniqueTables.size} tables captured in ${STATES.length} viewport/theme states.</p>
+<p>${escapeHtml(counts.join(" | "))}</p>
 <p>Profiles: ${escapeHtml(profiles.join(", "))}</p>
 <ul class="review-links">${links}</ul>
 <p><a href="table_report.json">Machine-readable measurements</a></p>`;
@@ -308,6 +321,9 @@ assert.equal(path.dirname(OUTPUT_ROOT), OUTPUT_PARENT);
 const routes = collectHtmlPaths(SITE_ROOT)
 	.filter((htmlPath) => fs.readFileSync(htmlPath, "utf8").includes("<table"))
 	.map(routeFromHtmlPath);
+for (const [term, name] of TERMS) {
+	assert.ok(routes.some((route) => route.startsWith(`/${term}/`)), `No built tables for ${name}`);
+}
 const siteServer = await startStaticServer(SITE_ROOT);
 let browser;
 

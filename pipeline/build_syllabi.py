@@ -15,9 +15,6 @@ import build_lib.syllabus_content
 import build_lib.syllabus_rendering
 
 
-ACTIVE_TERM_DIRECTORY = "fall_2026"
-
-
 #============================================
 def get_repo_root() -> pathlib.Path:
 	"""Return the repository root reported by Git."""
@@ -63,7 +60,7 @@ def parse_args() -> argparse.Namespace:
 
 #============================================
 def main() -> None:
-	"""Build active course manifests into complete downloadable files."""
+	"""Build every registered course into complete downloadable files."""
 	args = parse_args()
 	repo_root = get_repo_root()
 	# The shared Markdown configuration names its extension from the repository root so
@@ -72,8 +69,6 @@ def main() -> None:
 	if repo_root_text not in sys.path:
 		sys.path.insert(0, repo_root_text)
 	docs_root = repo_root / "site_docs"
-	# ASVS 2.1.1 and 2.2.1: select the documented source authority directly.
-	active_term_root = docs_root / ACTIVE_TERM_DIRECTORY
 	downloads_dir = docs_root / "downloads"
 	reference_path = repo_root / "pipeline" / "syllabus_reference.docx"
 	# ASVS 2.1.1 and 2.2.1: keep the accepted DOCX transforms as a closed, documented list.
@@ -100,15 +95,7 @@ def main() -> None:
 	markdown_extensions, markdown_extension_configs = (
 		build_lib.syllabus_content.load_markdown_configuration(mkdocs_config_path)
 	)
-	manifest_paths = sorted(active_term_root.rglob("syllabus.yml"))
-	if not manifest_paths:
-		raise RuntimeError(
-			f"No syllabus.yml manifests found under site_docs/{ACTIVE_TERM_DIRECTORY}"
-		)
-	manifests = [
-		build_lib.syllabus_model.load_manifest(manifest_path, docs_root)
-		for manifest_path in manifest_paths
-	]
+	manifests = build_lib.syllabus_model.load_registered_manifests(docs_root)
 	for manifest in manifests:
 		build_lib.syllabus_content.validate_course_learning_framework(
 			manifest.sections,

@@ -20,14 +20,12 @@
 |-- package.json             Playwright audit dependencies and command
 |-- pip_requirements*.txt    Python runtime and development dependencies
 |-- Brewfile                 macOS document-rendering tools
-|-- run_web_server.sh        Local production-shaped preview
-|-- source_me.sh             Python 3.12 environment bootstrap
-`-- run_playwright_tests.sh  Browser audit front door
+`-- source_me.sh             Python 3.12 environment bootstrap
 ```
 
 ```text
 launchers/
-`-- sync_calendars.py        Refreshes configured online calendar snapshots
+`-- sync_calendars.py        Refreshes dates, course schedules and points
 ```
 
 ## Public source tree
@@ -41,19 +39,27 @@ site_docs/
 |   |-- images/                      Protein logo and light/dark instructor portraits
 |   |-- javascripts/accessibility.js Accessible table behavior
 |   `-- stylesheets/                 Website and PDF presentation
+|-- spring_2027/
+|   |-- index.md                     Sole active-term overview
+|   |-- biol_301_lecture/             BIOL 301-20A sources
+|   |-- biol_301_lab/                 BIOL 301-20B sources
+|   |-- bchm_355_lecture/             BCHM 355/455 sources
+|   |-- bchm_356_lab/                 BCHM 356/456 sources
+|   `-- shared/                      Current policies, instructor, dates, and services
 |-- fall_2026/
-|   |-- index.md                     Active-term overview
+|   |-- index.md                     Frozen archive overview
 |   |-- biostats/                    BIOL 318/418 sources
 |   |-- genetics/                    BIOL 351/451 sources
 |   |-- biotech/                     BIOL 480 sources
 |   `-- shared/
-|       |-- IMPORTANT_DATES.md       Public wrapper for synchronized dates
+|       |-- IMPORTANT_DATES.md       Public wrapper for frozen Fall dates
 |       |-- INSTRUCTOR_INFORMATION.md
 |       |-- STUDENT_RESOURCES.md     Student-services overview
 |       |-- student_services/        Task-focused student-service topics
-|       |-- fragments/               Edit-once term, contact, assessment, discussion, and lab content
+|       |-- fragments/               Frozen term, contact, assessment, discussion, and lab content
+|       |   `-- archive/              Tracked historical points and university dates
 |       `-- policies/                Canonical Dr. Voss policy topics
-|-- generated/                       Ignored synchronized fragments
+|-- generated/                       Ignored points tables and university dates
 `-- downloads/                       Ignored generated PDF and DOCX files
 ```
 
@@ -64,6 +70,9 @@ also contain `DISCUSSION_MARKS.md`. Biotechnology additionally has
 [site_docs/fall_2026/biotech/PROJECTS.md](../site_docs/fall_2026/biotech/PROJECTS.md) and
 [site_docs/fall_2026/biotech/TALKING_POINTS.md](../site_docs/fall_2026/biotech/TALKING_POINTS.md)
 for its course-specific project and presentation expectations.
+The explicit registry in `pipeline/build_lib/terms.py` lists four Spring courses and three Fall
+archive courses. Their seven manifests produce 14 unique PDF/DOCX downloads; BIOL 301 section
+suffixes distinguish its lecture and lab filenames. Fall sources retain their public routes.
 Course palette preferences and metadata edit locations are in [COURSE_COLORS.md](COURSE_COLORS.md).
 The shared `INSTRUCTOR_INFORMATION.md` is linked from every course landing page and listed once in
 each course manifest; instructor facts remain in its include-only fragments rather than in course
@@ -96,7 +105,9 @@ pipeline/
 |   |-- docx_image_layout.lua            Portable image metadata to native DOCX sizing
 |   `-- docx_line_breaks.lua             Documented HTML breaks to native DOCX breaks
 `-- build_lib/
-    |-- calendar_sync.py                 Online calendar refresh coordination
+    |-- terms.py                         Approved terms, courses, and sole active term
+    |-- calendar_sync.py                 Active Sheets refresh and archive comparison coordination
+    |-- course_points.py                 Course totals, subtotals and student points tables
     |-- external_links.py                Static website external-link attributes
     |-- google_sheets.py                 Bounded, redirect-validated CSV exports
     |-- biostats_schedule.py             Biostatistics schedule parsing and rendering
@@ -159,7 +170,8 @@ The following paths are outputs, not editable sources:
 
 - `site/` - complete MkDocs output uploaded to GitHub Pages.
 - `site_docs/downloads/` - generated student PDF and DOCX files.
-- `site_docs/generated/` - synchronized important-dates Markdown.
+- `site_docs/generated/` - configured active-term synchronized dates and points fragments.
+- `department_checklists/` - generated department-submission Markdown, DOCX, and PDF files.
 - `output/` - optional local archives and other generated output.
 
 The ignored top-level `raw/` directory is not a generated artifact or a source subtree. It may

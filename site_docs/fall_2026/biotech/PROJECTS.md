@@ -1,166 +1,141 @@
 # Biotechnology company projects
 
-The company project is the centerpiece of the course. First, you will develop your own
-biotechnology proposal for a hypothetical company and present it in the Shark Tank Assignment.
-Then you will join a team to develop one proposal into a scientific presentation and business
-plan. Your idea should be ambitious, scientifically specific, plausible, and worth pursuing.
+The **Shark Tank Assignment** gives each student four minutes to convince classmates to join a
+hypothetical biotechnology company. I want to know what problem the company would solve, how the
+biology would work and why anyone would buy the product.
 
-The directions and links for each assignment give its deadline, submission method, format limits,
-and any required form or rubric. The expectations on this page apply throughout the project.
+This is a library research project. No laboratory experiments are required. Start with an
+ambitious idea, then use the scientific literature to make a case that it could work.
+
+The [course point plan](ASSIGNMENTS_AND_GRADING.md#course-point-plan) lists each grade and the
+credit for completing each form. Check the [schedule](SCHEDULE.md) for dates. Each assignment
+gives the submission instructions, format limits and any required forms or rubrics.
 
 ## Project feedback sequence
 
-I will give you feedback on your three proposed ideas before you choose one. Your instructor and
-classmates evaluate the Shark Tank Assignment separately. Use that evaluation as your group develops
-the proposal into a company. The [course schedule](SCHEDULE.md) shows when you receive, respond to,
-and use the feedback.
+I read each student's Three Project Ideas and respond before the student chooses one. Use my
+comments to fill out the One Good Idea Form. The schedule calls this the One Great Idea Form.
+
+I grade the Shark Tank Assignment separately from the class. Each student also completes the
+Shark Tank Peer Evaluation Forms for classmates' presentations. The Executive Summary and the
+Milestones and Competition Form are due the following week. When groups form, revisit the
+feedback on the proposal the group chooses.
 
 ## Individual company project
 
-The individual company project is worth 88 points. You will move from several possible ideas to
-one supported proposal, then present it in the Shark Tank Assignment. Convince your classmates that
-the problem matters, the biotechnology can work, and the company is worth developing in the group
-project.
+### Three Project Ideas
 
-### Required work and points
+Propose three distinct products or processes that use modern biotechnology. Turning in the
+three ideas on time earns its own credit. I grade the ideas separately for scientific fit,
+practicality, specificity, market need and competition.
 
-| Required work | What is expected | Points |
-| --- | --- | ---: |
-| Three Project Ideas | Propose three distinct modern-biotechnology products that address specific problems | 2 |
-| Instructor evaluation of the ideas | Scientific fit, practicality, specificity, market need, and competition | 10 |
-| One Great Idea Form | Choose one proposal and respond to the initial feedback | 2 |
-| Executive Summary | Present the problem, product, science, market, competition, and milestones | 25 |
-| Milestones and Competition Form | Identify development steps and compare direct and indirect alternatives | 2 |
-| Shark Tank Assignment | Explain and defend the proposal in a clear, visual, persuasive presentation | 20 |
-| Shark Tank Assignment peer-evaluation forms | Give useful evaluations of your classmates' presentations | 2 |
-| Shark Tank Assignment peer grade | Classmates evaluate the proposal and presentation | 25 |
-| **Total** |  | **88** |
+For each idea, start with the biology. Which organism, cell, gene, protein, pathway or molecular
+method makes the product work? A device, conventional drug, supplement or traditional remedy
+doesn't automatically qualify. If an idea falls outside the course, use my feedback to rethink
+it in terms of molecular or cellular biotechnology.
 
-### Project idea requirements
+I look for answers to these questions in each proposal.
 
-Each idea must propose a product or process that uses a biological system, organism, cell, gene,
-protein, or other biological component. A generic device, conventional drug, supplement, or
-traditional remedy is not automatically a modern-biotechnology project. If your first idea falls
-outside the course, use the feedback to redesign it around molecular or cellular biotechnology.
-
-For each idea, you should be able to answer:
-
-- What specific problem does the company address, and who or what is affected?
-- What product or process will the company create?
-- Which organism, cell, gene, protein, pathway, or molecular method makes it work?
-- Can the proposal be pursued with current or realistically developing technology?
-- Who would use or purchase it?
-- What existing product, method, or indirect alternative already addresses the problem?
-- Why would your approach be more effective, practical, affordable, or useful?
-
-This is a library-research project; you are not expected to conduct laboratory experiments. You
-are expected to replace vague claims with specific biological mechanisms and credible evidence.
-
-### Executive summary requirements
-
-The executive summary must stand on its own as a concise company proposal. A reader should be able
-to identify:
-
-- the company and product;
-- the specific problem, its importance, and the people or systems affected;
-- the relevant scientific background;
-- how the biotechnology works, including specific biological components or methods;
-- why the proposed solution fits the problem and is scientifically plausible;
-- the intended users or market and how the company could sustain the product;
-- direct and indirect competition and the proposal's advantage; and
-- the major milestones needed to develop the idea.
-
-Support important claims with appropriate sources and quantitative evidence when it is available.
-Write for scientifically trained readers who may not know your specialty. Clear organization,
-specific language, accurate science, readable formatting, and genuine belief in the proposal all
-matter. Follow the shared
-[academic-integrity policy](../shared/policies/ACADEMIC_INTEGRITY.md) when using AI or other help.
+- What specific problem does the company address? Who or what does it affect?
+- What will the company make, and how will the biological component do its job?
+- Could the company do this with technology available now or in development?
+- Who would use the product? Who would pay for it?
+- What do those people do about the problem now? Include indirect alternatives.
+- Why would someone switch? Would the product work better, cost less or be easier to use?
 
 ### Shark Tank Assignment
 
-Your Shark Tank Assignment is a four-minute company pitch. Slides are due six hours before class,
-as shown in the [course schedule](SCHEDULE.md).
+**Slides are due six hours before class.** The presentation lasts four minutes.
 
-The pitch should recruit classmates to the group project. It must:
+Introduce the presenter and the company. Give classmates a reason to care about the problem
+before introducing the product. Explain the science in enough detail for the class to judge
+whether it could work. Show how the product differs from what a customer can already buy or do.
 
-- identify you, the company, and the proposed product;
-- establish the problem before presenting the product as the solution;
-- explain enough science to make the proposal credible;
-- show what distinguishes the product from competing approaches;
-- use readable visuals, short phrases, and cited sources;
-- tell one connected story with a beginning, middle, and end;
-- use your own spoken words instead of reading the slides; and
-- prepare you to answer questions about the proposal.
+Use readable visuals, short phrases and cited sources. Tell one story with a beginning, middle
+and end. Speak in your own words and be ready for questions. Reading slides aloud leaves very
+little time to explain why this company is worth a classmate's time.
 
-Your instructor and classmates score the Shark Tank Assignment separately. A strong presentation
-combines scientific depth, a clear story, and visible enthusiasm. Help the audience understand how
-the idea works and why you care about it.
+My grade and the peer grade both reflect the proposal and the presentation. I look for
+scientific depth, a clear explanation and genuine enthusiasm for the idea.
+
+### Executive summary requirements
+
+The Executive Summary has to make sense to a scientifically trained reader who missed the
+Shark Tank Assignment and may know very little about the specialty. It must stand on its own.
+
+- Name the company and the product.
+- Explain the problem, why it matters and whom or what it affects.
+- Give enough scientific background to explain the biological components and methods.
+- Show why this approach fits the problem and why the science is plausible.
+- Identify the market and explain how the company could keep supplying the product.
+- Compare the product with direct and indirect competitors. Explain its advantage.
+- Lay out the major steps from the idea to a working product.
+
+Support important claims with credible sources and numbers whenever they're available. I look for
+accurate science, specific language, clear organization, readable formatting and a convincing
+case for the proposal. Follow the [academic integrity policy](../shared/policies/ACADEMIC_INTEGRITY.md)
+when using AI or other help.
+
+### Milestones and Competition Form
+
+Identify the steps the company would have to complete to develop the product. Compare it with
+both direct competitors and other ways a customer could solve the same problem.
 
 ## Group company project
 
-The group project is worth 91 points. Your team selects one company from the individual proposals
-and may revise its name, product, market, or scientific strategy. Develop the group proposal beyond
-the original pitch by adding scientific depth, evidence, milestones, management, and investment
-logic.
+Each group chooses one of the individual proposals. The group can change the company name,
+product, market or scientific approach. The original presentation is a starting point. The
+group now has to show what evidence supports the science, who can do the work, what comes
+next and why someone would invest.
 
-### Required work and points
-
-| Required work | What is expected | Points |
-| --- | --- | ---: |
-| Company Vision Report (Form) | Define the shared company, product, problem, scientific direction, and member contributions | 2 |
-| Group Presentation | Present an integrated scientific and commercial case | 25 |
-| Group Presentation Peer-Evaluation Form | Evaluate the other groups' presentations | 2 |
-| Group Presentation peer grade | Classmates evaluate the group's proposal and presentation | 25 |
-| Member Contribution Form | Document how each member supported the shared work | 2 |
-| Contribution peer score | Teammates evaluate each member's contribution | 10 |
-| Business Plan | Combine the scientific, market, management, and investment case | 25 |
-| **Total** |  | **91** |
+Use the Group Vision Report Form to agree on the problem, the product, the scientific direction
+and what each member will contribute. The schedule lists this as the Company Vision Report.
 
 ### Teamwork requirements
 
-Build the presentation and business plan together. Your team is expected to:
+Start the Group Presentation and Group Business Plan early. Keep both in shared documents.
+Agree on the science, terminology, evidence, visual style and company strategy so the two
+documents describe the same company.
 
-- begin both products early and keep them in shared documents;
-- agree on the company's terminology, evidence, visual style, and strategy;
-- have at least two members review each major section;
-- use roles such as coordinator, researcher, formatter, and editor when useful;
-- make every member responsible for both scientific work and communication; and
-- revise the final products so they read and sound like one company created them.
+Every member shares responsibility for the science and for explaining it. Assign roles such as
+coordinator, researcher, formatter or editor when they help. Have at least two people review
+each major section. Revise the plan and presentation as a whole so the parts fit.
 
-Peer contribution scores reflect the quality and reliability of each person's work, including
-research, writing, review, coordination, problem solving, and support for the team. A name on the
-final submission does not show how much each person contributed.
+A list of names on the last page tells me very little about who did the work. Use the Group
+Member Contribution Form to describe each person's research, writing, review, coordination,
+problem solving and help with the rest of the team's work. Teammates grade the quality and
+reliability of each member's contribution.
 
 ### Group presentation requirements
 
-The group presentation must:
+The science is the center of the Group Presentation. By the end, the class should understand
+what the product does and have enough evidence to judge whether the company can make it work.
 
-- establish the problem and its importance;
-- explain the biotechnology in enough depth for the class;
-- identify the biological components, methods, and evidence supporting the product;
-- introduce the product as a solution to the stated problem;
-- compare it with direct and indirect competitors;
-- explain the market, development milestones, and path forward;
-- give every member a meaningful speaking role; and
-- tell a connected story rather than a sequence of unrelated individual speeches.
+- Establish the problem and why it matters.
+- Introduce the product and explain how it addresses that problem.
+- Identify the biological components and methods. Explain the evidence behind them.
+- Compare direct competitors and indirect alternatives.
+- Describe the market, the development milestones and what the company would do next.
+- Give every member a meaningful speaking role. Connect each person's part to the next.
 
-The science is the center of the presentation. The instructor and classmates score the presentation
-separately. Timing, submission, and peer-evaluation procedures will be announced before the
-presentation.
+I grade the presentation separately from the class. Each student also completes the Group
+Presentation Eval Forms for the other groups. I'll announce the time limit, submission
+instructions and peer evaluation procedures before the presentations.
 
 ### Business plan requirements
 
-The business plan must make a complete, evidence-based case for the company. It must address:
+The Group Business Plan must give a prospective investor enough evidence to evaluate the
+company. Include all of the following.
 
-- an executive summary that can stand on its own;
-- the problem and relevant business and scientific background;
-- a specific explanation of the product and its biotechnology;
-- market need, product niche, and direct and indirect competition;
-- development milestones and the evidence needed to reach them;
-- the management team and how each person's expertise supports the milestones;
-- an investment and financial summary; and
-- professional organization, figures, tables, citations, and writing.
+- An executive summary that can stand on its own
+- The problem and the business and scientific background
+- The product and a specific explanation of the biotechnology behind it
+- The market need, the product's niche and the direct and indirect competition
+- The development milestones and the evidence needed to reach each one
+- The management team and how each person's expertise helps meet those milestones
+- An investment and financial summary
 
-Use the section order, formatting rules, and scoring criteria announced for the business plan.
-Before the deadline, check the uploaded document to make sure format conversion did not alter its
-pages, figures, tables, or references.
+I grade the science and the business case, including the organization, figures, tables,
+citations and writing. Follow the announced section order, formatting rules and scoring
+criteria. Before the deadline, open the uploaded file and check the pages, figures, tables
+and references. File conversion can change all four.

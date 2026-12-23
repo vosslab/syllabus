@@ -78,8 +78,8 @@ separately taught lab's attendance policy.
 allowlisted status, and lab wording is edited only in the lab fragment. New lab states require an
 explicit model and documentation change rather than being inferred from course names or prose.
 
-**Owner.** `site_docs/fall_2026/*/syllabus.yml`,
-`site_docs/fall_2026/shared/fragments/labs/LAB_ATTENDANCE.md`, and
+**Owner.** `site_docs/spring_2027/*/syllabus.yml`,
+`site_docs/spring_2027/shared/fragments/labs/LAB_ATTENDANCE.md`, and
 `pipeline/build_lib/syllabus_model.py`.
 
 ### Split student services by task behind one overview
@@ -96,8 +96,8 @@ entry route without creating course-specific copies.
 overview link, MkDocs navigation entry, manifest entry for every course, and browser-route coverage.
 Complete PDF and DOCX syllabi retain every service topic once.
 
-**Owner.** `site_docs/fall_2026/shared/STUDENT_RESOURCES.md`,
-`site_docs/fall_2026/shared/student_services/`, `site_docs/fall_2026/*/syllabus.yml`, and
+**Owner.** `site_docs/spring_2027/shared/STUDENT_RESOURCES.md`,
+`site_docs/spring_2027/shared/student_services/`, `site_docs/spring_2027/*/syllabus.yml`, and
 `mkdocs.yml`.
 
 ### Derive table widths from content through one shared calculator
@@ -140,7 +140,7 @@ horizontal scrollbar. Authors use an explicit `<br>` only when a long section ma
 from a stable cross-format new line. The DOCX renderer converts that exact token to a native line
 break instead of passing arbitrary HTML through to Word.
 
-**Owner.** `site_docs/fall_2026/*/COURSE_DETAILS.md`,
+**Owner.** `site_docs/spring_2027/*/COURSE_DETAILS.md`,
 `site_docs/assets/stylesheets/site.css`, `pipeline/pandoc_filters/docx_line_breaks.lua`, and
 `docs/FILE_FORMATS.md`.
 
@@ -159,7 +159,7 @@ the same instructor material across courses.
 end after their course-specific content, and PDF/DOCX composition includes the shared page as a
 normal ordered section rather than using an embedded-heading link exception.
 
-**Owner.** `site_docs/fall_2026/shared/INSTRUCTOR_INFORMATION.md`, the three course landing pages and
+**Owner.** `site_docs/spring_2027/shared/INSTRUCTOR_INFORMATION.md`, the active course landing pages and
 manifests, `mkdocs.yml`, and `pipeline/build_lib/syllabus_content.py`.
 
 ### Pair Genetics schedule colors with quiz and assignment numbers
@@ -200,7 +200,7 @@ page count.
 **Consequence.** Every course manifest owns a concise `short_name`. New heading levels do not enter
 the footer unless they remain useful and legible across a complete rendered-PDF review.
 
-**Owner.** `site_docs/fall_2026/*/syllabus.yml`, `pipeline/build_lib/syllabus_model.py`, and
+**Owner.** `site_docs/spring_2027/*/syllabus.yml`, `pipeline/build_lib/syllabus_model.py`, and
 `site_docs/assets/stylesheets/syllabus_pdf.css`.
 
 ### Use one instructor image source with a website-only dark-theme substitution
@@ -224,43 +224,66 @@ class; the DOCX Pandoc filter translates the generic width metadata into Pandoc'
 width. No renderer infers presentation from surrounding table text.
 
 **Owner.** `docs/FILE_FORMATS.md`,
-`site_docs/fall_2026/shared/fragments/INSTRUCTOR_CONTACT_DETAILS.md`, and
+`site_docs/spring_2027/shared/fragments/INSTRUCTOR_CONTACT_DETAILS.md`, and
 `pipeline/pandoc_filters/docx_image_layout.lua` plus the website/PDF stylesheets.
 
 ### Keep complete course PDFs under 1 MiB
 
-**Decision.** Generate temporary, downsampled JPEG copies of the recurring instructor portrait and
-forklift illustration for PDF rendering only. Require every complete course PDF to remain below
-1 MiB.
+**Decision.** Generate temporary JPEG copies for the instructor portrait and forklift illustration.
+Use their print widths and a limit of 300 pixels per inch. Keep smaller images at native resolution.
+Require every complete course PDF to remain below 1 MiB.
 
 **Why.** The original PNGs each exceed 3 MiB, and WeasyPrint embeds their source pixel data even
 when CSS displays them smaller. PDF-sized copies preserve the full-resolution website and DOCX
 images while keeping student downloads small.
 
-**Consequence.** The PDF renderer owns the two image-size profiles and checks the finished PDF
-against the stated limit. If another image or font pushes an export to 1 MiB, reduce the embedded
-resource before publishing.
+**Consequence.** The PDF renderer uses the Markdown image classes and `data-document-width`,
+encodes at JPEG quality 85 and checks the file size. If another image or font pushes an export to
+1 MiB, reduce the embedded resource before publishing.
 
 **Owner.** `pipeline/build_lib/syllabus_rendering.py` and `docs/FILE_FORMATS.md`.
 
-### Refresh online calendars through one command
+### Refresh dates, schedules and points through one command
 
 **Decision.** Use `launchers/sync_calendars.py` as the local command and
-`pipeline/build_lib/calendar_sync.py` for calendar refresh logic. Its default refreshes university
-dates, Biostatistics, BIOL 480, and Genetics into Markdown snapshots. Local and GitHub Pages builds
-invoke that default before generating any documents or website content.
+`pipeline/build_lib/calendar_sync.py` for the read-only pull. Its default refreshes only sources
+configured for the active term, currently the Spring university calendar. Spring course schedule and
+points worksheets await confirmation. Local and GitHub Pages builds invoke that default before
+generating documents and website content.
 
-**Why.** Builds should use current spreadsheet data automatically, without requiring a refresh
-flag. Each published schedule page links to its spreadsheet source.
+**Why.** The instructor edits these values in Sheets. Points tables determine which assessments
+count and how much they are worth. Schedules supply dates. Each worksheet-backed schedule links to
+its source worksheet; preliminary Spring schedules remain tracked Markdown.
 
 **Consequence.** Validate all selected exports and run rendered Markdown through the canonical
 `tests/fix_ascii_compliance.py` fixer before writing any snapshot. Use atomic replacement, and
-review each changed `SCHEDULE.md` diff before committing. Every build depends on all four sheets
-being available and valid.
+review each changed `SCHEDULE.md` diff before committing. Every selected worksheet must be available
+and valid. Archive comparisons require explicit `--term fall_2026` and write only beneath
+`output/calendar_comparison/fall_2026/`; frozen Fall sources and public generated includes remain
+unchanged. Check subtotals and section totals before publishing, and discard the two personal
+columns.
 
 For BIOL 480, preserve the source `Assign` and `Assignments Due` columns separately. Their names do
 not establish that every `Assign` value is due on the row's date.
 
 **Owner.** `launchers/sync_calendars.py`, `pipeline/build_lib/calendar_sync.py`,
-`pipeline/build_lib/google_sheets.py`,
+`pipeline/build_lib/google_sheets.py`, `pipeline/build_lib/course_points.py`,
 `pipeline/build_site.py`, and `docs/FILE_FORMATS.md`.
+
+### Register one active term and frozen archives
+
+**Decision.** Use an explicit term/course registry with Spring 2027 as the only active term.
+Build four active and three archived manifests together as seven PDF/DOCX pairs, with 14 unique
+download filenames. Preserve Fall names and retain BIOL 301-20A/20B section suffixes.
+
+**Why.** The migration moves existing instructor syllabi into MkDocs while keeping historical
+course URLs and downloads available without treating old worksheets as current data.
+
+**Consequence.** Current shared content belongs under `spring_2027/shared/`. Fall schedules and
+four former generated date/points fragments remain tracked snapshots; normal builds do not read
+Fall Sheets. Only configured active sources refresh, currently Spring university GID `1090334076`.
+Use `assessments: [course_specific]` alone for the universal overview when course Markdown owns
+detailed rules; do not derive absent quizzes/exams from a preliminary grading plan.
+
+**Owner.** `pipeline/build_lib/terms.py`, `pipeline/build_lib/calendar_sync.py`,
+`pipeline/build_lib/syllabus_model.py`, and [USAGE.md](USAGE.md).

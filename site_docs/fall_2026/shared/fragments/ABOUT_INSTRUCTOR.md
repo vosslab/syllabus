@@ -1,10 +1,12 @@
 ## About your instructor
 
 I studied mathematics and physics before earning a Ph.D. in molecular biophysics and biochemistry
-from Yale University. Biology, quantitative reasoning, and programming all shape how I teach.
+at Yale. I used to develop cryo-EM software and study the geometry of proteins. I still use
+math and programming to teach biology.
 
-My grant-supported Open Educational Resources work creates free, dynamic biochemistry and genetics
-problems shared through [Biology Problems](https://biologyproblems.org) and
-[LibreTexts](https://libretexts.org): materials designed to be better for learning, not merely free.
-Earlier, I developed cryo-EM software and studied protein geometry; outside academia, I build Lego
-with [NILTC](https://www.niltc.org).
+With grant support, I write biochemistry and genetics problems that change from one attempt
+to the next. I want students to get another chance to work through the same idea with a
+different problem. These free, open educational resources are available through
+[Biology Problems](https://biologyproblems.org) and [LibreTexts](https://libretexts.org).
+
+Outside the university, I build Lego with [NILTC](https://www.niltc.org).

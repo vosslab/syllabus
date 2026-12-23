@@ -11,11 +11,13 @@ corresponding command so the original error remains visible:
 ```bash
 source source_me.sh && python3 -m pytest tests/
 source source_me.sh && python3 tests/e2e/e2e_include_parity.py
-./run_playwright_tests.sh --build
+source source_me.sh && python3 pipeline/build_site.py
+npm run test:playwright
 ```
 
-The fast pytest lane is offline. The export E2E and production build refresh the important dates
-from Google Sheets, and the Playwright lane needs the generated static site. See
+The fast pytest lane is offline. The export E2E and production build refresh configured
+Spring sources, currently only the university calendar. All seven registered course manifests
+produce seven PDF/DOCX pairs, or 14 unique downloads. Playwright needs the generated static site. See
 [TESTS_README.md](../tests/TESTS_README.md) and [GITHUB_PAGES_BUILD.md](GITHUB_PAGES_BUILD.md) for
 the test-tier and build-boundary details.
 
@@ -49,32 +51,49 @@ specific message:
 source source_me.sh && python3 launchers/sync_calendars.py --calendar university
 ```
 
-For a schema, date, weekday, checkbox, or chronological-order error, correct the first worksheet
-of the canonical Google Sheet rather than editing
-`site_docs/generated/FALL_2026_IMPORTANT_DATES.md`. That fragment is ignored generated output and
-is replaced only after the complete response validates. For an unavailable export, restore network
-access or Google Sheets availability, then rerun the command; do not publish an older calendar.
+Check the active Spring 2027 tab (`gid=1090334076`) for a schema, date, weekday or checkbox error.
+The first worksheet may already belong to another term. The importer sorts the university dates
+after validation. If Google cannot serve the CSV export, restore access and retry the refresh.
+The active fragment is `site_docs/generated/SPRING_2027_IMPORTANT_DATES.md`.
 
-To isolate the Biostatistics source, run:
+## Check course points and schedules
+
+Spring course points and schedule worksheets are not configured yet. Until they are confirmed,
+edit the preliminary Markdown under `site_docs/spring_2027/`; Spring `--calendar points` and
+course selectors correctly report an error. Points govern graded work when they differ from
+schedule material.
+
+To compare archived Fall worksheets with frozen content, explicitly select the term:
 
 ```bash
-source source_me.sh && python3 launchers/sync_calendars.py --calendar biostats
+source source_me.sh && python3 launchers/sync_calendars.py --term fall_2026 --calendar points
 ```
 
-The importer accepts the exact `Wk`, `Date`, `Lecture`, and `Assignments Due` headers. Correct a
-source-schema or date error in the public worksheet, then rerun the command.
+For a rejected total, check the worksheet formulas, the BIOL 318 and 418 percentage columns,
+and the BIOL 480 project subtotals. Exclude extra credit from the denominator. The importer
+checks each selected export before replacing any snapshots. An unexpected header usually
+means the layout changed or the spreadsheet link points to a different tab. Check
+[FILE_FORMATS.md](FILE_FORMATS.md#synchronized-points-and-dates) and correct the source.
 
-To isolate the BIOL 480 source, run `python3 launchers/sync_calendars.py --calendar biotech`. It
-accepts the six-column first worksheet described in [FILE_FORMATS.md](FILE_FORMATS.md); correct a
-schema, stage, date, or ordering error in the sheet and rerun the command.
+With `--term fall_2026`, use `--calendar biostats`, `--calendar genetics` or `--calendar biotech`
+to compare one course's schedule and points together. Use `--calendar university` to compare the
+Fall calendar (`gid=910731999`). All archive comparisons write only under ignored
+`output/calendar_comparison/fall_2026/`; they never update frozen Fall sources or public generated
+fragments. Normal builds do not read Fall worksheets. Biostatistics accepts `Wk` or `Week`, `Date`
+and editable detail columns. Check course dates and stages in worksheet order.
 
 ## Correct source validation errors
 
-Complete-syllabus content must remain under `site_docs/fall_2026/`, apart from the documented
-global movie catalog. A build error about tracked `raw/` content means a local reference file was
-added to Git; remove it from version control while retaining the ignored local reference if needed.
-The builder selects complete-document manifests directly from the Fall 2026 tree; it does not scan
-other directories for alternate syllabus copies.
+Spring 2027 is the sole active authority under `site_docs/spring_2027/`. Fall 2026 remains a frozen
+public archive under `site_docs/fall_2026/`, including tracked schedules and historical snapshots
+in `shared/fragments/archive/`. The global movie catalog is a website-only exception, omitted from
+complete-document manifests. A build error about tracked `raw/` content means a local reference
+file was added to Git; remove it from version control while retaining the ignored local reference
+if needed.
+The builder selects complete-document manifests from the explicit registry in
+`pipeline/build_lib/terms.py`. Register new courses there; creating a directory alone does not
+register a course. Confirm distinct BIOL 301-20A and BIOL 301-20B download filenames and preserve
+existing Fall names.
 
 For an include, table, manifest, or required-learning-section error, correct the named source file
 instead of editing generated DOCX, PDF, download, or site output. The allowed include form, table
@@ -105,9 +124,8 @@ npm ci
 ./devel/setup_playwright.sh
 ```
 
-Then rerun `./run_playwright_tests.sh --build`. The `--build` option refreshes dates and creates a
-production-shaped site before the browser opens it. Treat reported accessibility findings as
-maintainer work to review, then confirm the rendered result with the same browser command.
+Run `source source_me.sh && python3 pipeline/build_site.py` and then `npm run test:playwright`.
+Review accessibility findings and confirm any corrections with the same browser command.
 
 If macOS denies Chromium's test-server port while this runner starts, rerun the browser lane outside
 the restricted sandbox. This is an execution-environment failure, not evidence of a syllabus-site

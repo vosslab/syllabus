@@ -1,7 +1,7 @@
 # Fall 2026 syllabus readiness audit
 
-Updated September 14, 2026 for the instructor-approved Biostatistics point plan. The readiness
-summary follows the tracked 53-item rubric and live Fall 2026 sources.
+Updated December 22, 2026 using the instructor's points and schedule sheets and the tracked
+53-item rubric.
 
 ## Readiness summary
 
@@ -12,7 +12,7 @@ applicable.
 | --- | ---: | ---: | --- |
 | BIOL 480 | 0 | 0 | **READY - all 53 items resolved** |
 | BIOL 351/451 | 0 | 0 | **READY - all 53 items resolved** |
-| BIOL 318/418 | 1 | 0 | **NOT READY - due dates require confirmation** |
+| BIOL 318/418 | 0 | 0 | **READY - all 53 items resolved** |
 
 ## Ready courses
 
@@ -30,23 +30,12 @@ CORE information cover the required items. The course-specific Biology Problems 
 representative assignment formats, while each released assignment supplies its exact directions
 and settings.
 
-## Required BIOL 318/418 work
+### BIOL 318/418
 
-The point plan is approved: 50 tutorial-assignment points and three 20-point group quizzes, for
-110 total points. The live coursework page now resolves `assignment_points`. The remaining
-required item is the dated assessment schedule.
-
-### Name and date major work
-
-- **Rubric item:** `major_due_dates`.
-- **Decision:** Confirm tutorial deliverable deadlines and the three group-quiz dates. The
-  September 14 correction removed unsupported project and final-work placeholders
-  and restored the historical topic sequence, including five hypothesis-testing tutorial sessions.
-- **Update:** Add confirmed deliverable names and due dates to
-  [SCHEDULE.md](../../../site_docs/fall_2026/biostats/SCHEDULE.md).
-
-Keep exact submission times in assignment directions when they do not belong in the public
-syllabus.
+The [final points sheet](../decisions/biostats_point_plan.md) provides separate totals for
+each section. The [schedule](../../../site_docs/fall_2026/biostats/SCHEDULE.md) identifies both
+quiz dates, the graduate and group tutorial milestones, the December 9 peer trial and the
+December 16 final project. The assignment directions supply exact submission times.
 
 ## Sources and verification
 

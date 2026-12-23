@@ -20,6 +20,7 @@ if str(PIPELINE_ROOT) not in sys.path:
 # local repo modules
 import build_lib.syllabus_content
 import build_lib.table_layouts
+import build_lib.terms
 
 
 LINK_PATTERN = re.compile(r"!?(\[[^]]*\])\([^)]*\)")
@@ -159,17 +160,18 @@ def print_report(report: list[dict[str, object]]) -> None:
 #============================================
 def main() -> int:
 	"""Run the read-only Markdown table width calculator."""
+	default_input = REPO_ROOT / "site_docs" / build_lib.terms.ACTIVE_TERM_DIRECTORY
 	parser = argparse.ArgumentParser(description=__doc__)
 	parser.add_argument(
 		"inputs",
 		nargs="*",
 		type=pathlib.Path,
-		default=(REPO_ROOT / "site_docs" / "fall_2026",),
-		help="Markdown files or directories (default: site_docs/fall_2026)",
+		default=(default_input,),
+		help=f"Markdown files or directories (default: {default_input.relative_to(REPO_ROOT)})",
 	)
 	parser.add_argument("--json", action="store_true", help="emit JSON instead of text")
 	arguments = parser.parse_args()
-	input_paths = tuple(arguments.inputs) or (REPO_ROOT / "site_docs" / "fall_2026",)
+	input_paths = tuple(arguments.inputs) or (default_input,)
 	markdown_paths = resolve_markdown_paths(input_paths)
 	report = build_report(markdown_paths)
 	if arguments.json:

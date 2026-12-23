@@ -14,36 +14,31 @@ convention. Keep course palette configuration there.
 
 ## Course identity palette
 
-The earlier guidance names four course identities. The three Fall 2026 courses use those same
-header colors today; Biochemistry is a recorded future-course preference. The linked metadata
-files remain the editable source of truth for active courses.
+Spring 2027 uses blue for both BIOL 301 sections and purple for both Biochemistry courses.
+Fall 2026 keeps its frozen archive palette. Course `.meta.yml` files own the configured values.
 
-| Course | Color family | Header and light accent | Dark content accent |
+| Term and course | Color family | Header and light accent | Dark content accent |
 | --- | --- | --- | --- |
-| Biostatistics, BIOL 318/418 | Dark lime | `#477427` | `#a8d58a` |
-| Genetics, BIOL 351/451 | Blue | `#1565c0` | `#8ab4f8` |
-| Biotechnology, BIOL 480 | Brick red | `#9e3d32` | `#f28b82` |
-| Biochemistry, BCHM 355 | Purple | `#7b1fa2` | Not recorded |
+| Spring BIOL 301-20A and 301-20B | Blue | `#1565c0` | `#8ab4f8` |
+| Spring BCHM 355/455 and 356/456 | Purple | `#7b1fa2` | `#d6a7f2` |
+| Fall BIOL 318/418, archived | Dark lime | `#477427` | `#a8d58a` |
+| Fall BIOL 351/451, archived | Blue | `#1565c0` | `#8ab4f8` |
+| Fall BIOL 480, archived | Brick red | `#9e3d32` | `#f28b82` |
 
-Biochemistry has no active Fall 2026 metadata file. Choose and review its dark-theme companion
-when that course is added. No additional course identity colors were found in the reviewed Git
-history; do not infer colors for other courses from this palette.
-
-Edit the corresponding course metadata:
-
-- Biostatistics: [site_docs/fall_2026/biostats/.meta.yml](../site_docs/fall_2026/biostats/.meta.yml)
-- Genetics: [site_docs/fall_2026/genetics/.meta.yml](../site_docs/fall_2026/genetics/.meta.yml)
-- Biotechnology: [site_docs/fall_2026/biotech/.meta.yml](../site_docs/fall_2026/biotech/.meta.yml)
+Spring metadata lives beside the manifests in `site_docs/spring_2027/biol_301_lecture/`,
+`biol_301_lab/`, `bchm_355_lecture/`, and `bchm_356_lab/`. Preserve archived metadata in the three
+Fall course directories. The purple dark companion is part of the Spring implementation; it was
+not specified by the recovered historical guidance below.
 
 `course_color` supplies the website header, light-theme content accents, and PDF accents.
 `course_color_dark` supplies dark-theme content accents. DOCX retains neutral styling.
-See [FILE_FORMATS.md](FILE_FORMATS.md#course-metadata) for the field format and contrast targets.
-Schedule quiz colors are separate supplementary cues, not these course-wide accents.
+See [FILE_FORMATS.md](FILE_FORMATS.md#course-metadata) for field format and contrast targets.
+Schedule quiz colors remain separate supplementary cues.
 
-Plain `rg` skips hidden files. To find the palette definitions:
+Plain `rg` skips hidden files. To find palette definitions:
 
 ```bash
-rg --hidden 'course_color' site_docs/fall_2026
+rg --hidden 'course_color' site_docs/spring_2027 site_docs/fall_2026
 ```
 
 ## Recovered historical guidance

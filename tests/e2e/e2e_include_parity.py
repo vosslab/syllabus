@@ -1,13 +1,16 @@
-"""Build every syllabus output and verify Markdown include parity."""
+"""Build syllabus outputs and verify shared content and document links."""
 
 # Standard Library
 import pathlib
 import zipfile
 import subprocess
 import html.parser
+import urllib.parse
 
 # PIP3 modules
 import docx
+import pypdf
+import docx.opc.constants
 
 
 INCLUDE_MARKER = "--8<--"
@@ -52,15 +55,11 @@ def normalize_text(text_value: str) -> str:
 
 
 #============================================
-def read_site_text(site_root: pathlib.Path) -> str:
-	"""Extract normalized text nodes from every built HTML page."""
-	parts = []
-	for html_path in sorted(site_root.rglob("*.html")):
-		parser = HTMLTextParser()
-		parser.feed(html_path.read_text(encoding="utf-8"))
-		parts.append(parser.get_text())
-	combined = normalize_text(" ".join(parts))
-	return combined
+def read_site_text(html_path: pathlib.Path) -> str:
+	"""Extract normalized text nodes from one built HTML page."""
+	parser = HTMLTextParser()
+	parser.feed(html_path.read_text(encoding="utf-8"))
+	return parser.get_text()
 
 
 #============================================
@@ -87,6 +86,47 @@ def read_pdf_text(pdf_path: pathlib.Path) -> str:
 	)
 	text_content = normalize_text(completed.stdout)
 	return text_content
+
+
+#============================================
+def read_docx_link_targets(docx_path: pathlib.Path) -> set[str]:
+	"""Read outbound hyperlink relationships from one DOCX."""
+	document = docx.Document(docx_path)
+	targets = {
+		relationship.target_ref
+		for relationship in document.part.rels.values()
+		if relationship.is_external
+		and relationship.reltype == docx.opc.constants.RELATIONSHIP_TYPE.HYPERLINK
+	}
+	return targets
+
+
+#============================================
+def read_pdf_link_targets(pdf_path: pathlib.Path) -> set[str]:
+	"""Read outbound URI actions from one PDF's hyperlink annotations."""
+	reader = pypdf.PdfReader(pdf_path)
+	targets = set()
+	for page in reader.pages:
+		for reference in page.annotations or []:
+			annotation = reference.get_object()
+			if annotation["/Subtype"] != "/Link" or "/A" not in annotation:
+				continue
+			action = annotation["/A"]
+			if action["/S"] == "/URI":
+				targets.add(str(action["/URI"]))
+	return targets
+
+
+#============================================
+def verify_portable_links(artifact: pathlib.Path, targets: set[str]) -> None:
+	"""Reject outbound links that depend on the repository filesystem."""
+	for target in sorted(targets):
+		url = urllib.parse.urlsplit(target)
+		is_relative_link = not url.scheme and not url.netloc and bool(url.path)
+		assert url.scheme != "file" and not is_relative_link, (
+			f"{artifact}: local hyperlink {target!r}. Use a published URL or a document anchor."
+		)
+	return None
 
 
 #============================================
@@ -126,15 +166,45 @@ def select_contact_sentence(fragment_path: pathlib.Path) -> str:
 
 
 #============================================
-def select_generated_event(fragment_path: pathlib.Path) -> str:
-	"""Select one current event value that should reach every artifact corpus."""
+def select_calendar_event(fragment_path: pathlib.Path) -> tuple[str, str]:
+	"""Select a date and event from the term's calendar source."""
 	for line in fragment_path.read_text(encoding="utf-8").splitlines():
 		if not line.startswith("|") or line.startswith(("| Date |", "| --- |")):
 			continue
-		cells = [cell.strip() for cell in line.strip("|").split("|")]
-		event_name = cells[1]
-		return event_name
-	raise ValueError(f"{fragment_path}: generated dates contain no event rows")
+		date, event, _category = (cell.strip() for cell in line.strip("|").split("|"))
+		return normalize_text(date), normalize_text(event)
+	raise ValueError(f"{fragment_path}: calendar contains no event rows")
+
+
+#============================================
+def verify_term_includes(repo_root: pathlib.Path, term: str, calendar_source: pathlib.Path) -> None:
+	"""Verify shared content across formats and portable links in every syllabus."""
+	docs_root = repo_root / "site_docs"
+	shared_site = repo_root / "site" / term.lower() / "shared"
+	calendar_evidence = select_calendar_event(calendar_source)
+	contact_sentence = select_contact_sentence(
+		docs_root / term.lower() / "shared" / "fragments" / "INSTRUCTOR_CONTACT_DETAILS.md"
+	)
+	contact_page = shared_site / "INSTRUCTOR_INFORMATION" / "index.html"
+	assert contact_sentence in read_site_text(contact_page), f"Missing instructor content in {contact_page}"
+	calendar_page = shared_site / "IMPORTANT_DATES" / "index.html"
+	calendar_text = read_site_text(calendar_page)
+	for evidence in calendar_evidence:
+		assert evidence in calendar_text, f"Missing calendar content {evidence!r} in {calendar_page}"
+
+	for suffix, extract_text, extract_links in (
+		("docx", read_docx_text, read_docx_link_targets),
+		("pdf", read_pdf_text, read_pdf_link_targets),
+	):
+		artifacts = sorted((docs_root / "downloads").glob(f"*-{term}-Syllabus.{suffix}"))
+		assert artifacts, f"Missing {term} syllabus {suffix.upper()} files"
+		for artifact in artifacts:
+			artifact_text = extract_text(artifact)
+			verify_portable_links(artifact, extract_links(artifact))
+			assert INCLUDE_MARKER not in artifact_text, f"Unexpanded include in {artifact}"
+			for evidence in (contact_sentence, *calendar_evidence):
+				assert evidence in artifact_text, f"Missing shared content {evidence!r} in {artifact}"
+	return None
 
 
 #============================================
@@ -148,53 +218,24 @@ def main() -> None:
 		check=True,
 	)
 
-	print("\n=== Inspect include expansion across artifacts ===")
-	site_root = repo_root / "site"
-	downloads_root = repo_root / "site_docs" / "downloads"
-	site_marker_files = find_marker_files(site_root)
-	docx_marker_files = find_docx_marker_files(downloads_root)
-	pdf_marker_files = []
-	docx_text_parts = []
-	pdf_text_parts = []
-	docx_generated_missing = []
-	pdf_generated_missing = []
-	generated_event = select_generated_event(
-		repo_root / "site_docs" / "generated" / "FALL_2026_IMPORTANT_DATES.md"
-	)
-	for docx_path in sorted(downloads_root.glob("*.docx")):
-		docx_text = read_docx_text(docx_path)
-		docx_text_parts.append(docx_text)
-		if generated_event not in docx_text:
-			docx_generated_missing.append(docx_path.name)
-	for pdf_path in sorted(downloads_root.glob("*.pdf")):
-		pdf_text = read_pdf_text(pdf_path)
-		pdf_text_parts.append(pdf_text)
-		if INCLUDE_MARKER in pdf_text:
-			pdf_marker_files.append(pdf_path.name)
-		if generated_event not in pdf_text:
-			pdf_generated_missing.append(pdf_path.name)
+	print("\n=== Inspect shared content and document links ===")
+	docs_root = repo_root / "site_docs"
+	site_marker_files = find_marker_files(repo_root / "site")
+	docx_marker_files = find_docx_marker_files(docs_root / "downloads")
 	assert not site_marker_files, f"Unexpanded site includes: {site_marker_files}"
 	assert not docx_marker_files, f"Unexpanded DOCX includes: {docx_marker_files}"
-	assert not pdf_marker_files, f"Unexpanded PDF includes: {pdf_marker_files}"
 
-	contact_sentence = select_contact_sentence(
-		repo_root
-		/ "site_docs"
-		/ "fall_2026"
-		/ "shared"
-		/ "fragments"
-		/ "INSTRUCTOR_CONTACT_DETAILS.md"
+	verify_term_includes(
+		repo_root,
+		"Spring_2027",
+		docs_root / "generated" / "SPRING_2027_IMPORTANT_DATES.md",
 	)
-	site_text = read_site_text(site_root)
-	docx_text = normalize_text(" ".join(docx_text_parts))
-	pdf_text = normalize_text(" ".join(pdf_text_parts))
-	assert contact_sentence in site_text, "Shared fragment is absent from the website corpus"
-	assert contact_sentence in docx_text, "Shared fragment is absent from the DOCX corpus"
-	assert contact_sentence in pdf_text, "Shared fragment is absent from the PDF corpus"
-	assert generated_event in site_text, "Generated fragment is absent from the website corpus"
-	assert not docx_generated_missing, f"Generated fragment is absent from: {docx_generated_missing}"
-	assert not pdf_generated_missing, f"Generated fragment is absent from: {pdf_generated_missing}"
-	print("PASS: include expansion is consistent across HTML, DOCX, and PDF artifacts")
+	verify_term_includes(
+		repo_root,
+		"Fall_2026",
+		docs_root / "fall_2026" / "shared" / "fragments" / "archive" / "FALL_2026_IMPORTANT_DATES.md",
+	)
+	print("PASS: shared content is consistent across formats and document links are portable")
 	return None
 
 

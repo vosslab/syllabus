@@ -1,32 +1,28 @@
 ## Assessment types
 
-An **assessment** is graded work that shows a student's understanding and ability to apply course
-material. The guide below defines the assessment terms used across my courses; a course may not use
-every type. Each course point plan gives the exact assessments and points for the semester.
+I use five names for graded work across my courses. The point plan above shows which
+assessments count in this course.
 
-**Regular assignments.** Regular assignments are outside-class practice, usually assigned weekly
-and worth 5-15 points. Each attempt is timed, but students may retry without a set limit, work with
-classmates, and ask for help.
+**Regular Assignment.** Students practice using the material outside class. I usually give one
+a week, worth 5-15 points. Each attempt has a time limit. Students can make as many attempts as
+they need, work together and ask for help.
 
-**Practice question assignments.** Courses with exams use Practice Question Assignments for focused
-review with selected challenging questions from material already covered. They are worth little or
-no regular credit and may offer a small amount of extra credit. In general, the Practice Question
-Assignment uses the ten hardest questions from the unit as a study guide. Each question is worth
-0.1 extra-credit point, for 1 point total.
+**Practice Question Assignment.** In courses with exams, I generally take the ten hardest
+questions from the unit and turn them into a study guide. These assignments carry little or no
+regular credit. A typical set offers 0.1 extra-credit point per question, for 1 point total.
 
-**Bonus assignments.** Any course with Regular Assignments may also offer Bonus Assignments. These
-are optional extra-credit opportunities outside the normal sequence of regular assignments.
+**Bonus Assignment.** In any course with Regular Assignments, I may offer an optional assignment
+for extra credit outside the usual sequence.
 
-**Quizzes.** Quizzes check students' understanding of recent material. Each quiz begins with an
-individual 20-point attempt of about 30 minutes, followed by an optional group attempt during class.
+**Quiz.** A quiz covers recent material. Students work alone for about 30 minutes, then have the
+option to work through the questions in a group during class.
 
-**Exams.** Exams are individual, cumulative assessments given during a scheduled midterm or final
+**Exam.** Students work independently on a cumulative exam during the scheduled midterm or final
 exam period. An exam is usually worth about 100 points.
 
 ### Memorization is not learning
 
-Remembering some course content may be necessary, but I am much more interested in whether students
-can use scientific knowledge to solve a problem. The assessment types below focus on the process of
-science: thinking, reasoning, analyzing, and communicating, rather than simply regurgitating facts.
-
-The detailed sections after this overview describe only the assessment types used in each course.
+Some facts are worth memorizing. What interests me is what a student can do with them. Why does
+this answer make sense? What evidence supports it? Could a classmate follow the reasoning?
+I want students to think through a problem, analyze the evidence and communicate their reasoning.
+Regurgitating facts tells me very little about what someone understands.

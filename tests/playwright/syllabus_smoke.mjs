@@ -1,13 +1,10 @@
 // Selector contract:
-// - Material theme markup comes from mkdocs.yml:12; navigation labels and routes come from
-//   mkdocs.yml:77.
-// - Current-course and shared download links come from
-//   site_docs/fall_2026/shared/fragments/TERM_COURSES.md:1; Blackboard context comes from
-//   site_docs/index.md:1.
-// - The important-dates wrapper comes from site_docs/fall_2026/shared/IMPORTANT_DATES.md:1;
-//   its generated month tables come from pipeline/build_lib/important_dates.py.
+// - Material theme markup, navigation labels, and routes come from mkdocs.yml.
+// - The course lists and term downloads come from each term's shared/fragments/TERM_COURSES.md.
+//   Blackboard context comes from site_docs/index.md.
+// - Each term's shared/IMPORTANT_DATES.md includes its calendar tables.
 // - Main headings, prose, tables, course-contents links, and download links come from the three
-//   site_docs/fall_2026/*/index.md course landing pages.
+//   current and archived course landing pages.
 // - Typography, course-contents cards, and focus-visible behavior come from
 //   site_docs/assets/stylesheets/site.css.
 // - Static off-site link behavior and accessible new-tab announcements come from
@@ -26,20 +23,29 @@ import { chromium } from "playwright";
 import { REPO_ROOT } from "./repo_root.mjs";
 import { startStaticServer } from "./helper_server.mjs";
 
-const COURSE_ROUTES = [
-	"/fall_2026/biostats/",
-	"/fall_2026/genetics/",
-	"/fall_2026/biotech/",
-];
-
-const COURSE_INFORMATION_ROUTES = [
-	"/fall_2026/biostats/COURSE_DETAILS/",
-	"/fall_2026/genetics/COURSE_DETAILS/",
-	"/fall_2026/biotech/COURSE_DETAILS/",
-];
-
-const INSTRUCTOR_INFORMATION_ROUTE =
-	"/fall_2026/shared/INSTRUCTOR_INFORMATION/";
+const SPRING_COURSES = new Map([
+	["/spring_2027/biol_301_lecture/", "BIOL 301-20A"],
+	["/spring_2027/biol_301_lab/", "BIOL 301-20B"],
+	["/spring_2027/bchm_355_lecture/", "BCHM 355/455"],
+	["/spring_2027/bchm_356_lab/", "BCHM 356/456"],
+]);
+const FALL_COURSES = new Map([
+	["/fall_2026/biostats/", "BIOL 318/418"],
+	["/fall_2026/genetics/", "BIOL 351/451"],
+	["/fall_2026/biotech/", "BIOL 480"],
+]);
+const COURSES = new Map([...SPRING_COURSES, ...FALL_COURSES]);
+const COURSE_ROUTES = [...COURSES.keys()];
+const COURSE_INFORMATION_ROUTES = COURSE_ROUTES.map((route) => `${route}COURSE_DETAILS/`);
+const COURSE_GRADING_ROUTES = COURSE_ROUTES.map((route) => `${route}ASSIGNMENTS_AND_GRADING/`);
+const COURSE_SCHEDULE_ROUTES = COURSE_ROUTES.map((route) => `${route}SCHEDULE/`);
+const FALL_POSSIBLE_POINTS = new Map([
+	["/fall_2026/biostats/ASSIGNMENTS_AND_GRADING/", [2, 3, 10, 24, 20, 5, 5, 5, 35, 25, 12, 109, 134]],
+	["/fall_2026/genetics/ASSIGNMENTS_AND_GRADING/", [100, 100, 90, 116, 2, 3, 3, 0, 12, 414]],
+	["/fall_2026/biotech/ASSIGNMENTS_AND_GRADING/", [
+		88, 2, 10, 2, 25, 2, 20, 2, 25, 86, 2, 20, 2, 25, 2, 25, 10, 50, 50, 0, 72, 2, 3, 3, 3, 12, 307,
+	]],
+]);
 
 const STUDENT_SERVICE_ROUTES = [
 	"/fall_2026/shared/student_services/ACADEMIC_ADVISING/",
@@ -52,16 +58,22 @@ const STUDENT_SERVICE_ROUTES = [
 
 const ROUTES = [
 	"/",
+	"/spring_2027/",
+	"/spring_2027/shared/IMPORTANT_DATES/",
+	"/spring_2027/shared/INSTRUCTOR_INFORMATION/",
+	"/spring_2027/shared/policies/",
+	"/spring_2027/shared/policies/ASSESSMENT/",
+	"/spring_2027/shared/STUDENT_RESOURCES/",
 	"/fall_2026/",
 	"/fall_2026/shared/IMPORTANT_DATES/",
 	...COURSE_ROUTES,
 	...COURSE_INFORMATION_ROUTES,
+	...COURSE_GRADING_ROUTES,
+	...COURSE_SCHEDULE_ROUTES,
 	"/fall_2026/shared/policies/",
-	INSTRUCTOR_INFORMATION_ROUTE,
+	"/fall_2026/shared/INSTRUCTOR_INFORMATION/",
 	"/fall_2026/shared/policies/COURSE_DELIVERY/",
 	"/fall_2026/shared/policies/ASSESSMENT/",
-	"/fall_2026/genetics/DISCUSSION_MARKS/",
-	"/fall_2026/biotech/DISCUSSION_MARKS/",
 	"/fall_2026/shared/policies/EXTRA_CREDIT/",
 	"/EXTRA_CREDIT_MOVIES/",
 	"/fall_2026/shared/policies/ATTENDANCE_AND_ACCOMMODATIONS/",
@@ -216,34 +228,43 @@ async function checkCourseInformationTable(page, viewportName) {
 	);
 }
 
-async function checkCompleteSyllabusDownloads(page, siteOrigin, siteRoot) {
-	const downloadLinks = await page
-		.getByRole("link", {
-			name: /^BIOL .+ complete syllabus \((?:PDF|DOCX)\)$/,
-		})
-		.all();
-	const actualDownloadPaths = [];
-	for (const downloadLink of downloadLinks) {
-		const accessibleName = await downloadLink.getAttribute("aria-label");
-		const downloadUrl = new URL(await downloadLink.getAttribute("href"), page.url());
-		actualDownloadPaths.push(downloadUrl.pathname);
-		assert.equal(downloadUrl.origin, siteOrigin);
-		assert.match(
-			accessibleName,
-			/^BIOL .+ complete syllabus \((?:PDF|DOCX)\)$/,
-		);
-		const downloadResponse = await page.request.get(downloadUrl.href);
-		assert.equal(downloadResponse.status(), 200, `${accessibleName} did not load`);
-	}
-	const expectedDownloadPaths = fs
-		.readdirSync(path.join(siteRoot, "downloads"))
-		.filter((fileName) => [".docx", ".pdf"].includes(path.extname(fileName)))
-		.map((fileName) => `/downloads/${fileName}`)
-		.sort();
-	assert.deepEqual(actualDownloadPaths.sort(), expectedDownloadPaths);
+function downloadPaths(codes, term) {
+	return [...codes].flatMap((code) => {
+		const fileCode = code.replace(/[ /]/g, "_");
+		return ["pdf", "docx"].map((format) => `/downloads/Voss-${fileCode}-${term}-Syllabus.${format}`);
+	});
 }
 
-async function checkCourseContentsNavigation(page, siteOrigin) {
+async function checkSyllabusDownloads(page, links, expectedPaths, checkFocus = false) {
+	const actualDownloadPaths = [];
+	for (const downloadLink of await links.all()) {
+		const downloadUrl = new URL(await downloadLink.getAttribute("href"), page.url());
+		actualDownloadPaths.push(downloadUrl.pathname);
+		assert.equal(downloadUrl.origin, new URL(page.url()).origin);
+		const downloadResponse = await page.request.get(downloadUrl.href);
+		assert.equal(downloadResponse.status(), 200, `${downloadUrl.pathname} did not load`);
+		if (checkFocus) {
+			await downloadLink.focus();
+			assert.equal(await downloadLink.evaluate((element) => element.matches(":focus-visible")), true);
+		}
+	}
+	assert.deepEqual(actualDownloadPaths.sort(), expectedPaths.sort(), `${page.url()} syllabus links`);
+}
+
+async function checkTermCourseList(page, courses, term, syllabusLabel) {
+	const article = page.getByRole("article");
+	const links = await article.locator(".term-course-link").evaluateAll((courseLinks) => (
+		courseLinks.map((link) => new URL(link.href).pathname).sort()
+	));
+	assert.deepEqual(links, [...courses.keys()].sort(), `${page.url()} course links`);
+	const downloads = article.getByRole("link", {
+		name: new RegExp(`^(BIOL|BCHM) .+ ${syllabusLabel} \\((PDF|DOCX)\\)$`),
+	});
+	assert.equal(await downloads.count(), await article.locator(".term-download-link").count());
+	await checkSyllabusDownloads(page, downloads, downloadPaths(courses.values(), term));
+}
+
+async function checkCourseContentsNavigation(page, siteOrigin, courseRoute) {
 	const contentsNavigation = page.getByRole("navigation", {
 		name: "Find what you need",
 	});
@@ -262,7 +283,16 @@ async function checkCourseContentsNavigation(page, siteOrigin) {
 		await instructorLink.getAttribute("href"),
 		page.url(),
 	);
-	assert.equal(instructorDestination.pathname, INSTRUCTOR_INFORMATION_ROUTE);
+	const termRoute = `/${courseRoute.split("/")[1]}/`;
+	assert.equal(instructorDestination.pathname, `${termRoute}shared/INSTRUCTOR_INFORMATION/`);
+	const requiredPaths = [
+		...[
+			"COURSE_DETAILS", "COURSE_LEARNING_FRAMEWORK", "ASSIGNMENTS_AND_GRADING", "SCHEDULE",
+		].map((segment) => `${courseRoute}${segment}/`),
+		`${termRoute}shared/policies/`,
+		`${termRoute}shared/STUDENT_RESOURCES/`,
+	];
+	const destinations = [];
 	for (const contentsLink of contentsLinks) {
 		const title = contentsLink.locator(".course-page-links__title");
 		const description = contentsLink.locator(".course-page-links__description");
@@ -275,6 +305,7 @@ async function checkCourseContentsNavigation(page, siteOrigin) {
 		assert.ok(linkBox, "Course contents link is not rendered");
 		assert.ok(linkBox.height >= 44, `Course contents link is only ${linkBox.height}px tall`);
 		const destination = new URL(await contentsLink.getAttribute("href"), page.url());
+		destinations.push(destination.pathname);
 		assert.equal(destination.origin, siteOrigin);
 		const destinationResponse = await page.request.get(destination.href);
 		assert.equal(destinationResponse.status(), 200, `${destination.pathname} did not load`);
@@ -284,10 +315,56 @@ async function checkCourseContentsNavigation(page, siteOrigin) {
 			true,
 		);
 	}
+	for (const requiredPath of requiredPaths) {
+		assert.ok(destinations.includes(requiredPath), `${courseRoute} lacks a link to ${requiredPath}`);
+	}
 	const firstLink = contentsLinks[0];
 	const firstDestination = new URL(await firstLink.getAttribute("href"), page.url());
 	await firstLink.click();
 	await page.waitForURL(firstDestination.href);
+}
+
+async function checkMobileTableFit(table) {
+	await table.waitFor({ state: "visible" });
+	const fits = await table.evaluate((element) => {
+		const wrapper = element.closest(".md-typeset__scrollwrap");
+		return wrapper && wrapper.scrollWidth <= wrapper.clientWidth + 1;
+	});
+	assert.ok(fits, "Responsive table requires horizontal scrolling");
+}
+
+async function checkMobilePointPlan(page, expectedPoints) {
+	const table = page.locator("main table.table-layout--point-plan");
+	await checkMobileTableFit(table);
+	assert.equal(await table.getByRole("columnheader", { name: "Your points" }).count(), 1);
+	const possiblePoints = await table.locator("tbody tr > td:first-of-type").all();
+	const displayedPoints = [];
+	for (const cell of possiblePoints) {
+		assert.ok(await cell.isVisible(), "Possible points are hidden on mobile");
+		displayedPoints.push((await cell.textContent()).trim());
+	}
+	assert.deepEqual(displayedPoints, expectedPoints.map(String), `${page.url()} possible points`);
+	const pointCells = await table.locator("tbody tr > td:last-child").all();
+	assert.equal(pointCells.length, expectedPoints.length, "Expected a Your points cell for each assessment");
+	for (const cell of pointCells) {
+		assert.equal((await cell.textContent()).trim(), "", "Your points must remain blank");
+		const label = cell.locator('.table-cell-label[data-label="Your points"][aria-hidden="true"]');
+		assert.ok(await label.isVisible(), "Mobile Your points label is missing");
+	}
+}
+
+async function checkMobileBiotechSchedule(page) {
+	const table = page.locator("main table.table-layout--schedule");
+	await checkMobileTableFit(table);
+	const dates = await table.getByRole("rowheader").and(table.locator('th[scope="row"]')).all();
+	assert.deepEqual(await Promise.all(dates.map(async (date) => (await date.textContent()).trim())), [
+		"Thu, Sep 3", "Thu, Sep 10", "Thu, Sep 17", "Thu, Sep 24", "Thu, Oct 1", "Thu, Oct 8",
+		"Thu, Oct 15", "Thu, Oct 22", "Thu, Oct 29", "Fri, Oct 30", "Thu, Nov 5", "Thu, Nov 12",
+		"Thu, Nov 19", "Thu, Nov 26", "Thu, Dec 3", "Thu, Dec 10", "Thu, Dec 17", "Thu, Dec 24",
+	]);
+	for (const date of dates) {
+		assert.ok(await date.isVisible(), `Missing mobile schedule date ${await date.textContent()}`);
+	}
 }
 
 async function getResponsiveReadingMetrics(page, baseUrl, width) {
@@ -359,6 +436,7 @@ try {
 					`${route} raised browser errors: ${pageErrors.join("; ")}`,
 				);
 				await page.locator("main h1").waitFor({ state: "visible" });
+				await page.evaluate(() => document.fonts.ready);
 				await checkExternalLinkBehavior(page, siteOrigin, route);
 				assert.equal(
 					await page.locator("body").getAttribute("data-md-color-scheme"),
@@ -404,6 +482,12 @@ try {
 						`${viewport.name} ${colorScheme.name}`,
 					);
 				}
+				if (viewport.name === "mobile" && FALL_POSSIBLE_POINTS.has(route)) {
+					await checkMobilePointPlan(page, FALL_POSSIBLE_POINTS.get(route));
+				}
+				if (viewport.name === "mobile" && route === "/fall_2026/biotech/SCHEDULE/") {
+					await checkMobileBiotechSchedule(page);
+				}
 				assert.deepEqual(
 					externalFontRequests,
 					[],
@@ -429,11 +513,22 @@ try {
 		await context.close();
 	}
 
-	for (const courseRoute of COURSE_ROUTES) {
+	for (const [courseRoute, courseCode] of COURSES) {
 		const contentsPage = await browser.newPage();
 		const contentsResponse = await contentsPage.goto(`${staticServer.baseUrl}${courseRoute}`);
 		assert.equal(contentsResponse?.status(), 200, `${courseRoute} did not load`);
-		await checkCourseContentsNavigation(contentsPage, siteOrigin);
+		const article = contentsPage.getByRole("article");
+		assert.ok((await article.locator("h1").textContent()).startsWith(courseCode));
+		const spring = SPRING_COURSES.has(courseRoute);
+		if (spring) {
+			assert.match(await article.innerText(), /preliminary|preview/i);
+		}
+		const links = article.locator(".syllabus-downloads").getByRole("link", {
+			name: spring ? /syllabus(?: preview)? \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,
+		});
+		const term = spring ? "Spring_2027" : "Fall_2026";
+		await checkSyllabusDownloads(contentsPage, links, downloadPaths([courseCode], term), true);
+		await checkCourseContentsNavigation(contentsPage, siteOrigin, courseRoute);
 		await contentsPage.close();
 	}
 
@@ -447,7 +542,10 @@ try {
 	assert.equal(faviconResponse.status(), 200, "Protein favicon did not load");
 	assert.match(faviconResponse.headers()["content-type"], /^image\/svg\+xml/);
 	const homeMain = homePage.getByRole("article");
-	await checkCompleteSyllabusDownloads(homePage, siteOrigin, siteRoot);
+	await homeMain.getByRole("heading", { level: 1, name: "Spring 2027 course syllabi" }).waitFor();
+	await checkTermCourseList(homePage, SPRING_COURSES, "Spring_2027", "preliminary syllabus");
+	const archiveLink = homeMain.getByRole("link", { name: "Fall 2026 archive", exact: true });
+	assert.equal(new URL(await archiveLink.getAttribute("href"), homePage.url()).pathname, "/fall_2026/");
 	const blackboardLink = homeMain.getByRole("link", {
 		name: "Roosevelt Blackboard",
 	});
@@ -460,26 +558,6 @@ try {
 		return getComputedStyle(element, "::after").content;
 	});
 	assert.equal(footerExternalIcon, "none");
-	const currentCourses = [
-		{
-			name: "BIOL 318 and BIOL 418 - Biostatistics",
-			pathname: "/fall_2026/biostats/",
-		},
-		{
-			name: "BIOL 351 and BIOL 451 - General Genetics",
-			pathname: "/fall_2026/genetics/",
-		},
-		{
-			name: "BIOL 480 - Applications of Biotechnology",
-			pathname: "/fall_2026/biotech/",
-		},
-	];
-	for (const course of currentCourses) {
-		const courseLink = homeMain.getByRole("link", { name: course.name, exact: true });
-		await courseLink.waitFor();
-		const courseUrl = new URL(await courseLink.getAttribute("href"), homePage.url());
-		assert.equal(courseUrl.pathname, course.pathname);
-	}
 	await homeMain
 		.getByRole("heading", { name: "Blackboard and private course materials" })
 		.waitFor();
@@ -520,8 +598,16 @@ try {
 	await gradingPage.close();
 
 	const termPage = await browser.newPage();
+	await termPage.goto(`${staticServer.baseUrl}/spring_2027/`);
+	await checkTermCourseList(termPage, SPRING_COURSES, "Spring_2027", "preliminary syllabus");
 	await termPage.goto(`${staticServer.baseUrl}/fall_2026/`);
-	await checkCompleteSyllabusDownloads(termPage, siteOrigin, siteRoot);
+	await checkTermCourseList(termPage, FALL_COURSES, "Fall_2026", "complete syllabus");
+	const searchResponse = await termPage.request.get(`${staticServer.baseUrl}/search/search_index.json`);
+	assert.equal(searchResponse.status(), 200, "Search index did not load");
+	const searchIndex = await searchResponse.json();
+	const searchLocations = searchIndex.docs.map(({ location }) => `/${location}`);
+	assert.ok(searchLocations.includes("/spring_2027/"), "Search index omits the current term");
+	assert.ok(searchLocations.every((location) => !location.startsWith("/fall_2026/")), "Search index includes the archive");
 	await termPage.close();
 
 	const coursePage = await browser.newPage();
@@ -556,26 +642,6 @@ try {
 		true,
 		"Complete-syllabus downloads must follow the summary",
 	);
-	const pdfLink = courseMain.getByRole("link", {
-		name: "Download the complete course syllabus (PDF)",
-	});
-	const docxLink = courseMain.getByRole("link", {
-		name: "Download the complete course syllabus (DOCX)",
-	});
-	const pdfUrl = new URL(await pdfLink.getAttribute("href"), coursePage.url());
-	const docxUrl = new URL(await docxLink.getAttribute("href"), coursePage.url());
-	assert.equal(pdfUrl.origin, siteOrigin);
-	assert.equal(docxUrl.origin, siteOrigin);
-	assert.match(pdfUrl.pathname, /\.pdf$/);
-	assert.match(docxUrl.pathname, /\.docx$/);
-	const pdfResponse = await coursePage.request.get(pdfUrl.href);
-	const docxResponse = await coursePage.request.get(docxUrl.href);
-	assert.equal(pdfResponse.status(), 200, "PDF download did not load");
-	assert.equal(docxResponse.status(), 200, "DOCX download did not load");
-	await pdfLink.focus();
-	assert.equal(await pdfLink.evaluate((element) => element.matches(":focus-visible")), true);
-	await docxLink.focus();
-	assert.equal(await docxLink.evaluate((element) => element.matches(":focus-visible")), true);
 	await coursePage.close();
 
 	const responsivePage = await browser.newPage();

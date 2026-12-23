@@ -36,20 +36,6 @@
 	--md-primary-bg-color: var(--syllabus-roosevelt-ink);
 	--md-accent-fg-color: var(--syllabus-roosevelt-link);
 	--md-typeset-a-color: var(--syllabus-roosevelt-link);
-	--syllabus-calendar-month-01: #1c61db;
-	--syllabus-calendar-month-05: #866300;
-	--syllabus-calendar-month-08: #ad4a36;
-	--syllabus-calendar-month-09: #476f77;
-	--syllabus-calendar-month-10: #9f560a;
-	--syllabus-calendar-month-11: #745aae;
-	--syllabus-calendar-month-12: #477337;
-	--syllabus-calendar-month-01-table-surface: #c9daf8;
-	--syllabus-calendar-month-05-table-surface: #fff2cc;
-	--syllabus-calendar-month-08-table-surface: #e6b8af;
-	--syllabus-calendar-month-09-table-surface: #d0e0e3;
-	--syllabus-calendar-month-10-table-surface: #fce5cd;
-	--syllabus-calendar-month-11-table-surface: #d9d2e9;
-	--syllabus-calendar-month-12-table-surface: #d9ead3;
 	--syllabus-quiz-1-surface: #f4cccc;
 	--syllabus-quiz-2-surface: #d9ead3;
 	--syllabus-quiz-3-surface: #ffe599;
@@ -84,20 +70,6 @@
 	--md-accent-fg-color: var(--syllabus-roosevelt-green-light);
 	--md-typeset-a-color: var(--syllabus-roosevelt-green);
 	--syllabus-page-accent: var(--course-page-accent-dark, var(--syllabus-roosevelt-green));
-	--syllabus-calendar-month-01: #c9daf8;
-	--syllabus-calendar-month-05: #fff2cc;
-	--syllabus-calendar-month-08: #e6b8af;
-	--syllabus-calendar-month-09: #d0e0e3;
-	--syllabus-calendar-month-10: #fce5cd;
-	--syllabus-calendar-month-11: #d9d2e9;
-	--syllabus-calendar-month-12: #d9ead3;
-	--syllabus-calendar-month-01-table-surface: #394545;
-	--syllabus-calendar-month-05-table-surface: #42493e;
-	--syllabus-calendar-month-08-table-surface: #3e4039;
-	--syllabus-calendar-month-09-table-surface: #3a4642;
-	--syllabus-calendar-month-10-table-surface: #42473e;
-	--syllabus-calendar-month-11-table-surface: #3c4443;
-	--syllabus-calendar-month-12-table-surface: #3c483f;
 	--syllabus-quiz-1-surface: #a02222;
 	--syllabus-quiz-2-surface: #395c2c;
 	--syllabus-quiz-3-surface: #6b4f00;
@@ -200,89 +172,6 @@
 	margin-block: 0.9em 0.3em;
 }
 
-/* Echo the Google Sheet's month colors with accessible text companions. */
-.md-typeset .important-dates-month-01 {
-	color: var(--syllabus-calendar-month-01);
-}
-
-.md-typeset .important-dates-month-05 {
-	color: var(--syllabus-calendar-month-05);
-}
-
-.md-typeset .important-dates-month-08 {
-	color: var(--syllabus-calendar-month-08);
-}
-
-.md-typeset .important-dates-month-09 {
-	color: var(--syllabus-calendar-month-09);
-}
-
-.md-typeset .important-dates-month-10 {
-	color: var(--syllabus-calendar-month-10);
-}
-
-.md-typeset .important-dates-month-11 {
-	color: var(--syllabus-calendar-month-11);
-}
-
-.md-typeset .important-dates-month-12 {
-	color: var(--syllabus-calendar-month-12);
-}
-
-/* Carry each code-owned month palette into its immediately following table. */
-.md-typeset .important-dates-month-01 + table.syllabus-table,
-.md-typeset .important-dates-month-01 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-01);
-	--important-dates-table-surface: var(--syllabus-calendar-month-01-table-surface);
-}
-
-.md-typeset .important-dates-month-05 + table.syllabus-table,
-.md-typeset .important-dates-month-05 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-05);
-	--important-dates-table-surface: var(--syllabus-calendar-month-05-table-surface);
-}
-
-.md-typeset .important-dates-month-08 + table.syllabus-table,
-.md-typeset .important-dates-month-08 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-08);
-	--important-dates-table-surface: var(--syllabus-calendar-month-08-table-surface);
-}
-
-.md-typeset .important-dates-month-09 + table.syllabus-table,
-.md-typeset .important-dates-month-09 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-09);
-	--important-dates-table-surface: var(--syllabus-calendar-month-09-table-surface);
-}
-
-.md-typeset .important-dates-month-10 + table.syllabus-table,
-.md-typeset .important-dates-month-10 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-10);
-	--important-dates-table-surface: var(--syllabus-calendar-month-10-table-surface);
-}
-
-.md-typeset .important-dates-month-11 + table.syllabus-table,
-.md-typeset .important-dates-month-11 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-11);
-	--important-dates-table-surface: var(--syllabus-calendar-month-11-table-surface);
-}
-
-.md-typeset .important-dates-month-12 + table.syllabus-table,
-.md-typeset .important-dates-month-12 + .md-typeset__scrollwrap {
-	--important-dates-table-accent: var(--syllabus-calendar-month-12);
-	--important-dates-table-surface: var(--syllabus-calendar-month-12-table-surface);
-}
-
-.md-typeset .important-dates-month + table.syllabus-table,
-.md-typeset .important-dates-month + .md-typeset__scrollwrap table.syllabus-table {
-	border-block-start-color: var(--important-dates-table-accent);
-}
-
-.md-typeset .important-dates-month + table.syllabus-table th,
-.md-typeset .important-dates-month + .md-typeset__scrollwrap table.syllabus-table th {
-	background-color: var(--important-dates-table-surface);
-	border-block-end-color: var(--important-dates-table-accent);
-}
-
 .md-nav {
 	font-size: var(--syllabus-navigation-font-size);
 }
@@ -327,15 +216,20 @@
 .md-typeset table.syllabus-table td,
 .md-typeset table.syllabus-table th {
 	border: 1px solid var(--md-default-fg-color--lightest);
-	padding: 0.55rem 0.7rem;
+	padding: 0.5rem 0.55rem;
 	vertical-align: top;
 	white-space: normal;
 }
 
-.md-typeset table.syllabus-table th {
+.md-typeset table.syllabus-table thead th {
 	background-color: var(--md-default-fg-color--lightest);
 	border-block-end: 0.12rem solid var(--syllabus-page-accent);
 	font-weight: 700;
+}
+
+.md-typeset table.syllabus-table th[scope="row"] {
+	font-weight: 650;
+	text-align: start;
 }
 
 .md-typeset table.syllabus-table tbody tr:nth-child(even) {
@@ -344,7 +238,7 @@
 
 /* Keep short identifiers compact so prose and milestones own the schedule hierarchy. */
 .md-typeset table.syllabus-table .syllabus-column--compact {
-	padding-inline: 0.45rem;
+	padding-inline: 0.28rem;
 }
 
 /* Match each Genetics quiz to its covered topics; visible numbers carry the same meaning. */
@@ -404,20 +298,20 @@
 }
 
 /* Show BIOL 480's project progression in a grouped stage column; color is secondary. */
-.md-typeset .table-layout--schedule tr.schedule-phase-row > td {
+.md-typeset .table-layout--schedule .schedule-phase-row > :is(td, th[scope="row"]) {
 	background-color: var(--schedule-phase-row-surface);
 	color: var(--syllabus-schedule-phase-row-text);
 }
 
-.md-typeset .table-layout--schedule tr.schedule-phase-row--foundations > td {
+.md-typeset .table-layout--schedule .schedule-phase-row--foundations {
 	--schedule-phase-row-surface: var(--syllabus-schedule-phase-foundations-surface);
 }
 
-.md-typeset .table-layout--schedule tr.schedule-phase-row--individual > td {
+.md-typeset .table-layout--schedule .schedule-phase-row--individual {
 	--schedule-phase-row-surface: var(--syllabus-schedule-phase-individual-surface);
 }
 
-.md-typeset .table-layout--schedule tr.schedule-phase-row--group > td {
+.md-typeset .table-layout--schedule .schedule-phase-row--group {
 	--schedule-phase-row-surface: var(--syllabus-schedule-phase-group-surface);
 }
 
@@ -426,7 +320,7 @@
 	border-inline-start-style: solid;
 	border-inline-start-width: 0.38rem;
 	color: var(--syllabus-schedule-phase-row-text);
-	padding: 0.45rem;
+	padding: 0.45rem 0.22rem;
 	text-align: center;
 	vertical-align: middle;
 }
@@ -434,8 +328,15 @@
 .md-typeset .schedule-phase {
 	display: block;
 	font-weight: 750;
-	letter-spacing: 0.025em;
 	line-height: 1.25;
+}
+
+.md-typeset table.table-layout--schedule .syllabus-column--compact {
+	padding-inline: 0.18rem;
+}
+
+.md-typeset table.table-layout--schedule th[scope="row"] {
+	font-weight: 400;
 }
 
 .md-typeset .table-layout--schedule .schedule-phase-cell--foundations {
@@ -453,7 +354,7 @@
 	border-inline-start-color: var(--syllabus-schedule-phase-group-key);
 }
 
-.md-typeset .table-layout--schedule tr.schedule-milestone-row > td {
+.md-typeset .table-layout--schedule .schedule-milestone-row > :is(td, th[scope="row"]) {
 	background-color: var(--md-default-fg-color--lightest);
 	color: var(--md-default-fg-color);
 }
@@ -484,9 +385,8 @@
 	letter-spacing: 0.08em;
 }
 
-/* Make the derived sum read like the point-plan header in screen and print views. */
-.md-typeset #course-point-plan + table.syllabus-table tbody tr:last-child td,
-.md-typeset #course-point-plan + .md-typeset__scrollwrap tbody tr:last-child td {
+/* Make the derived sum read like the point-plan header. */
+.md-typeset .table-layout--point-plan .point-plan-total > :is(td, th) {
 	background-color: var(--md-default-fg-color--lightest);
 	border-block-end: 0.12rem solid var(--syllabus-page-accent);
 	border-block-start: 0.12rem solid var(--syllabus-page-accent);
@@ -503,13 +403,12 @@
 	min-width: var(--table-minimum-width);
 }
 
-/* Two-column reference tables must wrap inside the reading column at every viewport. */
-.md-typeset table.syllabus-table.table-layout--key-value {
+/* Web tables use the calculated percentages within the available reading width. */
+.md-typeset table.syllabus-table:is(.table-layout--key-value, .table-layout--responsive) {
 	min-width: 0;
 }
 
-.md-typeset table.table-layout--key-value th,
-.md-typeset table.table-layout--key-value td {
+.md-typeset table.syllabus-table :is(td, th) {
 	overflow-wrap: anywhere;
 }
 
@@ -520,12 +419,11 @@
 }
 
 .md-typeset .table-layout--grade-scale tbody td:first-child,
-.md-typeset .table-layout--important-dates tbody td:first-child,
-.md-typeset .table-layout--rubric tbody td:first-child,
-.md-typeset .table-layout--schedule tbody td:first-child,
+.md-typeset .table-layout--important-dates tbody th,
+.md-typeset .table-layout--rubric tbody th,
+.md-typeset .table-layout--schedule tbody > tr > :nth-child(-n+2),
 .md-typeset .table-layout--attendance tbody td:nth-child(2),
-.md-typeset .table-layout--point-plan tbody td:nth-child(2),
-.md-typeset .table-layout--point-plan tbody td:nth-child(3),
+.md-typeset .table-layout--point-plan tbody td:not(:first-child),
 .md-typeset .table-layout--project-points tbody td:last-child {
 	font-variant-numeric: tabular-nums;
 }
@@ -551,10 +449,11 @@
 	grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
 	list-style: none;
 	margin-block: 0.9rem 1.1rem;
+	margin-inline: 0;
 	padding: 0;
 }
 
-.course-page-links li {
+.md-typeset .course-page-links > ul > li {
 	margin: 0;
 	min-width: 0;
 }

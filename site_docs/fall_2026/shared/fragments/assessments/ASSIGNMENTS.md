@@ -2,26 +2,24 @@
 
 <!-- assessment examples from syllabus.yml -->
 
-Regular assignments give students practice applying course ideas outside class. They reinforce
-current learning and may also introduce a new topic. Regular assignments are usually given once
-each week and are worth 5-15 points; each released assignment gives its exact point value and
+I use Regular Assignments to give students practice with what we just covered. Sometimes I use
+one to introduce a topic before we discuss it. Each assignment lists its point value and
 instructions.
 
-Online homework is not due before Week 3. This gives students time to create an account and learn
-the external assignment platform. Course-orientation steps and work completed during class may
-occur earlier; the course schedule identifies those items.
-
-Each regular assignment attempt has a time limit. The timer helps students develop an accurate
-sense of the speed required and prevents the same question set from remaining open for days.
-Students may start another attempt as often as needed.
+The first online assignments are due no earlier than Week 3. That gives students time to set up
+an account and learn the system. The course schedule may list
+orientation work or in-class activities earlier.
 
 ### Practice until the material makes sense
 
-Students may retry regular assignments as many times as needed. Repeating an assignment until a
-perfect score is earned builds both understanding and confidence. Practice makes perfect.
+Why put a timer on an assignment that students can repeat as often as they like? The timer
+gives students a sense of how long a problem takes and keeps one set of questions from sitting
+open for days. When an answer is wrong, work out why and try again. Keep going until every
+answer makes sense, even if that takes several attempts to earn a perfect score.
 
 ### Work together and ask questions
 
-I strongly encourage students to work with classmates and ask questions. Some of my best learning
-happened while working with peers who became lifelong friends. Students should feel comfortable
-teaming up, helping each other, and continuing until the material makes sense.
+Some of my best learning happened while I was working with classmates who became lifelong
+friends. I encourage students to work together on Regular Assignments. If two people get
+different answers, comparing how they got there is often the most useful part of the assignment.
+Ask me when something still doesn't make sense.

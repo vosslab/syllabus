@@ -246,7 +246,8 @@ def render_table_row(entry: ScheduleEntry) -> str:
 	if entry.topic:
 		details.append(f"**Topic:** {render_multiline_cell(entry.topic)}")
 	if entry.activity:
-		details.append(f"**Activity:** {render_multiline_cell(entry.activity)}")
+		activity = " ".join(entry.activity.split())
+		details.append(f"**Activity:** {build_lib.markdown_text.escape_markdown_cell(activity)}")
 	if entry.quiz_coverage:
 		details.append(f"**Quiz coverage:** {render_quiz_number(entry.quiz_coverage)}")
 	if entry.quiz_due:
@@ -266,11 +267,11 @@ def render_markdown(entries: list[ScheduleEntry]) -> str:
 		"",
 		"# Dates and topics",
 		"",
-		f"The schedule is drawn from the [Genetics schedule spreadsheet]({spreadsheet_url}).",
+		"To study for a quiz, find its number under **Quiz coverage**. Each row with that number",
+		"lists a topic on the quiz. **Quiz due** gives the date. Assignment numbers identify the",
+		"work due that day. Chapter numbers refer to Genetics LibreTexts.",
 		"",
-		"**Quiz coverage** names the topics included; **Quiz due** marks the date the quiz is scheduled.",
-		"Quiz numbers remain explicit, with color serving as a visual cue. Assignment numbers name",
-		"the work due on that date. Chapter numbers in **Topic** refer to the Genetics LibreTexts.",
+		f"[Genetics schedule spreadsheet]({spreadsheet_url}).",
 		"",
 		"| Week and date | Schedule details |",
 		"| --- | --- |",

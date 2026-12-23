@@ -6,6 +6,7 @@ site_dir: site
 exclude_docs: |
   */shared/fragments/*
   generated/*
+  **/syllabus.yml
 hooks:
   - pipeline/mkdocs_hooks.py
 
@@ -51,7 +52,9 @@ markdown_extensions:
       permalink: true
 
 extra_css:
+  - assets/stylesheets/calendar.css
   - assets/stylesheets/site.css
+  - assets/stylesheets/responsive_tables.css
 
 extra_javascript:
   - assets/javascripts/accessibility.js
@@ -77,7 +80,53 @@ copyright: Copyright &copy; 2026 Neil R. Voss. Course materials are licensed CC 
 
 nav:
   - Home: index.md
-  - Fall 2026:
+  - Spring 2027:
+      - Overview: spring_2027/index.md
+      - Important dates and deadlines: spring_2027/shared/IMPORTANT_DATES.md
+      - Instructor information: spring_2027/shared/INSTRUCTOR_INFORMATION.md
+      - BIOL 301-20A - Cellular and Molecular Biology Lecture:
+          - Start here: spring_2027/biol_301_lecture/index.md
+          - Course information: spring_2027/biol_301_lecture/COURSE_DETAILS.md
+          - Learning Objectives, Outcomes, and Goals: spring_2027/biol_301_lecture/COURSE_LEARNING_FRAMEWORK.md
+          - Coursework and grades: spring_2027/biol_301_lecture/ASSIGNMENTS_AND_GRADING.md
+          - Dates and topics: spring_2027/biol_301_lecture/SCHEDULE.md
+      - BIOL 301-20B - Cellular and Molecular Biology Laboratory:
+          - Start here: spring_2027/biol_301_lab/index.md
+          - Course information: spring_2027/biol_301_lab/COURSE_DETAILS.md
+          - Learning Objectives, Outcomes, and Goals: spring_2027/biol_301_lab/COURSE_LEARNING_FRAMEWORK.md
+          - Coursework and grades: spring_2027/biol_301_lab/ASSIGNMENTS_AND_GRADING.md
+          - Dates and topics: spring_2027/biol_301_lab/SCHEDULE.md
+      - BCHM 355/455 - Biochemistry:
+          - Start here: spring_2027/bchm_355_lecture/index.md
+          - Course information: spring_2027/bchm_355_lecture/COURSE_DETAILS.md
+          - Learning Objectives, Outcomes, and Goals: spring_2027/bchm_355_lecture/COURSE_LEARNING_FRAMEWORK.md
+          - Coursework and grades: spring_2027/bchm_355_lecture/ASSIGNMENTS_AND_GRADING.md
+          - Dates and topics: spring_2027/bchm_355_lecture/SCHEDULE.md
+      - BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology:
+          - Start here: spring_2027/bchm_356_lab/index.md
+          - Course information: spring_2027/bchm_356_lab/COURSE_DETAILS.md
+          - Learning Objectives, Outcomes, and Goals: spring_2027/bchm_356_lab/COURSE_LEARNING_FRAMEWORK.md
+          - Coursework and grades: spring_2027/bchm_356_lab/ASSIGNMENTS_AND_GRADING.md
+          - Dates and topics: spring_2027/bchm_356_lab/SCHEDULE.md
+      - Dr. Voss course policies:
+          - Policy overview: spring_2027/shared/policies/index.md
+          - Course format and online tools: spring_2027/shared/policies/COURSE_DELIVERY.md
+          - Grades and graded work: spring_2027/shared/policies/ASSESSMENT.md
+          - Extra credit write-ups: spring_2027/shared/policies/EXTRA_CREDIT.md
+          - Attendance, absences, and accommodations: spring_2027/shared/policies/ATTENDANCE_AND_ACCOMMODATIONS.md
+          - Academic integrity and AI: spring_2027/shared/policies/ACADEMIC_INTEGRITY.md
+          - What students and instructors can expect: spring_2027/shared/policies/COURSE_EXPECTATIONS.md
+          - Safety, inclusion, and belonging: spring_2027/shared/policies/INCLUSION_AND_SAFETY.md
+          - Dropping or withdrawing from class: spring_2027/shared/policies/COURSE_ENROLLMENT.md
+      - Help and student services:
+          - Service overview: spring_2027/shared/STUDENT_RESOURCES.md
+          - Academic advising and records: spring_2027/shared/student_services/ACADEMIC_ADVISING.md
+          - Learning, research, and laboratory support: spring_2027/shared/student_services/LEARNING_SUPPORT.md
+          - Student programs and career support: spring_2027/shared/student_services/PROGRAMS_AND_CAREER.md
+          - Technology and campus life: spring_2027/shared/student_services/TECHNOLOGY_AND_CAMPUS.md
+          - Money and essential needs: spring_2027/shared/student_services/MONEY_AND_ESSENTIAL_NEEDS.md
+          - Health, identity, and safety: spring_2027/shared/student_services/HEALTH_IDENTITY_AND_SAFETY.md
+  - Fall 2026 archive:
       - Overview: fall_2026/index.md
       - Important dates and deadlines: fall_2026/shared/IMPORTANT_DATES.md
       - Instructor information: fall_2026/shared/INSTRUCTOR_INFORMATION.md
@@ -92,7 +141,6 @@ nav:
           - Course information: fall_2026/genetics/COURSE_DETAILS.md
           - Learning Objectives, Outcomes, and Goals: fall_2026/genetics/COURSE_LEARNING_FRAMEWORK.md
           - Coursework and grades: fall_2026/genetics/ASSIGNMENTS_AND_GRADING.md
-          - Discussion marks: fall_2026/genetics/DISCUSSION_MARKS.md
           - Dates and topics: fall_2026/genetics/SCHEDULE.md
       - BIOL 480 - Applications of Biotechnology:
           - Start here: fall_2026/biotech/index.md
@@ -101,7 +149,6 @@ nav:
           - Coursework and grades: fall_2026/biotech/ASSIGNMENTS_AND_GRADING.md
           - Projects: fall_2026/biotech/PROJECTS.md
           - Talking points: fall_2026/biotech/TALKING_POINTS.md
-          - Discussion marks: fall_2026/biotech/DISCUSSION_MARKS.md
           - Dates and topics: fall_2026/biotech/SCHEDULE.md
       - Dr. Voss course policies:
           - Policy overview: fall_2026/shared/policies/index.md

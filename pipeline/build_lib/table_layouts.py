@@ -28,6 +28,7 @@ COMPACT_CELL_HORIZONTAL_ALLOWANCE = 2
 COMPACT_COLUMN_TEXT_LIMIT = 12
 COMPACT_TABLE_CHARACTER_LIMIT = 32
 FLEXIBLE_COLUMN_GROWTH_FACTOR = 1.25
+ASSESSMENT_NAME_GROWTH_FACTOR = 1.6
 MAXIMUM_GROWING_SCHEDULE_COLUMNS = 2
 HTML_PLACEHOLDER_PATTERN = re.compile(markdown.util.HTML_PLACEHOLDER % r"([0-9]+)")
 HTML_TAG_PATTERN = re.compile(r"<[^>]+>")
@@ -40,6 +41,15 @@ STAGED_SCHEDULE_HEADERS = (
 	"Assignments Due",
 )
 STAGED_SCHEDULE_DATE_DEMAND = 7
+RESPONSIVE_TABLE_PROFILES = frozenset((
+	"attendance",
+	"important-dates",
+	"key-value",
+	"point-plan",
+	"project-points",
+	"rubric",
+	"schedule",
+))
 SCHEDULE_STAGE_KEYS = {
 	"Course foundations": "foundations",
 	"Individual project": "individual",
@@ -131,7 +141,10 @@ def table_body_rows(
 #============================================
 def classify_table_headers(headers: tuple[str, ...]) -> str:
 	"""Map stable student-facing headers to one column-sizing profile."""
-	if headers == ("Assessment", "Possible points", "Approximate share", "Your points"):
+	if headers in (
+		("Assessment", "Possible points", "Approximate share", "Your points"),
+		("Assessment", "Possible points", "318 %", "418 %", "Your points"),
+	):
 		return "point-plan"
 	if len(headers) == 4 and headers[:3] == ("Week", "Date", "Topic"):
 		return "schedule"
@@ -252,6 +265,10 @@ def calculate_table_layout(
 	)
 	intrinsic_width_ch = sum(column_width_demands)
 	is_compact = intrinsic_width_ch <= COMPACT_TABLE_CHARACTER_LIMIT
+	if profile == "point-plan":
+		# Give names room to stay on one line. Point and percentage headers can wrap.
+		name_width = math.ceil(column_width_demands[0] * ASSESSMENT_NAME_GROWTH_FACTOR)
+		column_width_demands = (name_width, *column_width_demands[1:])
 	if not is_compact and profile == "schedule":
 		# Short identifiers need only their intrinsic width. Give the extra line-length
 		# budget to prose when a schedule has only two flexible columns. A schedule that
@@ -451,8 +468,71 @@ def wrap_scrollable_table(
 
 
 #============================================
+def add_responsive_cell_labels(
+	table: xml.etree.ElementTree.Element,
+	headers: tuple[str, ...],
+) -> None:
+	"""Use the actual column headers as visual labels when cells reflow."""
+	for row in table.findall("./tbody/tr"):
+		for cell, header in zip(row.findall("td"), headers, strict=True):
+			label = xml.etree.ElementTree.Element(
+				"span",
+				{"class": "table-cell-label", "aria-hidden": "true", "data-label": header},
+			)
+			label.tail, cell.text = cell.text, None
+			cell.insert(0, label)
+	return None
+
+
+#============================================
+def group_web_schedule_stages(table: xml.etree.ElementTree.Element) -> None:
+	"""Give each spanning stage header a body containing only its own rows."""
+	body = table.find("tbody")
+	if body is None:
+		return None
+	table.remove(body)
+	stage_body = xml.etree.ElementTree.SubElement(table, "tbody")
+	for row in body:
+		if len(stage_body) and "schedule-phase-row--start" in row.get("class", "").split():
+			stage_body = xml.etree.ElementTree.SubElement(table, "tbody")
+		stage_body.append(row)
+	return None
+
+
+#============================================
+def preserve_responsive_table_semantics(
+	table: xml.etree.ElementTree.Element,
+	profile: str,
+) -> None:
+	"""Retain native table roles when CSS reflows rows outside table display."""
+	append_element_class(table, "table-layout--responsive")
+	table.set("role", "table")
+	for group in (*table.findall("thead"), *table.findall("tbody")):
+		group.set("role", "rowgroup")
+	for row in table.findall("./thead/tr"):
+		row.set("role", "row")
+		for cell in row.findall("th"):
+			cell.set("role", "columnheader")
+			cell.set("scope", "col")
+	for row in table.findall("./tbody/tr"):
+		row.set("role", "row")
+		cells = row.findall("td")
+		row_header_index = 1 if profile == "schedule" else 0
+		row_header = cells[row_header_index]
+		row_header.tag = "th"
+		row_header.set("scope", "row")
+		for cell in row:
+			cell.set("role", "rowheader" if cell.tag == "th" else "cell")
+	return None
+
+
+#============================================
 class TableLayoutTreeprocessor(markdown.treeprocessors.Treeprocessor):
 	"""Attach renderer-neutral profile hooks after Markdown builds each table."""
+
+	def __init__(self, md: markdown.Markdown, responsive: bool = False) -> None:
+		super().__init__(md)
+		self.responsive = responsive
 
 	def run(
 		self,
@@ -488,8 +568,19 @@ class TableLayoutTreeprocessor(markdown.treeprocessors.Treeprocessor):
 			table.set("data-table-series-size", str(series_sizes[headers]))
 			add_column_widths(table, layout)
 			mark_compact_table_cells(table, layout)
+			responsive = self.responsive and layout.profile in RESPONSIVE_TABLE_PROFILES
+			if responsive and layout.profile != "key-value":
+				add_responsive_cell_labels(table, headers)
+			if layout.profile == "point-plan":
+				for row, cells in zip(table.findall("./tbody/tr"), body_rows, strict=True):
+					if cells[0].lower().endswith("total"):
+						append_element_class(row, "point-plan-total")
 			merge_schedule_stage_cells(table, headers, raw_html_blocks)
 			merge_schedule_exam_cells(table, headers)
+			if responsive:
+				if headers == STAGED_SCHEDULE_HEADERS:
+					group_web_schedule_stages(table)
+				preserve_responsive_table_semantics(table, layout.profile)
 			wrap_scrollable_table(parent, child_index, table)
 		return root
 
@@ -498,9 +589,11 @@ class TableLayoutTreeprocessor(markdown.treeprocessors.Treeprocessor):
 class TableLayoutExtension(markdown.extensions.Extension):
 	"""Register semantic table layout classification with Python-Markdown."""
 
+	config = {"responsive": [False, "Add website-only hooks for responsive table layouts"]}
+
 	def extendMarkdown(self, md: markdown.Markdown) -> None:
 		"""Run after block parsing and before final HTML serialization."""
-		processor = TableLayoutTreeprocessor(md)
+		processor = TableLayoutTreeprocessor(md, responsive=self.getConfig("responsive"))
 		md.treeprocessors.register(processor, "syllabus_table_layouts", 7)
 		return None
 

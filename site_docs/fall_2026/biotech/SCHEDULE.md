@@ -2,12 +2,11 @@
 
 # Dates and topics
 
-The **Stage** column groups the semester's course phases. **Assign** and
-**Assignments Due** preserve the separate worksheet fields. Shark Tank slides are due
-six hours before class. Students complete peer-evaluation forms for the individual and group
-presentations and the group-member contribution form for the group project.
+**Assign** lists the work I introduce in class. **Assignments Due** lists what to turn in.
+Slides for the **Shark Tank Assignment** are due six hours before class. Students evaluate
+both sets of presentations and report each group member's contribution.
 
-The schedule is drawn from the [BIOL 480 schedule spreadsheet](https://docs.google.com/spreadsheets/d/1jnuSTeZwKhj0Vt0L27DpK2kGs7dW9FndcqZdaSrKUcQ/edit).
+[BIOL 480 schedule spreadsheet](https://docs.google.com/spreadsheets/d/1jnuSTeZwKhj0Vt0L27DpK2kGs7dW9FndcqZdaSrKUcQ/edit).
 
 | Wk | Date | Stage | Weekly Topic | Assign | Assignments Due |
 | ---: | --- | --- | --- | --- | --- |

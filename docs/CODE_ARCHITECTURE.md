@@ -9,40 +9,35 @@ the active Markdown authoritative and treats every rendered artifact as generate
 ## System overview
 
 ```text
-Google Sheets                    tracked site_docs/
-university dates                     |             |
-Biostatistics schedule                |             | syllabus.yml manifests
-BIOL 480 schedule                     |             |
-Genetics schedule                     |             |
-      |                              |             v
-      v                              |      build_syllabi.py
-launchers/sync_calendars.py          |          |          |
-      |                              |          v          v
-      | university fragment ---------+       Pandoc   Python-Markdown
-      | Biostatistics schedule ----->|          |          |
-      | BIOL 480 schedule ---------->|          |          |
-      | Genetics schedule ---------->|          |          |
-      |                              |          v          v
-      |                              |         DOCX    HTML + WeasyPrint
-      |                              |                     |
-      |                              |                     v
-      |                              |                    PDF
-      |                              |                     |
-      |                              |                     v
-      |                              |             site_docs/downloads/
-      v                              v                     |
-     tracked dates wrapper ------> MkDocs Material <-------+
-                                         |
-                                         v
-                                       site/
-                                         |
-                                         v
-                                     GitHub Pages
+Spring university Google Sheet             public site_docs/
+          |                           spring_2027/ + frozen fall_2026/
+          v                                      |
+launchers/sync_calendars.py                       | registered manifests
+          |                                      v
+site_docs/generated/                    pipeline/build_syllabi.py
+          |                                |                 |
+          +---------------------------> Pandoc          Python-Markdown
+          |                                |                 |
+          |                               DOCX         HTML + WeasyPrint
+          |                                |                 |
+          |                                |                PDF
+          |                                v                 v
+          |                              site_docs/downloads/
+          v                                      |
+     MkDocs Material <---------------------------+
+          |
+          v
+        site/ --> GitHub Pages
 ```
+
+Spring course schedule and points worksheets are not configured yet. Their current prose and
+preliminary schedules live in tracked Markdown. Archive builds consume tracked Fall snapshots,
+not live Fall worksheets.
 
 ## Source authority
 
-The live course-content authority is `site_docs/fall_2026/`. Course directories contain
+The live course-content authority is `site_docs/spring_2027/`. `site_docs/fall_2026/` is a frozen
+public archive at its existing routes, excluded from search. Course directories contain
 course-specific pages and one `syllabus.yml` manifest. Shared course information lives under
 `shared/`, with directly navigable pages separated from include-only fragments. The niche,
 term-independent approved-science-movies catalog lives at
@@ -59,8 +54,10 @@ Instructor information follows the same edit-once boundary at
 manifest lists it immediately after `COURSE_DETAILS.md`, so course logistics and instructor contact
 details remain separate website pages while both appear once in each complete syllabus.
 
-Each course manifest selects an ordered subset of four detailed assessment fragments: assignments,
-group quizzes, face-to-face exams, and online exams. The model maps that closed YAML vocabulary to
+A course manifest can select an ordered subset of four detailed assessment fragments: assignments,
+group quizzes, face-to-face exams, and online exams. Alternatively, `assessments: [course_specific]`
+selects only the universal overview and leaves detailed rules in course Markdown, without deriving
+No quizzes or No exams notices from an incomplete plan. The model maps that closed YAML vocabulary to
 an ordered set of composite assessment sections. The universal overview is a separate student
 glossary that defines all five pedagogical assessment types on every course page: Regular
 Assignment, Practice Question Assignment, Bonus Assignment, Quiz, and Exam. Face-to-face and online
@@ -74,11 +71,14 @@ so one YAML decision controls all three formats. The composition boundary valida
 contract before rendering. The same manifest owns the validated official Biology Problems subject
 URL shown inside the selected Regular assignments section.
 
-For courses with confirmed point plans, the same manifest owns an ordered `course_point_plan` of
-assessment labels and possible points. The website and complete-document composer replace one
-coursework marker with a derived Markdown table, calculating the denominator and approximate
-shares once for the website, PDF, and DOCX paths. The authored coursework page retains the
-student-facing explanation around that generated table.
+The archived Fall points worksheets supplied assessment labels and scores; their frozen public
+tables now live in `fall_2026/shared/fragments/archive/`. When a course worksheet is configured, it
+owns assessment labels and scores. `course_points.py` reads the public columns, checks each section
+total and BIOL 480 category subtotal, and calculates approximate shares. Configured active-course
+tables use `site_docs/generated/`; archived coursework pages include their frozen fragments. Spring
+currently uses course-authored preliminary grading content without a registered points worksheet. A
+shared points fragment, when configured, reaches the website, PDF and DOCX. Schedules provide dates
+and topics. A schedule entry alone cannot add an assessment to the grade.
 
 Discussion marks use a parallel closed manifest choice: no discussion, face-to-face discussion,
 or remote/video-conference discussion. Participating courses own a thin Discussion marks page; no
@@ -90,22 +90,21 @@ not enough. A course-details marker receives the canonical lab-attendance fragme
 `has_lab`, keeping lab rules out of non-lab website pages and complete documents while preserving
 one source for future lab courses.
 
-The active term is intentionally singular. `templates/`, future-term copies, and historical-term
-copies cannot become parallel content authorities during Fall 2026. Generated directories are
-ignored and must be rebuilt from the tracked source.
-
-The complete-document builder selects manifests directly from `site_docs/fall_2026/`. It does not
-scan all of `site_docs/` for alternate term trees or turn unused directories into build failures.
-This closed selection keeps authority in one place without adding a parallel-content gate.
+The active term is singular. `pipeline/build_lib/terms.py` selects
+Spring and explicitly registers its four course directories plus three archived Fall courses.
+The complete-document builder reads those seven manifests and builds their 14 unique PDF/DOCX
+downloads together. It preserves Fall names and distinguishes BIOL 301-20A from BIOL 301-20B.
+Unregistered directories do not become content authorities through discovery. Generated outputs
+remain disposable; frozen Fall sources remain tracked.
 
 ## Build pipeline
 
 `pipeline/build_site.py` is the production front door. It runs three fail-fast stages:
 
-1. `launchers/sync_calendars.py` downloads and validates all four live Google Sheets, then
-   atomically replaces the generated university important-dates fragment and the tracked
-   Biostatistics, BIOL 480, and Genetics schedule snapshots. Local and Pages builds both refresh
-   every calendar before generating documents.
+1. `launchers/sync_calendars.py` downloads and validates configured active-term sources, currently
+   only the Spring university calendar (`gid=1090334076`). It atomically replaces the generated
+   Spring dates fragment. The local and Pages builds use the same refresh. Explicit
+   `--term fall_2026` writes comparison output only under `output/calendar_comparison/fall_2026/`.
 2. `pipeline/build_syllabi.py` coordinates manifest discovery, staged builds, publication, and
    optional archives through the importable units under `pipeline/build_lib/`.
 3. MkDocs builds `site/` in strict mode using `mkdocs.yml`.
@@ -115,14 +114,17 @@ complete expected set before replacing the current files under `site_docs/downlo
 course build cannot publish a partial set.
 
 Complete-syllabus basenames are derived from validated course-code and term metadata as
-`Voss-SUBJ_NUM[_NUM]-Semester_YYYY-Syllabus`. Course manifests do not own free-form output names,
-so the renderer, expected-set validation, and website links share one filename contract.
+`Voss-SUBJ_NUM[_NUM]-Semester_YYYY-Syllabus`, retaining section suffixes such as `BIOL_301-20A`.
+Course manifests do not own free-form output names, so the renderer, expected-set validation, and
+website links share one filename contract.
 
 ### Complete-document internals
 
-The runnable `pipeline/build_syllabi.py` file owns orchestration and CLI flow. Four library units
+The runnable `pipeline/build_syllabi.py` file owns orchestration and CLI flow. The library modules
 and two narrow Pandoc adapters own the implementation:
 
+- `pipeline/build_lib/terms.py` owns approved course registration
+  and the sole active-term selection.
 - [pipeline/build_lib/syllabus_model.py](../pipeline/build_lib/syllabus_model.py) loads manifest
   structure, validates shared course-theme metadata and source containment, and defines the
   immutable manifest model.
@@ -160,19 +162,19 @@ overrides add the same static disclosure to theme-generated footer links. The pu
 therefore owns the behavior without depending on browser JavaScript. The PDF and DOCX branches do
 not load this website-only processor.
 
-The registered table-layout Markdown extension examines all header and body cells before emitting
-a `colgroup`, content-derived minimum width, and semantic profile hook. CSS consumes those values;
-it does not own per-table or per-profile column percentages. Compact tables use their calculated
+The registered table-layout Markdown extension examines all header and body cells before emitting a
+`colgroup`, content-derived minimum width, and semantic profile hook. CSS consumes those values; it
+does not own per-table or per-profile column percentages. Compact tables use their calculated
 content width, while genuinely wide comparison tables remain readable through the Material scroll
 wrapper on narrow screens. Two-column key-value tables instead wrap inside the reading column and
 never require horizontal scrolling. Short identifier columns receive compact cell hooks and remain
 near their intrinsic width; schedule prose receives the remaining line-length budget. Raw HTML
-styling hooks are resolved to visible text before measurement, so markup never inflates a column. Repeated tables
-with identical headers are calculated as one series, so month-by-month or otherwise partitioned
-data keeps the same column boundaries throughout the page.
-The six-column BIOL 480 schedule is authored as a complete pipe table; the extension converts
-consecutive identical Stage values into accessible row-group headers and spans non-meeting
-milestones across the three prose columns after width measurement.
+styling hooks are resolved to visible text before measurement, so markup never inflates a column.
+Repeated tables with identical headers are calculated as one series, so month-by-month or otherwise
+partitioned data keeps the same column boundaries throughout the page. The six-column BIOL 480
+schedule is authored as a complete pipe table; the extension converts consecutive identical Stage
+values into accessible row-group headers and spans non-meeting milestones across the three prose
+columns after width measurement.
 
 ### DOCX branch
 
@@ -226,7 +228,7 @@ every exclusion as authorization.
 - `source source_me.sh && python3 tests/e2e/e2e_include_parity.py` exercises the production export
   boundary, stale-output cleanup, credential checks, strict site build, and include parity across
   the website, DOCX, and PDF corpora.
-- `./run_playwright_tests.sh --build` serves the production-shaped `site/` tree and checks real
+- `npm run test:playwright` serves the built `site/` tree and checks real
   routes, downloads, accessibility, responsive behavior, theme state, and navigation.
 - `.github/workflows/deploy-pages.yml` runs the production builder and deploys only after the Pages
   artifact uploads successfully.
@@ -253,7 +255,7 @@ public fact into the canonical Markdown source rather than linking a course page
 ## Extension points
 
 - Add or revise student-facing course and shared content in
-  [site_docs/fall_2026/](../site_docs/fall_2026/); keep the website-only movie catalog in
+  `site_docs/spring_2027/`; keep the website-only movie catalog in
   [site_docs/EXTRA_CREDIT_MOVIES.md](../site_docs/EXTRA_CREDIT_MOVIES.md).
 - Add a complete-syllabus section by updating the owning course `syllabus.yml` manifest and the
   public Markdown source it names. The manifest contract is documented in
@@ -278,5 +280,7 @@ public fact into the canonical Markdown source rather than linking a course page
 
 ## Known gaps
 
-- Define and validate the historical-term snapshot, generated-output, and navigation design before
-  creating the Spring 2027 source tree.
+- Confirm remaining Spring grading and schedule details from the instructor's course sources.
+  Course-specific points and schedule worksheets are not yet registered.
+- Validate publication and generated artifacts through the local maintainer lanes before
+  describing the rollover as deployed.

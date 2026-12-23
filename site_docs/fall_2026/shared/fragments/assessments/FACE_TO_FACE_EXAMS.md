@@ -2,13 +2,13 @@
 
 ### Question packet and ZipGrade form
 
-You will receive an exam question packet and a separate ZipGrade bubble form. Record each answer
-assigned to ZipGrade on the bubble form. For those questions, the bubble form is your submitted
-answer: a circle, note, or other mark in the question packet does not replace it. Fill in one
-bubble completely for each question and keep marks inside the bubbles. If you change an answer,
-correct it cleanly so that only the intended bubble remains marked. Make sure each response is
-beside the intended question number.
+I hand out a question packet and a separate ZipGrade bubble form. For every question assigned to
+ZipGrade, **I grade the bubble form**. Circling an answer in the question packet won't count.
 
-If an exam includes short-answer or worked problems, write those answers in the designated spaces
-instead of on the ZipGrade form. Before each exam, I will identify any written section, approved
-paper aids, and other instructions that vary by exam.
+Check the question number before filling in each bubble. Fill one bubble completely and stay
+inside the lines. When changing an answer, erase the first mark cleanly so that only one answer
+remains.
+
+Write short answers and show calculations in the spaces set aside for them. Before each exam,
+I'll explain which questions need written answers, which paper aids students may use and any
+instructions specific to that exam.

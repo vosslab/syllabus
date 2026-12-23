@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the configured calendar snapshots."""
+"""Refresh the active term's worksheets or export an archived comparison."""
 
 # Standard Library
 import pathlib

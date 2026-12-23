@@ -19,7 +19,7 @@ Every push to `main` and every manual workflow dispatch runs one publication pip
 build job
   |-- check out the repository
   |-- install Python 3.12, runtime dependencies, and document tools
-  |-- refresh all four live calendars with `launchers/sync_calendars.py`
+  |-- refresh configured active-term worksheets with `launchers/sync_calendars.py`
   |-- build and validate every PDF and DOCX syllabus
   |-- build the MkDocs site in strict mode
   |-- upload the site artifact
@@ -43,11 +43,16 @@ The Python steps generate the publication artifact. Keep all of these steps in t
 6. `python3 pipeline/build_site.py` runs the production build front door.
 7. `actions/upload-pages-artifact` uploads only the generated `site/` directory.
 
-The production builder refreshes university dates and all three course schedules from their live
-Google Sheets, rebuilds all syllabus downloads, and runs `mkdocs build --strict`. These operations
+The production builder refreshes configured Spring Google Sheets sources, currently only the
+university calendar (`gid=1090334076`), rebuilds every registered syllabus download, and runs
+`mkdocs build --strict`. The registry in `pipeline/build_lib/terms.py` selects Spring as the sole
+active term and registers four Spring and three frozen Fall courses. Their seven PDF/DOCX pairs
+produce 14 unique downloads while preserving Fall filenames and distinct BIOL 301 section names.
+Fall pages use tracked schedules and frozen date/points fragments without reading Fall worksheets.
+Spring course points and schedule worksheets are not yet configured. These operations
 create files linked by the public site, so they are part of artifact generation rather than a
-separate semantic test lane. The date refresh deliberately fails closed when the canonical remote
-source is unavailable.
+separate semantic test lane. The refresh stops before replacing any snapshots if a worksheet is
+unavailable or invalid.
 
 ## Deploy job
 
@@ -69,7 +74,7 @@ Run all local maintainer tests through the repository front door:
 ```
 
 The script runs pytest, the export E2E assertions and strict site build, then the Pages production
-builder and Playwright. Both build paths refresh the live Google Sheets dates, which exercises the
+builder and Playwright. Both build paths refresh configured active-term worksheets, exercising
 E2E orchestration and the production front door. Run the lanes individually for focused diagnosis:
 
 ```bash
@@ -82,13 +87,14 @@ Install Playwright Chromium once, then run the browser lane explicitly:
 ```bash
 npm ci
 ./devel/setup_playwright.sh
-./run_playwright_tests.sh --build
+source source_me.sh && python3 pipeline/build_site.py
+npm run test:playwright
 ```
 
 The export/include E2E adds stale-file, extracted-PDF, credential, editorial-marker, and
-cross-format include assertions around the production build. The Playwright `--build` form creates
-the production-shaped local site and downloads before checking the rendered interface, responsive
-behavior, links, and accessibility findings. The browser runner uses a nonzero result as a clear
+cross-format include assertions around the production build. The production build creates
+the local site and downloads. Playwright checks the interface, responsive behavior, links and
+accessibility. The browser runner uses a nonzero result as a clear
 local maintainer signal. This separation lets artifact generation determine Pages availability
 while the local lanes provide broader repository and interface confidence.
 
@@ -100,8 +106,8 @@ Run the same artifact builder before changing deployment behavior:
 source source_me.sh && python3 pipeline/build_site.py
 ```
 
-The builder uses the live important-dates source and creates the same `site/` tree uploaded by the
-workflow. Run the three local test lanes separately when validating repository changes.
+The builder uses the configured Spring important-dates source and creates the `site/` tree uploaded
+by the workflow. Run the three local test lanes separately when validating repository changes.
 
 ## Diagnose failed runs
 

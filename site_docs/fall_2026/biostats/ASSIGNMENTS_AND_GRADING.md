@@ -2,16 +2,17 @@
 
 ## Course point plan
 
-<!-- course point plan from syllabus.yml -->
+--8<-- "fall_2026/shared/fragments/archive/FALL_2026_BIOSTATS_POINTS.md"
 
-Tutorial assignments contribute 50 points. Each of the three group quizzes is worth 20 points,
-for 60 quiz points and 110 total course points.
+The **318 %** and **418 %** columns show how much each item counts in each section. Only
+BIOL 418 students complete the Graduate Regression Tutorial. The Interesting Figure appears
+on the [schedule](SCHEDULE.md) as the Interesting Science Figure Assignment.
 
-Extra-credit opportunities do not increase the denominator used to calculate the final percentage.
+Each group chooses a question for its tutorial, works out the analysis in Google Sheets and
+prepares a draft that another student can follow. For the Individual Peer Trial, each student
+tries a tutorial and submits a video and feedback. Groups use the feedback to revise their
+Final Group Tutorial.
 
-Final percentages, rounding, and letter-grade thresholds follow the shared
-[grading policies](../shared/policies/ASSESSMENT.md#grades).
-The Blackboard gradebook is the authoritative record for scores. Submission and feedback methods
-may differ by assignment and use the current course assessment platform or other stated method.
+--8<-- "fall_2026/shared/fragments/GRADE_CALCULATION.md"
 
 <!-- assessments from syllabus.yml -->

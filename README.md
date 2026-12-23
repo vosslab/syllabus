@@ -5,11 +5,14 @@ and complete PDF and DOCX syllabi from the same public course sources.
 
 ## Open the live syllabi
 
-**[Open the Fall 2026 course syllabi on GitHub Pages](https://vosslab.github.io/syllabus/)**
+**[Open the course syllabi on GitHub Pages](https://vosslab.github.io/syllabus/)**
 
 Students can use the public site without installing anything. It provides direct routes to
-Biostatistics, General Genetics, and Applications of Biotechnology, with shared dates, policies,
-support resources, and complete syllabus downloads.
+Cellular and Molecular Biology lecture and lab, Biochemistry, and Experimental Methods in
+Biochemistry and Biotechnology, with shared dates, policies, resources, and syllabus downloads.
+The three Fall 2026 courses remain available as a public archive.
+
+The screenshots below show the Fall 2026 archive interface.
 
 <!-- screenshots:begin (managed by screenshot-docs) -->
 ![Fall 2026 syllabus homepage showing three biology course routes and student resource navigation](docs/screenshots/fall_2026_home_light.png)
@@ -25,13 +28,12 @@ when you need an offline or archival copy.
 | If you need to... | Use the public site to... |
 | --- | --- |
 | Start a course | Open its concise landing page and use the "Find what you need" links. |
-| Check a deadline | Open **Important dates and deadlines** from the Fall 2026 navigation. |
+| Check a deadline | Open **Important dates and deadlines** from the Spring 2027 navigation. |
 | Understand a policy or find support | Use the shared course-policy and student-services pages. |
 | Save or print the full syllabus | Download the complete PDF or DOCX from your course page. |
 
-The three course routes share one public policy and resource set, so the same guidance does not
-drift between courses. Applications of Biotechnology also has dedicated project and talking-point
-pages for work students revisit throughout the term.
+The four current course routes share one Spring policy and resource set. The frozen Fall archive
+retains its own historical policies and course pages.
 
 ## One source, three student-ready forms
 
@@ -41,13 +43,15 @@ Shared policy topics and resources stay independently editable and are assembled
 build. Repeated context such as office hours is embedded from one canonical Markdown fragment.
 
 ```text
-course Markdown + shared policies + student resources
+course Markdown + shared policies + student resources + Google Sheets
   |-- MkDocs Material --------------------> navigable static website
   |-- Pandoc + reference document --------> complete DOCX
   `-- Python-Markdown + WeasyPrint -------> complete tagged PDF
 ```
 
-- Course schedules, grading, learning frameworks, and policies remain ordinary Markdown.
+- [Refresh configured Google Sheets sources](docs/USAGE.md#refresh-google-sheets). Spring currently
+  uses the university calendar; course worksheets await confirmation. Course directions, learning
+  frameworks, preliminary schedules, and policies live in Markdown.
 - Course-specific colors provide a restrained website and PDF identity; DOCX remains neutral.
 - Atkinson Hyperlegible Next is self-hosted for predictable, readable website typography.
 - Credential scanning rejects common meeting links, passcodes, and private invitations.
@@ -56,7 +60,7 @@ course Markdown + shared policies + student resources
 ## Build the student-ready site
 
 Students can begin at the live site above. The following is the primary maintainer path for editing
-the public Fall 2026 source, producing all downloadable syllabi, and building the strict static
+the public Spring 2027 source, producing all downloadable syllabi, and building the strict static
 site. It uses macOS, Homebrew, and Python 3.12:
 
 ```bash
@@ -65,15 +69,16 @@ source source_me.sh && python3 -m pip install -r pip_requirements.txt -r pip_req
 source source_me.sh && python3 pipeline/build_site.py
 ```
 
-A successful build refreshes important dates from Google Sheets, creates `site/index.html`, and
-creates complete course documents under the ignored `site_docs/downloads/` directory. Preview the
-result in a temporary local server:
+The build refreshes the Spring university calendar and builds every registered syllabus: four
+Spring courses plus three frozen Fall archive courses, yielding seven PDF/DOCX pairs and 14
+unique downloads. It writes `site/index.html` and documents under `site_docs/downloads/`. To preview
+the result locally, run the following command.
 
 ```bash
-./run_web_server.sh
+source source_me.sh && python3 -m http.server --bind 127.0.0.1 --directory site
 ```
 
-The preview opens in the default browser and stops after five minutes. See
+Open the address printed by the server. Press `Ctrl-C` when finished. See
 [docs/INSTALL.md](docs/INSTALL.md) for system dependencies, optional browser-audit setup, and the
 document-rendering stack.
 
@@ -83,11 +88,12 @@ Public content is organized by term. Each course owns its short student pages an
 defines the complete-document order; term-wide pages live together under `shared/`:
 
 ```text
-site_docs/fall_2026/
+site_docs/spring_2027/
 |-- index.md
-|-- biostats/
-|-- biotech/
-|-- genetics/
+|-- biol_301_lecture/
+|-- biol_301_lab/
+|-- bchm_355_lecture/
+|-- bchm_356_lab/
 |-- shared/
 |   |-- IMPORTANT_DATES.md
 |   |-- INSTRUCTOR_INFORMATION.md
@@ -117,7 +123,7 @@ The website-only approved movie catalog lives at
 [site_docs/EXTRA_CREDIT_MOVIES.md](site_docs/EXTRA_CREDIT_MOVIES.md), outside the term tree and
 complete-document manifests.
 
-For Fall 2026, `site_docs/fall_2026/` is the only live course-content authority. Add new course
+For Spring 2027, `site_docs/spring_2027/` is the only live course-content authority. Add new course
 pages directly there, using the listed file structure and a current course as a structural guide.
 Shared policies stay in the term's `shared/policies/` branch rather than being copied into courses
 or a parallel template tree. The global movie catalog is the deliberate website-only exception.
@@ -125,11 +131,10 @@ Public shared pages remain directly navigable; include-only Markdown lives under
 `shared/fragments/`. The website, PDF files, and DOCX files are generated views of this Markdown
 and must not be edited as content sources or committed as substitutes for it.
 
-Historical-term archive design and the first term rollover are deferred until Spring 2027. Do not
-create an archived-term or future-term source tree during Fall 2026. Dates remain literal Markdown
-so calendar exceptions are explicit rather than hidden behind automatic shifting. See
-[docs/USAGE.md](docs/USAGE.md) for the complete authoring, generation, validation, and deferred
-archive policy.
+The registry in `pipeline/build_lib/terms.py` selects Spring as the sole active term and lists
+courses whose downloads are built. Fall pages, schedules, and frozen date/points fragments retain
+their existing public routes. Normal builds do not read Fall worksheets. See
+[docs/USAGE.md](docs/USAGE.md) for authoring, preview, validation, and archive comparisons.
 
 ## Verification
 
@@ -141,26 +146,27 @@ Run every local validation lane with one command:
 
 The runner prints a banner for each phase and stops at the first failure. It runs fast pytest, the
 production-oriented export E2E and strict site build, then the Pages production builder and
-Playwright. Both build paths refresh the live Google Sheets dates so the aggregate runner exercises
-every local entry point. Run a lane individually when investigating a focused failure:
+Playwright. Both build paths refresh configured active-term worksheets. When investigating a failure,
+run the affected step separately.
 
 ```bash
 source source_me.sh
 python3 -m pytest tests/
 python3 tests/e2e/e2e_include_parity.py
-./run_playwright_tests.sh --build
+python3 pipeline/build_site.py
+npm run test:playwright
 ```
 
 Accessibility findings guide improvement but do not claim legal or PDF/UA compliance.
 
 ## Status and validation
 
-Fall 2026 is the active public course authority. `VERSION` identifies 26.08 as the current
-rolling publication series; this repository does not require a formal release or tag. The local
-validation lane checks source behavior, document exports, the strict site build, and the rendered
-Pages-shaped interface. Accessibility findings guide improvement but do not claim legal or PDF/UA
-compliance. See [docs/NEWS.md](docs/NEWS.md) for the current summary and
-[docs/RELEASE_HISTORY.md](docs/RELEASE_HISTORY.md) for rolling publication milestones.
+Spring 2027 is the active public course authority; Fall 2026 is a frozen public archive. `VERSION`
+identifies 26.08 as the current rolling publication series; this repository does not require a
+formal release or tag. The local validation lane checks source behavior, document exports, the
+strict site build, and the rendered Pages-shaped interface. Accessibility findings guide improvement
+but do not claim legal or PDF/UA compliance. See [docs/NEWS.md](docs/NEWS.md) for the current
+summary and [docs/RELEASE_HISTORY.md](docs/RELEASE_HISTORY.md) for rolling publication milestones.
 
 ## Documentation
 

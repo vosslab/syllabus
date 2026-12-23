@@ -1,0 +1,173 @@
+/* University calendar month palettes and tables; website only. */
+:root {
+	--syllabus-calendar-month-01: #1c61db;
+	--syllabus-calendar-month-02: #923f3f;
+	--syllabus-calendar-month-03: #477337;
+	--syllabus-calendar-month-04: #85466f;
+	--syllabus-calendar-month-05: #866300;
+	--syllabus-calendar-month-06: #745aae;
+	--syllabus-calendar-month-08: #ad4a36;
+	--syllabus-calendar-month-09: #476f77;
+	--syllabus-calendar-month-10: #9f560a;
+	--syllabus-calendar-month-11: #745aae;
+	--syllabus-calendar-month-12: #477337;
+	--syllabus-calendar-month-01-table-surface: #c9daf8;
+	--syllabus-calendar-month-02-table-surface: #f4cccc;
+	--syllabus-calendar-month-03-table-surface: #d9ead3;
+	--syllabus-calendar-month-04-table-surface: #ead1dc;
+	--syllabus-calendar-month-05-table-surface: #fff2cc;
+	--syllabus-calendar-month-06-table-surface: #d9d2e9;
+	--syllabus-calendar-month-08-table-surface: #e6b8af;
+	--syllabus-calendar-month-09-table-surface: #d0e0e3;
+	--syllabus-calendar-month-10-table-surface: #fce5cd;
+	--syllabus-calendar-month-11-table-surface: #d9d2e9;
+	--syllabus-calendar-month-12-table-surface: #d9ead3;
+}
+
+[data-md-color-scheme="slate"] {
+	--syllabus-calendar-month-01: #c9daf8;
+	--syllabus-calendar-month-02: #f4cccc;
+	--syllabus-calendar-month-03: #d9ead3;
+	--syllabus-calendar-month-04: #ead1dc;
+	--syllabus-calendar-month-05: #fff2cc;
+	--syllabus-calendar-month-06: #d9d2e9;
+	--syllabus-calendar-month-08: #e6b8af;
+	--syllabus-calendar-month-09: #d0e0e3;
+	--syllabus-calendar-month-10: #fce5cd;
+	--syllabus-calendar-month-11: #d9d2e9;
+	--syllabus-calendar-month-12: #d9ead3;
+	--syllabus-calendar-month-01-table-surface: #394545;
+	--syllabus-calendar-month-02-table-surface: #493a3c;
+	--syllabus-calendar-month-03-table-surface: #344638;
+	--syllabus-calendar-month-04-table-surface: #443a45;
+	--syllabus-calendar-month-05-table-surface: #42493e;
+	--syllabus-calendar-month-06-table-surface: #3d3a4c;
+	--syllabus-calendar-month-08-table-surface: #3e4039;
+	--syllabus-calendar-month-09-table-surface: #3a4642;
+	--syllabus-calendar-month-10-table-surface: #42473e;
+	--syllabus-calendar-month-11-table-surface: #3c4443;
+	--syllabus-calendar-month-12-table-surface: #3c483f;
+}
+
+/* Echo the Google Sheet's month colors with accessible text companions. */
+.md-typeset .important-dates-month-01 {
+	color: var(--syllabus-calendar-month-01);
+}
+
+.md-typeset .important-dates-month-02 {
+	color: var(--syllabus-calendar-month-02);
+}
+
+.md-typeset .important-dates-month-03 {
+	color: var(--syllabus-calendar-month-03);
+}
+
+.md-typeset .important-dates-month-04 {
+	color: var(--syllabus-calendar-month-04);
+}
+
+.md-typeset .important-dates-month-05 {
+	color: var(--syllabus-calendar-month-05);
+}
+
+.md-typeset .important-dates-month-06 {
+	color: var(--syllabus-calendar-month-06);
+}
+
+.md-typeset .important-dates-month-08 {
+	color: var(--syllabus-calendar-month-08);
+}
+
+.md-typeset .important-dates-month-09 {
+	color: var(--syllabus-calendar-month-09);
+}
+
+.md-typeset .important-dates-month-10 {
+	color: var(--syllabus-calendar-month-10);
+}
+
+.md-typeset .important-dates-month-11 {
+	color: var(--syllabus-calendar-month-11);
+}
+
+.md-typeset .important-dates-month-12 {
+	color: var(--syllabus-calendar-month-12);
+}
+
+/* Carry each code-owned month palette into its immediately following table. */
+.md-typeset .important-dates-month-01 + table.syllabus-table,
+.md-typeset .important-dates-month-01 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-01);
+	--important-dates-table-surface: var(--syllabus-calendar-month-01-table-surface);
+}
+
+.md-typeset .important-dates-month-02 + table.syllabus-table,
+.md-typeset .important-dates-month-02 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-02);
+	--important-dates-table-surface: var(--syllabus-calendar-month-02-table-surface);
+}
+
+.md-typeset .important-dates-month-03 + table.syllabus-table,
+.md-typeset .important-dates-month-03 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-03);
+	--important-dates-table-surface: var(--syllabus-calendar-month-03-table-surface);
+}
+
+.md-typeset .important-dates-month-04 + table.syllabus-table,
+.md-typeset .important-dates-month-04 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-04);
+	--important-dates-table-surface: var(--syllabus-calendar-month-04-table-surface);
+}
+
+.md-typeset .important-dates-month-05 + table.syllabus-table,
+.md-typeset .important-dates-month-05 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-05);
+	--important-dates-table-surface: var(--syllabus-calendar-month-05-table-surface);
+}
+
+.md-typeset .important-dates-month-06 + table.syllabus-table,
+.md-typeset .important-dates-month-06 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-06);
+	--important-dates-table-surface: var(--syllabus-calendar-month-06-table-surface);
+}
+
+.md-typeset .important-dates-month-08 + table.syllabus-table,
+.md-typeset .important-dates-month-08 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-08);
+	--important-dates-table-surface: var(--syllabus-calendar-month-08-table-surface);
+}
+
+.md-typeset .important-dates-month-09 + table.syllabus-table,
+.md-typeset .important-dates-month-09 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-09);
+	--important-dates-table-surface: var(--syllabus-calendar-month-09-table-surface);
+}
+
+.md-typeset .important-dates-month-10 + table.syllabus-table,
+.md-typeset .important-dates-month-10 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-10);
+	--important-dates-table-surface: var(--syllabus-calendar-month-10-table-surface);
+}
+
+.md-typeset .important-dates-month-11 + table.syllabus-table,
+.md-typeset .important-dates-month-11 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-11);
+	--important-dates-table-surface: var(--syllabus-calendar-month-11-table-surface);
+}
+
+.md-typeset .important-dates-month-12 + table.syllabus-table,
+.md-typeset .important-dates-month-12 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-12);
+	--important-dates-table-surface: var(--syllabus-calendar-month-12-table-surface);
+}
+
+.md-typeset .important-dates-month + table.syllabus-table,
+.md-typeset .important-dates-month + .md-typeset__scrollwrap table.syllabus-table {
+	border-block-start-color: var(--important-dates-table-accent);
+}
+
+.md-typeset .important-dates-month + table.syllabus-table thead th,
+.md-typeset .important-dates-month + .md-typeset__scrollwrap table.syllabus-table thead th {
+	background-color: var(--important-dates-table-surface);
+	border-block-end-color: var(--important-dates-table-accent);
+}

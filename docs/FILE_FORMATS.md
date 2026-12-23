@@ -13,36 +13,29 @@ term: Fall 2026
 author: Neil R. Voss
 language: en-US
 assessment_examples_url: https://biologyproblems.org/genetics/
-course_point_plan:
-  - assessment: Mid-term exam
-    points: 100
-  - assessment: Final cumulative exam
-    points: 100
-  - assessment: Five group quizzes
-    points: 100
-  - assessment: Assignments
-    points: 116
-  - assessment: Course orientation
-    points: 8
 sections:
   - index.md
   - COURSE_DETAILS.md
   - ../shared/INSTRUCTOR_INFORMATION.md
   - COURSE_LEARNING_FRAMEWORK.md
   - ASSIGNMENTS_AND_GRADING.md
-  - DISCUSSION_MARKS.md
   - SCHEDULE.md
 assessments:
   - assignments
   - group_quizzes
   - f2f_exams
-discussion: f2f_discussion
+discussion: no_discussion
 lab_status: no_lab
 shared_sections:
   - ../shared/policies/index.md
   - ../shared/policies/COURSE_DELIVERY.md
   - ../shared/policies/ASSESSMENT.md
   - ../shared/policies/EXTRA_CREDIT.md
+  - ../shared/policies/ATTENDANCE_AND_ACCOMMODATIONS.md
+  - ../shared/policies/ACADEMIC_INTEGRITY.md
+  - ../shared/policies/COURSE_EXPECTATIONS.md
+  - ../shared/policies/INCLUSION_AND_SAFETY.md
+  - ../shared/policies/COURSE_ENROLLMENT.md
   - ../shared/IMPORTANT_DATES.md
   - ../shared/STUDENT_RESOURCES.md
   - ../shared/student_services/ACADEMIC_ADVISING.md
@@ -59,31 +52,23 @@ Required scalar fields are `title`, `short_name`, `course_code`, `term`, `author
 characters.
 The builder derives document filenames from `course_code` and `term`; manifests do not store a
 separate output basename. Course codes use an uppercase subject followed by one or more
-slash-separated course numbers. Terms use a title-case semester and four-digit year.
+slash-separated course numbers, or one course number with a section suffix such as
+`BIOL 301-20A` or `BIOL 301-20B`. The suffix is retained in download names. Terms use a title-case
+semester and four-digit year. Registered manifests are selected by
+`pipeline/build_lib/terms.py`; Spring is the sole active term.
 `assessment_examples_url` accepts only an HTTPS `biologyproblems.org` subject route with one safe
 lowercase slug, such as `https://biologyproblems.org/biochemistry/`.
 
-`course_point_plan` is an optional ordered list for courses whose point values are confirmed. Each
-entry contains exactly one unique `assessment` label and one integer `points` value. Labels are
-plain ASCII text from 1 through 100 characters. Point values range from 1 through 1,000,000, and a
-plan contains at most 100 entries. Include only work that counts toward the final-percentage
-denominator; extra credit remains outside this list.
-
-The builder sums the point values for the **Total** row and calculates each **Approximate share**
-against that derived total. Shares use half-up rounding to one decimal place and omit a trailing
-`.0`; because each detail row is rounded independently, displayed detail shares need not sum to
-exactly 100%. The derived Total row always displays `100%`, is visually emphasized as the sum, and
-leaves its **Your points** cell blank with the other rows so students can calculate their grade on
-screen or in print. A course with `course_point_plan` data must place this marker exactly once in
-`ASSIGNMENTS_AND_GRADING.md`:
-
-```markdown
-<!-- course point plan from syllabus.yml -->
-```
+Fall 2026 assessment names and points are preserved in frozen [points fragments](#synchronized-points-and-dates).
+The optional older `course_point_plan` field and its coursework marker are unused in Fall.
+Spring has no registered course points worksheets yet; preserve its preliminary course Markdown.
 
 `assessments` is a non-empty ordered list containing one or more of `assignments`,
 `group_quizzes`, `f2f_exams`, and `online_exams`, with no duplicates. The model maps every key to
-its canonical detailed Markdown file under `shared/fragments/assessments/`.
+its term-local canonical detailed Markdown file under `shared/fragments/assessments/`.
+Alternatively, `assessments: [course_specific]` selects only the universal overview. It must appear
+alone and adds neither detailed assessment fragments nor inferred No quizzes/No exams notices.
+Course Markdown supplies the confirmed rules; missing Spring details remain explicitly preliminary.
 
 This four-key detail-fragment vocabulary is separate from the student-facing taxonomy. The shared
 Assessment types overview appears in every course and always defines all five classifications:
@@ -151,9 +136,9 @@ Every complete-document source starts with one level-one heading. The website ma
 admonitions, attributes, tables, and repository-owned restricted includes. The document renderer
 converts supported web-only constructs into portable linear content.
 
-The coursework source retains the student-facing prose around a manifest-derived point table. It
-uses the exact course-point-plan marker documented above instead of duplicating totals and
-percentages in Markdown.
+A course with configured points includes its generated table under the Course point plan heading.
+Frozen Fall pages instead include their tracked archive tables. Spring currently supplies
+course-authored preliminary grading content. Keep instructions and explanations in the course page.
 
 Tables use a named header in every column, a valid separator row, and the same cell count in every
 row. Hidden line-breaking controls are rejected. A visible `<br>` may separate long section
@@ -214,7 +199,7 @@ Include-only Markdown lives under a `fragments` or `generated` directory below `
 uses this exact one-line notation:
 
 ```markdown
---8<-- "fall_2026/shared/fragments/INSTRUCTOR_CONTACT_DETAILS.md"
+--8<-- "spring_2027/shared/fragments/INSTRUCTOR_CONTACT_DETAILS.md"
 ```
 
 The quoted path is always relative to `site_docs/`, never to the including page. It must name a
@@ -258,28 +243,45 @@ website accents, and PDF accents; choose it to give both white header controls a
 least 5.5:1 contrast. `course_color_dark` controls content accents on the slate website surface and
 must also reach at least 5.5:1 there. DOCX output retains its format-native neutral styling.
 
-## Synchronized dates
+## Synchronized points and dates
 
-`launchers/sync_calendars.py` is the local refresh command for the four online calendar sources.
-It reads the university six-column Google Sheets CSV (`date`, `confirmed`, `wk`, `x`, `event`,
-`notes`), the Biostatistics CSV (`wk` or `week`, `date`, and editable detail columns), the
-BIOL 480 six-column CSV (`wk`, `date`, `stage`, `weekly topic`, `assign`, `assignments due`), and
-the Genetics eight-column CSV (`wk`, `lect`, `date`, `lecture`, `quiz`, `in-class activity`,
-`quiz`, `assign due`). It validates every selected export, then atomically replaces the
-corresponding Markdown snapshots. A `Confirmed for YYYY` university header normalizes to
-`confirmed`; the generated university page publishes only the date, event, and inferred event type.
-The course schedules preserve multiline fields as line breaks within their table cells and link to
-their source spreadsheets.
-
-Run the command without options to refresh all four online calendars, or pass `--calendar
-university`, `--calendar biostats`, `--calendar biotech`, or `--calendar genetics` to refresh one.
-The production builder invokes it without options, so local and Pages builds refresh all four
-calendars before generating documents and website content.
-
-The generated fragment lives at `site_docs/generated/FALL_2026_IMPORTANT_DATES.md`. It is ignored
-output included by the tracked `site_docs/fall_2026/shared/IMPORTANT_DATES.md` wrapper. Edit the
-spreadsheet or importer, not the generated fragment. Every course manifest places that wrapper
+The default `launchers/sync_calendars.py` command selects registered active-term sources. Spring
+currently registers only the university calendar (`gid=1090334076`), producing
+`site_docs/generated/SPRING_2027_IMPORTANT_DATES.md`. Its tracked wrapper is
+`site_docs/spring_2027/shared/IMPORTANT_DATES.md`. Every course manifest places its term's dates
 near the end of the complete PDF and DOCX, immediately before student resources.
+
+No Spring course points or schedule worksheets are configured yet. The course owners maintain
+preliminary Markdown; the build does not infer grades or copy Fall worksheet sources. See
+[USAGE.md](USAGE.md#refresh-google-sheets) for refresh selectors and archive comparisons.
+
+Fall schedules remain tracked `SCHEDULE.md` snapshots. The former generated Fall points and dates
+are tracked public historical text under `site_docs/fall_2026/shared/fragments/archive/`, included
+through the same restricted grammar. Production builds consume those snapshots without reading
+Fall Sheets. The optional `--term fall_2026` refresh reads old worksheets only for comparison and
+writes solely under `output/calendar_comparison/fall_2026/`.
+
+The retained Fall points importer in `pipeline/build_lib/course_points.py` reads these columns:
+
+| Course | Public input columns in order |
+| --- | --- |
+| BIOL 318/418 | Course and term, Points, 318 %, 418 % |
+| BIOL 351/451 | Item, Possible Points, % of Total |
+| BIOL 480 | Category (blank header), Item Name, Possible Points, % of Total |
+
+It drops `Your points` and `Grading Status` source columns and adds a blank **Your points** column
+for the student. Unknown layouts fail validation. A blank Biostatistics section percentage excludes
+that assessment from the section. A BIOL 480 category must equal its item sum; the bold category is
+counted once through its items. Extra credit sits outside the denominator. Course totals must equal
+applicable item sums. Approximate shares use half-up rounding to one decimal place, omit trailing
+zeros, and may differ slightly from whole spreadsheet percentages. Each total shows 100%.
+
+The university CSV has six columns: `date`, `confirmed`, `wk`, `x`, `event`, and `notes`.
+`Confirmed for YYYY` normalizes to `confirmed`; published dates include only date, event, and
+inferred type. Entries sort by date, preserving sheet order on shared dates. Term-specific label
+corrections use exact date/title matches. Fall's comparison calendar uses `gid=910731999`.
+Course schedule contracts are described under Course Markdown above and preserve worksheet order.
+The importer validates every selected export before replacing any Markdown snapshot.
 
 ## Generated documents
 
@@ -291,7 +293,10 @@ Each manifest creates two files under `site_docs/downloads/` using this fixed co
 
 For example, BIOL 351/451 in Fall 2026 produces
 `Voss-BIOL_351_451-Fall_2026-Syllabus.pdf`. `Voss` and `Syllabus` are fixed title-case labels;
-slashes between course numbers become underscores, and the title case of `Fall` is preserved.
+slashes between course numbers become underscores, and the semester title case is preserved.
+BIOL 301-20A and BIOL 301-20B produce distinct Spring filenames, for example
+`Voss-BIOL_301-20A-Spring_2027-Syllabus.pdf`. The registry contains three archive and four active
+course manifests: seven PDF/DOCX pairs, or 14 unique downloads.
 
 Complete syllabi include a linked, page-numbered contents list. Its concise instructor labels are
 derived mechanically from source page filenames in Title Case, while the visible section headings
@@ -299,9 +304,10 @@ retain their student-facing wording. PDF footers use running strings and page co
 footers use standard Word fields. Both place course and term information on the left, the current
 student-facing section heading in the center, and `Page X of Y` on the right.
 
-Every complete syllabus PDF must be smaller than 1 MiB. The PDF renderer downscales the shared
-forklift illustration and instructor portrait to print-appropriate widths and encodes temporary
-JPEG copies. The website and DOCX keep the full-resolution source images. A PDF at or above 1 MiB
+Every complete syllabus PDF must be smaller than 1 MiB. For the portrait and forklift, the PDF
+renderer calculates a maximum pixel width from `data-document-width` at 300 pixels per inch.
+It makes temporary quality-85 JPEGs without upscaling and caps WeasyPrint at 300 dpi.
+The website and DOCX keep the full-resolution source images. A PDF at or above 1 MiB
 fails the build with its measured byte size so its embedded resources can be reduced.
 
 The builder verifies that all expected files exist before publishing them and removes obsolete
@@ -317,9 +323,12 @@ overrides. Every item has a unique ID, group, label, one of three statuses (`cov
 note. Covered items require at least one evidence route.
 
 The generator validates the complete schema, allows only the three documented statuses, resolves
-evidence within the Fall 2026 source authority, and restricts writes to
+evidence within the active term source authority, requires exactly one course override per
+registered active course, and restricts writes to
 repository-root `department_checklists/`. It first rebuilds the separate complete syllabus PDFs.
-Each course then produces matching Markdown, DOCX, and tagged, letter-size checklist files.
+Each active course then produces matching Markdown, DOCX, and tagged, letter-size checklist files.
+The four Spring checklists keep unresolved draft requirements open for review rather than
+claiming coverage from preliminary values.
 Evidence routes map through the syllabus PDF's named destinations to visible references containing
 the syllabus filename, one-based page number, source page title, and checklist topic. The checklist
 does not depend on web links. Checklist PDFs embed Atkinson Hyperlegible Next from the repository's

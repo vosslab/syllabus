@@ -28,6 +28,8 @@ history. Those belong in the appropriate technical documentation or changelog.
   titles mechanically instead of maintaining a separate mapping.
 - Make the repository reflect my actual syllabi and teaching practice, not a generic university
   course template.
+- The goal is not to change the course; it is to change the format of the syllabus from Google
+  Drive to the MkDocs website.
 - Preserve my named activities, counts, point breakdowns, topics, and sequencing. Restore specifics
   lost to generic summaries while retaining my confirmed changes for the current term.
 - Keep each course's catalog description and course-format explanation on its Course information
@@ -132,10 +134,9 @@ history. Those belong in the appropriate technical documentation or changelog.
   unit as a study guide, worth 0.1 extra-credit point each and 1 point total.
 - Any course with Regular Assignments may also use Bonus Assignments as optional extra-credit work
   outside the normal assignment sequence.
-- I want each course point plan authored as assessment names and point values in its YAML. Derive
-  the total points and approximate shares instead of maintaining table arithmetic in Markdown.
-- For Fall 2026 Biostatistics, use 50 tutorial-assignment points and three 20-point group quizzes,
-  for 110 total points.
+- I went back to Google Sheets for points and schedules because I find them easier to edit.
+  Pull both when building the syllabi. When they disagree, the points sheet is more accurate.
+  Derive totals and approximate shares instead of maintaining table arithmetic in Markdown.
 - I want syllabus assignment pages to state concrete deliverables, expectations, and evaluation
   criteria while remaining enthusiastic about learning. Avoid promotional or explanatory fluff.
 - I use assignment names deliberately. Preserve names such as Shark Tank Assignment instead of

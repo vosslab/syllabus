@@ -9,8 +9,9 @@ import shutil
 import pathlib
 import zipfile
 import subprocess
-import importlib.util
 import urllib.parse
+import importlib.util
+import xml.etree.ElementTree
 
 # PIP3 modules
 import docx
@@ -22,6 +23,7 @@ import docx.enum.text
 import docx.oxml
 import docx.oxml.ns
 import docx.shared
+import markdown.treeprocessors
 
 # local repo modules
 import build_lib.syllabus_model
@@ -32,10 +34,8 @@ import build_lib.table_layouts
 # Generated public artifacts are documents, never executable server-side content (ASVS 5.3.1).
 MANAGED_DOWNLOAD_SUFFIXES = {".docx", ".pdf"}
 PDF_SIZE_LIMIT_BYTES = 1_048_576
-PDF_IMAGE_WIDTHS = {
-	"ai_forklift.png": 1300,
-	"neil_profile_pastel_white_2026.png": 700,
-}
+PDF_IMAGE_PPI = 300
+PDF_JPEG_CLASSES = {"instructor-portrait", "ai-forklift"}
 
 
 #============================================
@@ -53,6 +53,13 @@ def mark_table_header(row: object) -> None:
 def format_table_header(row: object) -> None:
 	"""Make table headers distinct through both bold text and light shading."""
 	mark_table_header(row)
+	emphasize_table_row(row)
+	return None
+
+
+#============================================
+def emphasize_table_row(row: object) -> None:
+	"""Give totals the header's appearance without making them repeating headers."""
 	for cell in row.cells:
 		cell_properties = cell._tc.get_or_add_tcPr()
 		shading = cell_properties.find(docx.oxml.ns.qn("w:shd"))
@@ -350,6 +357,10 @@ def postprocess_docx(
 		strict=True,
 	):
 		configure_docx_table_widths(table, document, layout_profile)
+		if layout_profile.profile == "point-plan":
+			for row, cells in zip(table.rows[1:], body_rows, strict=True):
+				if cells[0].lower().endswith("total"):
+					emphasize_table_row(row)
 		merge_docx_schedule_exam_cells(table, headers)
 		merge_docx_schedule_stage_cells(table, headers)
 	for table in document.tables:
@@ -465,8 +476,10 @@ def run_markdown_html(
 		extension_configs=extension_configs,
 		output_format="html5",
 	)
+	# Read the document width after Markdown applies each image's attribute list.
+	images = PdfImageTreeprocessor(manifest, html_path.parent)
+	converter.treeprocessors.register(images, "syllabus_pdf_images", 4)
 	body_html = converter.convert(markdown_text)
-	body_html = downsample_pdf_images(body_html, manifest, html_path.parent)
 	expected_table_count = build_lib.syllabus_content.count_markdown_tables(markdown_text)
 	rendered_table_count = body_html.count("<table")
 	if rendered_table_count != expected_table_count:
@@ -516,58 +529,55 @@ def run_markdown_html(
 
 
 #============================================
-def downsample_pdf_images(
-	body_html: str,
-	manifest: build_lib.syllabus_model.SyllabusManifest,
-	temporary_dir: pathlib.Path,
-) -> str:
-	"""Use compact PDF-only copies of the recurring large syllabus illustrations."""
-	image_tag_pattern = re.compile(r'(<img\b[^>]*\bsrc=")([^"]+)(")')
-	image_output_dir = temporary_dir / "pdf_images"
-	image_output_dir.mkdir(parents=True, exist_ok=True)
-	docs_root = manifest.docs_root.resolve()
+def pdf_image_pixel_width(document_width: str) -> int:
+	"""Convert the same physical units as the DOCX image filter to a PDF pixel budget."""
+	units_per_inch = {"in": 1, "cm": 2.54, "mm": 25.4, "pt": 72}
+	match = re.fullmatch(r"([0-9]+\.?[0-9]*)(in|cm|mm|pt)", document_width)
+	if match is None or float(match[1]) <= 0:
+		raise ValueError(f"Invalid data-document-width: {document_width!r}")
+	width_inches = float(match[1]) / units_per_inch[match[2]]
+	pixels = max(1, round(width_inches * PDF_IMAGE_PPI))
+	return pixels
 
-	def replace_image_source(match: re.Match[str]) -> str:
-		image_url = match.group(2)
-		parsed_url = urllib.parse.urlsplit(image_url)
-		if parsed_url.scheme or parsed_url.netloc or parsed_url.query or parsed_url.fragment:
-			return match.group(0)
-		image_relative_path = pathlib.Path(urllib.parse.unquote(parsed_url.path))
-		if image_relative_path.is_absolute():
-			return match.group(0)
-		# Keep every source and temporary PDF asset inside the documented local render path.
-		image_source_path = (manifest.path.parent / image_relative_path).resolve()
-		if not image_source_path.is_relative_to(docs_root):
-			return match.group(0)
-		image_name = image_source_path.name
-		if image_name not in PDF_IMAGE_WIDTHS:
-			return match.group(0)
 
-		image_output_path = image_output_dir / f"{image_source_path.stem}_pdf.jpg"
-		with PIL.Image.open(image_source_path) as source_image:
-			resized_image = source_image.convert("RGB")
-			if resized_image.width > PDF_IMAGE_WIDTHS[image_name]:
-				resized_height = round(
-					resized_image.height * PDF_IMAGE_WIDTHS[image_name] / resized_image.width
-				)
-				resized_image = resized_image.resize(
-					(PDF_IMAGE_WIDTHS[image_name], resized_height),
-					PIL.Image.Resampling.LANCZOS,
-				)
-			resized_image.save(
-				image_output_path,
-				format="JPEG",
-				quality=88,
-				optimize=True,
-				progressive=True,
-				subsampling=0,
-			)
-		compact_image_url = image_output_path.as_uri()
-		rewritten_tag = f"{match.group(1)}{compact_image_url}{match.group(3)}"
-		return rewritten_tag
+#============================================
+class PdfImageTreeprocessor(markdown.treeprocessors.Treeprocessor):
+	"""Make PDF-only JPEGs for the two continuous-tone illustrations."""
 
-	body_html = image_tag_pattern.sub(replace_image_source, body_html)
-	return body_html
+	def __init__(
+		self,
+		manifest: build_lib.syllabus_model.SyllabusManifest,
+		temporary_dir: pathlib.Path,
+	) -> None:
+		super().__init__()
+		self.course_dir = manifest.path.parent
+		self.docs_root = manifest.docs_root.resolve()
+		self.image_dir = temporary_dir / "pdf_images"
+
+	def run(self, root: xml.etree.ElementTree.Element) -> xml.etree.ElementTree.Element:
+		"""Resize before encoding to avoid a second lossy compression of the portrait."""
+		for image in root.iter("img"):
+			if PDF_JPEG_CLASSES.isdisjoint(image.get("class", "").split()):
+				continue
+			url = urllib.parse.urlsplit(image.attrib["src"])
+			if url.scheme or url.netloc or url.query or url.fragment:
+				continue
+			path = pathlib.Path(urllib.parse.unquote(url.path))
+			source = (self.course_dir / path).resolve()
+			if path.is_absolute() or not source.is_relative_to(self.docs_root):
+				continue
+			# Reuse an illustration at the same width across the complete course exports.
+			width = pdf_image_pixel_width(image.attrib["data-document-width"])
+			output = self.image_dir / source.relative_to(self.docs_root)
+			output = output.with_name(f"{source.name}.{width}.jpg")
+			if not output.is_file():
+				output.parent.mkdir(parents=True, exist_ok=True)
+				with PIL.Image.open(source) as original:
+					illustration = original.convert("RGB")
+					illustration.thumbnail((width, illustration.height), PIL.Image.Resampling.LANCZOS)
+					illustration.save(output, format="JPEG", quality=85, optimize=True, progressive=True)
+			image.set("src", output.as_uri())
+		return root
 
 
 #============================================
@@ -582,6 +592,8 @@ def run_weasyprint_pdf(
 		"-m",
 		"weasyprint",
 		"--pdf-tags",
+		"--dpi",
+		str(PDF_IMAGE_PPI),
 		str(html_path),
 		str(pdf_path),
 	]

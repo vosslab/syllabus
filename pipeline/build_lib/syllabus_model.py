@@ -9,6 +9,9 @@ import urllib.parse
 # PIP3 modules
 import yaml
 
+# local repo modules
+import build_lib.terms
+
 
 ASSESSMENT_OVERVIEW_FRAGMENT_PATH = pathlib.PurePosixPath(
 	"shared/fragments/assessments/OVERVIEW.md"
@@ -47,6 +50,7 @@ ASSESSMENT_FRAGMENT_PATHS = {
 	),
 	"online_exams": pathlib.PurePosixPath("shared/fragments/assessments/ONLINE_EXAMS.md"),
 }
+COURSE_SPECIFIC_ASSESSMENT = "course_specific"
 
 DISCUSSION_FRAGMENT_PATHS = {
 	"no_discussion": (),
@@ -75,7 +79,7 @@ MAX_COURSE_POINT_PLAN_ENTRIES = 100
 MAX_COURSE_POINT_VALUE = 1_000_000
 DOCUMENT_FILENAME_OWNER = "Voss"
 COURSE_CODE_FILENAME_PATTERN = re.compile(
-	r"(?P<subject>[A-Z]{2,8}) (?P<numbers>[0-9]{3,4}(?:/[0-9]{3,4})*)"
+	r"(?P<subject>[A-Z]{2,8}) (?P<numbers>[0-9]{3,4}(?:-[0-9]{2}[A-Z]|(?:/[0-9]{3,4})+)?)"
 )
 TERM_FILENAME_PATTERN = re.compile(
 	r"(?P<semester>[A-Z][a-z]+) (?P<year>[0-9]{4})"
@@ -95,7 +99,8 @@ def format_course_document_basename(
 	course_match = COURSE_CODE_FILENAME_PATTERN.fullmatch(course_code)
 	if course_match is None:
 		raise ValueError(
-			"course_code must use an uppercase subject, one space, and slash-separated numbers"
+			"course_code must use an uppercase subject and one space before the course numbers. "
+			"Use slashes for cross-listings or a suffix such as -20A for a single course."
 		)
 	term_match = TERM_FILENAME_PATTERN.fullmatch(term)
 	if term_match is None:
@@ -261,24 +266,11 @@ def resolve_sources(
 
 
 #============================================
-def resolve_assessment_sections(
-	data: dict[object, object],
-	manifest_path: pathlib.Path,
-	docs_root: pathlib.Path,
+def resolve_detailed_assessment_sections(
+	categories: list[str],
+	term_root: pathlib.Path,
 ) -> tuple[AssessmentSection, ...]:
-	"""Resolve ordered H2 sections and category-selected H3 policy topics."""
-	categories = data["assessments"]
-	if not isinstance(categories, list) or not categories:
-		raise ValueError(f"{manifest_path}: assessments must be a non-empty list")
-	if any(not isinstance(category, str) for category in categories):
-		raise ValueError(f"{manifest_path}: assessments entries must be strings")
-	if len(set(categories)) != len(categories):
-		raise ValueError(f"{manifest_path}: assessments must not contain duplicates")
-	unsupported = sorted(set(categories) - set(ASSESSMENT_FRAGMENT_PATHS))
-	if unsupported:
-		unsupported_text = ", ".join(unsupported)
-		raise ValueError(f"{manifest_path}: unsupported assessments: {unsupported_text}")
-	term_root = manifest_path.parent.parent
+	"""Resolve availability, technology, and selected detail sections in document order."""
 	detail_fragments = tuple(
 		(term_root / ASSESSMENT_FRAGMENT_PATHS[category]).resolve()
 		for category in categories
@@ -293,8 +285,7 @@ def resolve_assessment_sections(
 	if technology_topic_fragments:
 		technology_root = (term_root / ASSESSMENT_TECHNOLOGY_ROOT_FRAGMENT_PATH).resolve()
 		technology_fragments = (technology_root,) + technology_topic_fragments
-	overview_fragment = (term_root / ASSESSMENT_OVERVIEW_FRAGMENT_PATH).resolve()
-	sections = [AssessmentSection(root_fragment=overview_fragment)]
+	sections = []
 	availability_topic_fragments = []
 	if "group_quizzes" not in selected_categories:
 		availability_topic_fragments.append(
@@ -324,18 +315,51 @@ def resolve_assessment_sections(
 		AssessmentSection(root_fragment=fragment_path)
 		for fragment_path in detail_fragments
 	)
+	return tuple(sections)
+
+
+#============================================
+def resolve_assessment_sections(
+	data: dict[object, object],
+	manifest_path: pathlib.Path,
+	docs_root: pathlib.Path,
+) -> tuple[AssessmentSection, ...]:
+	"""Resolve term-local shared assessments for one coursework page."""
+	categories = data["assessments"]
+	if not isinstance(categories, list) or not categories:
+		raise ValueError(f"{manifest_path}: assessments must be a non-empty list")
+	if any(not isinstance(category, str) for category in categories):
+		raise ValueError(f"{manifest_path}: assessments entries must be strings")
+	if len(set(categories)) != len(categories):
+		raise ValueError(f"{manifest_path}: assessments must not contain duplicates")
+	allowed_categories = set(ASSESSMENT_FRAGMENT_PATHS) | {COURSE_SPECIFIC_ASSESSMENT}
+	unsupported = sorted(set(categories) - allowed_categories)
+	if unsupported:
+		unsupported_text = ", ".join(unsupported)
+		raise ValueError(f"{manifest_path}: unsupported assessments: {unsupported_text}")
+	term_root = manifest_path.parent.parent.resolve()
+	overview_fragment = (term_root / ASSESSMENT_OVERVIEW_FRAGMENT_PATH).resolve()
+	sections = (AssessmentSection(root_fragment=overview_fragment),)
+	if COURSE_SPECIFIC_ASSESSMENT in categories:
+		if len(categories) != 1:
+			raise ValueError(f"{manifest_path}: course_specific assessment must be selected alone")
+	else:
+		sections += resolve_detailed_assessment_sections(categories, term_root)
 	fragments = tuple(
 		fragment_path
 		for section in sections
 		for fragment_path in (section.root_fragment,) + section.topic_fragments
 	)
 	# ASVS 5.3.2: construct paths from repository-owned constants and enforce containment.
+	docs_root = docs_root.resolve()
 	for fragment_path in fragments:
-		if not fragment_path.is_relative_to(docs_root.resolve()):
+		if not fragment_path.is_relative_to(docs_root):
 			raise ValueError(f"{manifest_path}: assessment fragment escapes site_docs")
+		if not fragment_path.is_relative_to(term_root):
+			raise ValueError(f"{manifest_path}: assessment fragment escapes its term directory")
 		if not fragment_path.is_file():
 			raise FileNotFoundError(f"{manifest_path}: missing assessment fragment: {fragment_path}")
-	return tuple(sections)
+	return sections
 
 
 #============================================
@@ -454,6 +478,9 @@ def load_manifest(
 		raise ValueError(f"{manifest_path}: short_name must be at most 40 characters")
 	course_code = require_text(loaded, "course_code", manifest_path)
 	term = require_text(loaded, "term", manifest_path)
+	term_directory = manifest_path.parent.parent.name
+	if term.lower().replace(" ", "_") != term_directory:
+		raise ValueError(f"{manifest_path}: term {term!r} must match directory {term_directory!r}")
 	author = require_text(loaded, "author", manifest_path)
 	language = require_text(loaded, "language", manifest_path)
 	course_color = load_course_theme(manifest_path.parent / ".meta.yml")[0]
@@ -488,3 +515,28 @@ def load_manifest(
 		lab_fragments=lab_fragments,
 	)
 	return manifest
+
+
+#============================================
+def load_registered_manifests(docs_root: pathlib.Path) -> tuple[SyllabusManifest, ...]:
+	"""Load the full public download set and reject competing output names."""
+	registered_courses = build_lib.terms.TERM_COURSES
+	active_term = build_lib.terms.ACTIVE_TERM_DIRECTORY
+	if active_term not in registered_courses or not registered_courses[active_term]:
+		raise ValueError(f"The active term {active_term!r} must have registered courses")
+	manifests_by_basename: dict[str, SyllabusManifest] = {}
+	docs_root = docs_root.resolve()
+	for term_directory, courses in registered_courses.items():
+		for course_directory in courses:
+			manifest_path = docs_root / term_directory / course_directory / "syllabus.yml"
+			if manifest_path.resolve() != manifest_path:
+				raise ValueError(f"{manifest_path}: registered manifest must use its exact source path")
+			if not manifest_path.is_file():
+				raise FileNotFoundError(f"Missing registered syllabus manifest: {manifest_path}")
+			manifest = load_manifest(manifest_path, docs_root)
+			basename = manifest.download_basename
+			if basename in manifests_by_basename:
+				other_path = manifests_by_basename[basename].path
+				raise ValueError(f"{manifest_path}: download name {basename} also used by {other_path}")
+			manifests_by_basename[basename] = manifest
+	return tuple(manifests_by_basename.values())

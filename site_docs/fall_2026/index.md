@@ -1,11 +1,11 @@
-# Fall 2026
+# Fall 2026 archive
 
-The Fall 2026 session runs from August 31 through December 19, 2026.
+This archive preserves the Fall 2026 syllabi. Classes and final exams ran from August 31
+through December 19, 2026. For current courses, see [Spring 2027](../spring_2027/index.md).
 
-**Accessibility note:** This online syllabus uses
-[Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), a typeface designed by
-the Braille Institute to make similar letters and numbers easier to distinguish, especially for
-readers with low vision.
+I chose [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/) for this site
+because it makes similar letters and numbers easier to tell apart. The Braille Institute designed
+it for people with low vision.
 
 ## Courses
 

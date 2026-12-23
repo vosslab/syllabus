@@ -2,9 +2,10 @@
 
 # Dates and topics
 
-Online tutorial assignments begin in Week 3. Each tutorial's directions provide its due date.
+Online tutorials begin in Week 3. Check each tutorial for its due date.
+On asynchronous Wednesdays, students work through the tutorials on their own.
 
-The schedule is drawn from the [Biostatistics schedule spreadsheet](https://docs.google.com/spreadsheets/d/1i_Whr_y3r43MynI-5QL3inDpBG8N1N8-M2nDtOB8ypg/edit).
+[Biostatistics schedule spreadsheet](https://docs.google.com/spreadsheets/d/1i_Whr_y3r43MynI-5QL3inDpBG8N1N8-M2nDtOB8ypg/edit).
 
 | Week and date | Schedule details |
 | --- | --- |
@@ -23,7 +24,7 @@ The schedule is drawn from the [Biostatistics schedule spreadsheet](https://docs
 | Week 12<br>Wed, Nov 18 | **Format:** IN-PERSON MEETING<br>**Topic:** Model choice; project data check<br>**Graduate / Group Milestones:** Groups: data + analysis + outline |
 | Wed, Nov 25 | **Topic:** Thanksgiving break - no class or deadlines |
 | Week 13<br>Wed, Dec 2 | **Format:** Asynchronous week<br>**Topic:** Regression synthesis; peer trials<br>**Graduate / Group Milestones:** Groups: runnable tutorial draft |
-| Week 14<br>Wed, Dec 9 | **Format:** IN-PERSON MEETING<br>**Quiz:** Q3<br>**Topic:** Regression; cumulative test selection<br>**Assignments Due:** Peer-trial video + feedback<br>**Graduate / Group Milestones:** Groups: review feedback; revise |
+| Week 14<br>Wed, Dec 9 | **Format:** IN-PERSON MEETING<br>**Topic:** Regression; cumulative test selection<br>**Assignments Due:** Peer-trial video + feedback<br>**Graduate / Group Milestones:** Groups: review feedback; revise |
 | Week 15<br>Wed, Dec 16 | **Format:** Asynchronous week<br>**Topic:** Finals - no class meeting<br>**Assignments Due:** Final project<br>**Graduate / Group Milestones:** Groups: final tutorial package |
 | Thu, Dec 24 | **Topic:** Grades due from instructor |
 

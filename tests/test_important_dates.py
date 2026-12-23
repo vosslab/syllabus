@@ -1,5 +1,8 @@
 """Focused tests for the Google Sheets important-dates importer."""
 
+# Standard Library
+import csv
+
 # PIP3 modules
 import pytest
 
@@ -19,7 +22,7 @@ SAMPLE_CSV = (
 #============================================
 def test_render_markdown_groups_months_and_escapes_remote_markup() -> None:
 	"""Month headings group tables without rules and remote text remains literal."""
-	entries = build_lib.important_dates.parse_csv(SAMPLE_CSV)
+	entries = build_lib.important_dates.parse_csv(SAMPLE_CSV, "fall_2026")
 	entries[1].event = "[Click](javascript:alert(1)) | <script>"
 	markdown = build_lib.important_dates.render_markdown(entries)
 	assert (
@@ -37,7 +40,7 @@ def test_render_markdown_groups_months_and_escapes_remote_markup() -> None:
 #============================================
 def test_render_markdown_omits_maintainer_metadata() -> None:
 	"""Personal confirmation, formula, and source-note cells stay out of the page."""
-	entries = build_lib.important_dates.parse_csv(SAMPLE_CSV)
+	entries = build_lib.important_dates.parse_csv(SAMPLE_CSV, "fall_2026")
 	markdown = build_lib.important_dates.render_markdown(entries)
 	assert "| Date | Event | Type |" in markdown
 	assert "Confirmed" not in markdown and "Events calendar" not in markdown
@@ -48,7 +51,25 @@ def test_parse_csv_rejects_an_unknown_schema() -> None:
 	"""A changed worksheet schema fails before a page can be replaced."""
 	wrong_schema = "Date,Event\nTue,Example\n"
 	with pytest.raises(ValueError, match="unsupported header schema"):
-		build_lib.important_dates.parse_csv(wrong_schema)
+		build_lib.important_dates.parse_csv(wrong_schema, "spring_2027")
+
+
+#============================================
+def test_spring_worksheet_rejects_the_fall_tab_and_out_of_term_dates() -> None:
+	"""A tab for the wrong year or a row outside the selected range cannot publish."""
+	with pytest.raises(ValueError, match="unsupported header schema"):
+		build_lib.important_dates.parse_csv(SAMPLE_CSV, "spring_2027")
+	# Even if the confirmation heading is changed, validate each row's date.
+	with pytest.raises(ValueError, match="outside the spring_2027 calendar"):
+		build_lib.important_dates.parse_csv(SAMPLE_CSV.replace("for 2026", "for 2027"), "spring_2027")
+
+
+#============================================
+def test_parse_csv_rejects_an_unterminated_field() -> None:
+	"""A truncated export with the expected number of columns still fails validation."""
+	truncated = 'Date,Confirmed,Wk,X,Event,Notes\n"Tue, Jan 19, 2027",yes,1,-,First Day of Classes,"unfinished'
+	with pytest.raises(csv.Error):
+		build_lib.important_dates.parse_csv(truncated, "spring_2027")
 
 
 #============================================

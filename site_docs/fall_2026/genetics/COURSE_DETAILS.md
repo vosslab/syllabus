@@ -15,18 +15,14 @@
 | Session dates | August 31-December 19, 2026 |
 | Prerequisites | **BIOL 351-24A:** BIOL 201, BIOL 202, and BIOL 301 with C- or better<br>**BIOL 451-24A:** No formal prerequisite; BIOL 201 and BIOL 301 or equivalent preparation are recommended |
 
-The Natural Science designation is the undergraduate section's official CORE attribute.
-
-Students must register for the corresponding BIOL 351 or BIOL 451 laboratory in the same semester.
-That laboratory is a separate course component and is not part of this lecture syllabus.
+Students must also register for the corresponding BIOL 351 or BIOL 451 laboratory in the same
+semester. This syllabus covers the lecture. The lab has its own registration and requirements.
 
 ## Course format (face-to-face)
 
-This course is conducted in a face-to-face format, with weekly in-person lectures and activities
-held on campus. Class sessions emphasize interactive learning, including discussion,
-problem-solving, and collaborative exercises designed to reinforce core genetic concepts. Students
-are expected to participate actively in lectures, engage with peers during group activities, and
-complete assignments using both in-class and online resources.
+We meet on campus each Tuesday. I lecture for part of the class, and we spend time working out
+genetics problems together. I expect students to take part in the discussion and group exercises
+and to use both in-class and online materials for assignments.
 
 ## Catalog description
 
@@ -37,35 +33,28 @@ plants, insects, vertebrates, fungi, bacteria, and viruses.
 
 ## Course Focus: Genetics of Inheritance
 
-Genetics can be a confusing course title because it does not identify which part of the field a
-course or textbook emphasizes. Some genetics courses focus on molecular genetics, including the
-central dogma of biology, gene expression, and DNA-manipulation methods such as CRISPR. BIOL
-351/451 instead emphasizes genetics of inheritance: alleles, Mendelian principles, Punnett squares,
-complex inheritance patterns, and gene mapping. As a result, not every textbook titled *Genetics*
-matches the focus or depth of this course.
+Two textbooks can both say *Genetics* on the cover and spend very little time on the same
+problems. I call this course **Genetics of Inheritance** because we spend most of our time
+figuring out how genes and traits pass from one generation to the next.
 
-Roosevelt offers Molecular Biology (BIOL 453), which covers molecular genetics in greater depth.
-BIOL 351/451 therefore moves quickly past central-dogma content and spends more time analyzing how
-genes and traits are transmitted from one generation to the next.
+A Punnett square is a good place to start. What happens when several genes affect the same
+trait? What if two genes are close together on a chromosome? We'll use Mendel's principles to
+predict how alleles segregate, map genes from the results of crosses, and study polygenic
+inheritance, gene-environment interactions and epigenetics.
 
-**Molecular genetics:** This subject emphasizes the molecular mechanisms that govern genetic
-function, including DNA replication, transcription, translation, and gene regulation. It is best
-suited to courses about the biochemical processes and molecular techniques used to manipulate and
-understand genes at the molecular level.
-
-**Inheritance genetics:** This subject examines how genes and traits pass from one generation to
-the next. It includes classical Mendelian genetics and inheritance patterns that extend beyond
-simple Mendelian principles: alleles, gene mapping, Punnett squares, polygenic inheritance,
-gene-environment interactions, and epigenetics.
+Molecular genetics asks how genes work. We'll move quickly through DNA replication and the
+central dogma, including transcription and translation. Roosevelt's Molecular Biology course
+(BIOL 453) goes into more depth on these mechanisms, gene regulation and methods for manipulating
+DNA, such as CRISPR.
 
 ## Textbook and technology
 
-I do not believe students should have to pay extra for course materials when they have already paid
-enough in tuition. This course therefore uses my free online OER textbook,
+Students have already paid enough in tuition. I don't think they should have to pay extra for
+course materials. We'll use my free online OER textbook,
 [Advanced Genetics: Mechanisms of Inheritance and Analysis](https://bio.libretexts.org/Courses/Roosevelt_University/Advanced_Genetics%3A_Mechanisms_of_Inheritance_and_Analysis).
-Students use the book online; a physical copy is neither required nor recommended.
+I neither require nor recommend a printed copy.
 
-You need regular Blackboard access for course information and the gradebook, plus a computer or
-mobile device capable of reading the online textbook and using the current assessment platform.
+Students need regular access to Blackboard for course information and grades, and a computer or
+mobile device that can open the textbook and run the assessment platform.
 
 <!-- lab attendance from syllabus.yml -->

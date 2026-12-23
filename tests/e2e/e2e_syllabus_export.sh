@@ -11,7 +11,7 @@ stale_pdf="site_docs/downloads/STALE_SYLLABUS.pdf"
 printf '%s\n' 'obsolete generated artifact' > "$stale_docx"
 printf '%s\n' 'obsolete generated artifact' > "$stale_pdf"
 
-python3 launchers/sync_calendars.py --calendar university
+python3 launchers/sync_calendars.py
 python3 pipeline/build_syllabi.py "$@"
 
 if [[ -e "$stale_docx" || -e "$stale_pdf" ]]; then
@@ -19,7 +19,36 @@ if [[ -e "$stale_docx" || -e "$stale_pdf" ]]; then
 	exit 1
 fi
 
+expected_basenames=(
+	Voss-BIOL_318_418-Fall_2026-Syllabus
+	Voss-BIOL_351_451-Fall_2026-Syllabus
+	Voss-BIOL_480-Fall_2026-Syllabus
+	Voss-BIOL_301-20A-Spring_2027-Syllabus
+	Voss-BIOL_301-20B-Spring_2027-Syllabus
+	Voss-BCHM_355_455-Spring_2027-Syllabus
+	Voss-BCHM_356_456-Spring_2027-Syllabus
+)
+for basename in "${expected_basenames[@]}"; do
+	for extension in pdf docx; do
+		if [[ ! -s "site_docs/downloads/$basename.$extension" ]]; then
+			printf 'ERROR: expected syllabus download is missing or empty: %s.%s\n' "$basename" "$extension" >&2
+			exit 1
+		fi
+	done
+done
+shopt -s nullglob
+actual_downloads=(site_docs/downloads/*.pdf site_docs/downloads/*.docx)
+if (( ${#actual_downloads[@]} != 2 * ${#expected_basenames[@]} )); then
+	echo "ERROR: unexpected files in generated syllabus downloads" >&2
+	exit 1
+fi
+
 python3 -m mkdocs build --strict
+
+if [[ -n "$(find site -type f -name syllabus.yml -print -quit)" ]]; then
+	echo "ERROR: course manifests were published; check mkdocs.yml exclude_docs" >&2
+	exit 1
+fi
 
 pdf_text_dir="$(mktemp -d)"
 trap 'rm -rf "$pdf_text_dir"' EXIT

@@ -9,12 +9,20 @@ The university also provides an
 [Academic Integrity Guide for Students](https://www.roosevelt.edu/current-students/academics/register-classes/academic-integrity)
 with practical guidance for avoiding plagiarism.
 
-Dishonesty of any kind including cheating and plagiarism will not be tolerated. Every semester, I encounter plagiarism and the student says that they did not know it was wrong. If you copy and paste something and turn it in, it is plagiarism. I and the university do not care that you did not know it was wrong, so educate yourself on the meaning of plagiarism and you will be better off.
+Every semester I hear the same explanation for plagiarism. "I didn't know it was wrong."
+Copying and pasting someone else's work and turning it in as one's own is plagiarism.
+Not knowing the rule doesn't excuse cheating, plagiarism or any other form of dishonesty.
 
-For combating dishonesty, I use a three-strike system. For the first offense, you earn zero points for that question or section of the assignment and you are reported to the writing center for tutoring. In some rare cases, students will be allowed to re-complete the assignment with reduced points. For the second offense, you earn zero points for the entire assignment. For the third offense, you will earn an F for the course.
+I use a three-strike system.
 
-If you have any questions about collaboration with your lab partners and classmates, citations and
-use of external sources, or any other aspect of academic conduct, ask the instructor. Never assume.
+1. **First offense.** I give zero points for the question or section and refer the student to
+   the Writing Center for tutoring. In rare cases, I may allow the student to redo the
+   assignment for reduced credit.
+2. **Second offense.** I give zero points for the entire assignment.
+3. **Third offense.** The student earns an F for the course.
+
+Ask me before submitting work if there's any doubt about collaboration with classmates or lab
+partners, citations, outside sources or any other question of academic conduct. Never assume.
 
 <!-- Do not change this AI policy for Fall 2026. This wording was heavily refined. -->
 
@@ -58,10 +66,19 @@ submitted are genuinely yours, can you honestly answer yes?
 
 ## Classroom conduct
 
-This classroom will be a safe place for all participants. We will treat one another with respect.
+Everyone in this classroom deserves to feel safe and to be treated with respect. I expect
+students to follow Roosevelt's Student Code of Conduct, Student Handbook and related procedures.
+The department and I treat rude or disruptive behavior as a violation of the code.
 
-Students enrolled in the university are expected to conduct themselves in a manner compatible with the university's function as an educational institution. Please familiarize yourself with the Student Code of Conduct, the Student Handbook and related procedures:
+- Silence phones, set them to vibrate or turn them off before entering class.
+- Leave music devices off in the classroom and laboratory. Reading material in class should be
+  limited to what I've assigned for instruction.
+- Children may not attend class.
+- If it's necessary to leave, please do so quietly.
 
-[Roosevelt University complaint and conflict resolution](https://www.roosevelt.edu/current-students/support-services/complaint/conflict-resolution)
+I discourage eating and drinking in the classroom, but I allow it if it doesn't disturb anyone.
+Leave noisy packaging, anything with condiments, fried chicken, french fries, cereal
+with milk and salads outside. Most things from the vending machine are fine.
 
-Using music devices either in the classroom or in the laboratory is not permitted. Reading materials other than assigned for teaching are not allowed. No children allowed in the classroom. Cellular phones must be set either to the silent/vibration mode or turned off completely before coming into the classroom. Eating or drinking in classrooms is discouraged, but allowed if you do not create a disturbance. Do not bring loud food packaging to class as they will be disruptive. Examples of unacceptable items include, anything that has condiments, fried chicken, french fries, cereal with milk, and salads. Most things from the vending machine are fine. Rude or disruptive behavior will not be tolerated. If you must leave class for any reason, do not distract your classmates. Courtesy and respect are expected of all our students. Any deviation from such an expectation will be a clear violation of the students code of conduct; an act that will neither be tolerated by the instructor nor the department.
+See [Roosevelt University complaint and conflict resolution](https://www.roosevelt.edu/current-students/support-services/complaint/conflict-resolution)
+for university procedures.

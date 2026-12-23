@@ -1,44 +1,41 @@
 # BIOL 480 - Applications of Biotechnology
 
-Applications of Biotechnology examines research, medical, environmental, and industrial uses of
-biotechnology through current literature, discussion, presentations, and applied projects.
+Would a classmate want to spend the rest of the semester working on this company? That's the
+question behind the Shark Tank Assignment. We'll look at how people use biotechnology in
+research, medicine, industry and the environment, then put those ideas to work in a company
+proposal.
 
 ## Find what you need { #course-contents }
-
-The syllabus is divided into shorter pages so you can go directly to the information you need.
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
 
 - [<span class="course-page-links__title">Course information</span>
-  <span class="course-page-links__description">Section details, course format, catalog description,
-  and textbook and technology.</span>](COURSE_DETAILS.md)
+  <span class="course-page-links__description">How the Chicago and Schaumburg classrooms meet and
+  what to bring.</span>](COURSE_DETAILS.md)
 - [<span class="course-page-links__title">Instructor information</span>
-  <span class="course-page-links__description">Dr. Voss's contact methods, office hours, response
-  times, and department leadership.</span>](../shared/INSTRUCTOR_INFORMATION.md)
+  <span class="course-page-links__description">Office hours, ways to reach me and when to expect a
+  reply.</span>](../shared/INSTRUCTOR_INFORMATION.md)
 - [<span class="course-page-links__title">Learning Objectives, Outcomes, and Goals</span>
-  <span class="course-page-links__description">Roosevelt learning goals, learning objectives,
-  course learning outcomes, and overall learning goals.</span>](COURSE_LEARNING_FRAMEWORK.md)
+  <span class="course-page-links__description">How to evaluate a biotechnology product and explain
+  the science behind it.</span>](COURSE_LEARNING_FRAMEWORK.md)
 - [<span class="course-page-links__title">Coursework and grades</span>
-  <span class="course-page-links__description">Assignments, points, and the letter-grade
-  scale.</span>](ASSIGNMENTS_AND_GRADING.md)
+  <span class="course-page-links__description">How the projects, Talking Points and course forms
+  count toward the grade.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Projects</span>
-  <span class="course-page-links__description">The individual company proposal, group
-  presentation, and business plan.</span>](PROJECTS.md)
+  <span class="course-page-links__description">Three Project Ideas, the Shark Tank Assignment and
+  the Group Business Plan.</span>](PROJECTS.md)
 - [<span class="course-page-links__title">Talking points</span>
-  <span class="course-page-links__description">How to prepare, present, and earn points for short
-  biotechnology explanations.</span>](TALKING_POINTS.md)
-- [<span class="course-page-links__title">Discussion marks</span>
-  <span class="course-page-links__description">Remote and video-conference participation and
-  scoring.</span>](DISCUSSION_MARKS.md)
+  <span class="course-page-links__description">How to teach one idea in one minute with one
+  slide.</span>](TALKING_POINTS.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">The week-by-week course
-  schedule.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Talking Point sets, discussions, presentations and
+  project deadlines.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, accommodations, academic
-  integrity, classroom expectations, safety, and withdrawal information.</span>](../shared/policies/index.md)
+  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">Help and student services</span>
-  <span class="course-page-links__description">Advising, tutoring, technology, disability
-  services, counseling, and other support.</span>](../shared/STUDENT_RESOURCES.md)
+  <span class="course-page-links__description">Where to find an advisor, tutor, counselor or help
+  with technology.</span>](../shared/STUDENT_RESOURCES.md)
 
 </nav>
 
@@ -57,7 +54,7 @@ The syllabus is divided into shorter pages so you can go directly to the informa
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
   <h2 id="complete-syllabus-downloads">Complete course syllabus</h2>
-  <p>Download all course pages, Dr. Voss course policies, and student resources as one file.</p>
+  <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"

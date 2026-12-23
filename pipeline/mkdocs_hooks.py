@@ -13,7 +13,8 @@ import build_lib.markdown_includes
 
 #============================================
 def on_config(config: dict[str, object]) -> dict[str, object]:
-	"""Add website-only link behavior using the canonical MkDocs site URL."""
+	"""Enable website-only link and table behavior."""
+	config["mdx_configs"].setdefault("pipeline.build_lib.table_layouts", {})["responsive"] = True
 	site_url = config["site_url"]
 	markdown_extensions = config["markdown_extensions"]
 	if not isinstance(site_url, str):

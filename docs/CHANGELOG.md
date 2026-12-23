@@ -2,29 +2,68 @@
 
 ### Behavior or Interface Changes
 
-- Restored the named Shark Tank Assignment across the BIOL 480 point plan and project directions.
-  Reworked surrounding passages into direct student instructions without changing the rubric,
-  points, or deliverables.
+- Register Spring 2027 as the sole active term with four course directories. Preserve three Fall
+  courses as a frozen public archive and build all seven registered PDF/DOCX pairs together with
+  14 unique filenames, including separate BIOL 301-20A and -20B downloads.
+- Default Google Sheets refresh now selects configured active sources, currently only Spring
+  university GID `1090334076`. Spring course worksheets await confirmation. Explicit Fall refresh
+  writes comparison output under `output/calendar_comparison/fall_2026/`; normal builds consume
+  frozen Fall schedule, dates, and points snapshots.
+- Earlier Fall implementation pulled three points tables alongside three schedules and university
+  dates. Those seven sources are now available only through explicit archive comparison; Fall
+  production pages use frozen public snapshots.
+- Use the instructor's final points sheets for graded work. BIOL 318 and 418 have separate
+  totals of 109 and 134. BIOL 351/451 totals 414. BIOL 480 totals 307. Up to 12 extra-credit
+  points sit outside each denominator. Retired the two discussion-mark pages for this term.
+- Reviewed Fall course pages, shared policies, assessment details and student resources against
+  Dr. Voss's voice and terminology. Preserved the Shark Tank Assignment, AI policy, required
+  learning headings and movie catalog. The two Biostatistics quizzes and dated tutorial work
+  now appear in the department review.
 
 ### Fixes and Maintenance
 
-- The syllabus renderer now downsamples the instructor portrait and AI forklift illustration for
-  PDF output while leaving website and DOCX source images at full resolution.
-- Recorded the Banner facts for Spring 2027 BCHM 355/455, BCHM 356/456, and BIOL 301-20A/B in an
-  internal rollover plan. Fall 2026 remains the only live term until archival and site selection
-  behavior are defined and implemented.
-- Synchronized shared style guides, tests, and repository support files from the starter template.
+- Reconciled active maintainer docs with the Spring registry, frozen archive boundary, configured
+  Sheets refresh, preview commands, and seven-pair download contract. Consolidated duplicate
+  lifecycle text in Usage and corrected its shared-source ownership. Retained confirmed Banner
+  facts in the rollover plan while removing its obsolete Fall-active introduction.
+- Pointed both Spring references to the approved science movie list's public web address. The
+  local PDF and Word export check catches links to local files.
+- Recorded the instructor's migration goal in Human guidance: change the syllabus format from
+  Google Drive to MkDocs without changing course substance. Documented overview-only
+  `assessments: [course_specific]` and the Spring blue/purple palette.
+- Wrapped both long schedule links. Pinned the Fall university tab, sorted calendar events and
+  corrected stale labels. Banner lists September 8 as the last day for a full Session 1 refund.
+  Reconciled attendance, withdrawal and Learning Commons guidance with Roosevelt's current pages.
+- Captured six Spring 2027 sections and their Session 1 deadlines in the
+  [rollover plan](active_plans/active/spring_2027_rollover.md). Spring 2027 is now the sole active
+  term; Fall 2026 remains a public archive.
+- Restored the local browser check through the package script. The export and checklist builders
+  refresh the sheets before generating documents.
+- Synchronized shared style guides, tests and repository support files from the starter template.
 
 ### Decisions and Failures
 
-- Set the complete-syllabus PDF size contract to less than 1 MiB. Oversized output fails with its
-  measured byte size so the embedded resources can be corrected.
+- Validate course totals and BIOL 480 subtotals before replacing any selected snapshots. Discard
+  student scores and grading status. A blank Your points column remains available for students.
+- Limit complete PDFs to less than 1 MiB. Capping resolution alone left the BIOL 480 trial at
+  3.88 MiB. PDF-only JPEGs keep the portrait at 300 ppi and the forklift at its native 279 ppi
+  at print size. The website and Word documents retain the original artwork.
 
 ### Developer Tests and Notes
 
-- The HTML and WeasyPrint path rendered the three complete PDFs at 860,343, 915,737, and 882,716
-  bytes; all passed PDF verification. The full document build stopped before rendering because
-  Pandoc is not installed. Automated tests were not run.
+- Documentation reconciliation: 380 Markdown-link and ASCII-compliance checks passed;
+  `git diff --check` was clean. Integrated rollover builds and browser review are tracked
+  separately; these documentation checks do not establish deployment.
+- The Spring rollover plan records local preliminary migration and review evidence, including
+  2,130 pytest checks, 50 live Spring dates, the seven-pair document set, four department
+  checklists, accessibility review, and unchanged Fall outputs across 69 files. Course points,
+  course schedule links, BIOL 301 grade combination, graduate-section details, assessment sequence
+  and credit, lab rules, and office rules and hours remain open for confirmation. These local
+  checks do not establish final instructor approval; no publication is recorded.
+- Before the rollover, the Fall local suite passed with temporary Pandoc and Chromium binaries.
+  Verified the points
+  rows across HTML, PDF and Word, blank student columns, internal links and 73 external links.
+  All three PDFs fit within 782 KiB. Rebuilt the department checklists for all three courses.
 
 ## 2026-10-14
 

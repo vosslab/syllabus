@@ -2,7 +2,7 @@
   <li>
     <a class="term-course-link" href="../../biostats/">
       BIOL 318 and BIOL 418 - Biostatistics
-    </a>: hybrid sections meeting Wednesdays at the Schaumburg campus.
+    </a> meets in Schaumburg on scheduled Wednesdays, with self-paced tutorials.
     <span class="term-course-downloads">
       <span>Complete syllabus:</span>
       <a class="file-link file-link--pdf term-download-link"
@@ -16,7 +16,7 @@
   <li>
     <a class="term-course-link" href="../../genetics/">
       BIOL 351 and BIOL 451 - General Genetics
-    </a>: face-to-face lecture sections meeting Tuesdays at the Schaumburg campus.
+    </a> meets in person on Tuesdays in Schaumburg.
     <span class="term-course-downloads">
       <span>Complete syllabus:</span>
       <a class="file-link file-link--pdf term-download-link"
@@ -30,8 +30,7 @@
   <li>
     <a class="term-course-link" href="../../biotech/">
       BIOL 480 - Applications of Biotechnology
-    </a>: videoconferenced lecture sections using a discussion-flipped format, meeting Thursdays
-    in Chicago and Schaumburg.
+    </a> brings the Chicago and Schaumburg classrooms together by video on Thursdays.
     <span class="term-course-downloads">
       <span>Complete syllabus:</span>
       <a class="file-link file-link--pdf term-download-link"

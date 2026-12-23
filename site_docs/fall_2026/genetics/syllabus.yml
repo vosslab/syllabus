@@ -5,34 +5,18 @@ term: Fall 2026
 author: Neil R. Voss
 language: en-US
 assessment_examples_url: https://biologyproblems.org/genetics/
-course_point_plan:
-  - assessment: Mid-term exam
-    points: 100
-  - assessment: Final cumulative exam
-    points: 100
-  - assessment: Five group quizzes (5 x 20 points)
-    points: 100
-  - assessment: Assignments 1-13
-    points: 116
-  - assessment: Discord signup
-    points: 2
-  - assessment: Student Profile
-    points: 3
-  - assessment: Movie Form
-    points: 3
 sections:
   - index.md
   - COURSE_DETAILS.md
   - ../shared/INSTRUCTOR_INFORMATION.md
   - COURSE_LEARNING_FRAMEWORK.md
   - ASSIGNMENTS_AND_GRADING.md
-  - DISCUSSION_MARKS.md
   - SCHEDULE.md
 assessments:
   - assignments
   - group_quizzes
   - f2f_exams
-discussion: f2f_discussion
+discussion: no_discussion
 lab_status: no_lab
 shared_sections:
   - ../shared/policies/index.md

@@ -2,47 +2,61 @@
 
 ## Attendance policy
 
-In this course, your consistent presence and timely arrival are not just expected but appreciated. Lectures will begin on time according to the listed schedule, so please make every effort to be present. Although attendance will not be formally tracked, it plays a vital role in your success.
+I start class on time and expect students to be there. Roosevelt has to document attendance
+for federal financial aid during the first two weeks. After that, I don't take formal attendance.
 
-I encourage you to attend all class meetings and discussions, as participation and discussion points are often awarded during these sessions and are unavailable to absent students. Our classroom environment will offer insights and perspectives that may not be heavily covered in the textbook. Missing these unique discussions could put you at a disadvantage in understanding the full scope of the material.
+A question from a classmate can take us into material the textbook barely mentions. Students
+who miss class also miss the chance to take part in that day's discussion.
 
-If you foresee an absence, kindly inform me in advance so that we can discuss any potential ways to minimize the impact on your learning.
+Let me know about a planned absence in advance so we can talk about what to do.
 
-Should your **attendance fall below two-thirds (2/3) of the class periods**, whether the absences are excused or not, it's crucial that you come and talk to me about your status. Please be aware that with attendance below this threshold, you should not expect to pass the course. I will, of course, be available to discuss your particular situation and see what can be done, but regular attendance is a fundamental requirement for passing.
+**Students who attend fewer than two-thirds (2/3) of the class periods should come talk to
+me.** Excused and unexcused absences both count toward that threshold. At that point, a student
+shouldn't expect to pass the course. I'm willing to discuss individual circumstances and what
+we can still do.
 
-International students must attend 80% of their courses to maintain their U.S. Visa status.
-
-Lastly, please be aware that attendance reporting is a federal requirement for financial aid during the first two weeks of the semester, so make every effort to attend during that critical period.
+Roosevelt's [guidance for F-1 and J-1 students](https://www.roosevelt.edu/current-students/support-services/international-students/status)
+requires attendance at all classes. If an emergency means missing class, contact the professors
+involved and the Office of International Programs.
 
 ## Disability accommodations
 
-If you have a condition or disability that requires reasonable accommodation, please alert Disability Services (in the Learning Commons) as soon as possible. To be effective, accommodations should be implemented prior to any assignments, quizzes, or tests. In Chicago, Disability Services is located in the Learning Commons, AUD 1038 (inside the Library), the phone number is 312-341-3629, and the email address for the Disability Services Specialist is [nyoon@roosevelt.edu](mailto:nyoon@roosevelt.edu). Staff can offer both in-person and virtual appointments for our students to determine which academic accommodations are feasible and appropriate.
+Contact Disability Services in the [Learning Commons](https://www.roosevelt.edu/current-students/support-services/learning-commons)
+as soon as possible so accommodations can be in place before assignments, quizzes or exams.
+Staff meet with students in person or online to discuss reasonable accommodations.
 
-Students requesting academic accommodations for the first time can complete the
+Students requesting accommodations for the first time can complete the
 [Accommodations Request Form](https://blackburn.accessiblelearning.com/Roosevelt/Start.aspx?Type=SAP&TID=TtPAvgG4o61m1ekaNK1SqmkVK7uFxEuTHb3syKhG).
-Disability Services will follow up by email with information about documentation and next steps.
+Watch RU email for instructions about documentation and next steps.
 
-On the Schaumburg campus, Disability Services is in the Learning Commons, Room SCH 517. The
-Learning Support Specialist is Rebecca Berezin, who can be reached at
-[rberezin@roosevelt.edu](mailto:rberezin@roosevelt.edu) or 847-619-7978. Testing accommodations are
-also handled through the Learning Commons in Room SCH 517.
+- **Chicago** students can visit the Learning Commons in the library, AUD 1050. Contact
+  Nicole Yoon at [nyoon@roosevelt.edu](mailto:nyoon@roosevelt.edu) or 312-341-3629.
+- **Schaumburg** students can visit the Learning Commons in SCH 517 for help with testing
+  accommodations. Contact Rebecca Berezin at [rberezin@roosevelt.edu](mailto:rberezin@roosevelt.edu)
+  or 847-619-7978.
 
-Roosevelt University complies fully with the Americans with Disabilities Act. See the
-[Disability Services webpage](https://www.roosevelt.edu/current-students/support-services/learning-commons/disability-services)
-for registration steps, documentation guidance, and other resources.
+Roosevelt University complies fully with the Americans with Disabilities Act. See
+[Disability Services](https://www.roosevelt.edu/current-students/support-services/learning-commons/disability-services)
+for registration steps, documentation guidance and resources.
 
 ## Religious holidays
 
-Please let your instructor know as soon as possible if you will miss class because you are observing a religious holiday. Roosevelt University policy requires written notification to the instructor within the **first two weeks of the term.** Any work you miss because of a religious holiday can be made up. You can see the full policy by visiting this link:
+Please let me know as soon as possible about a religious observance that conflicts with class.
+Roosevelt requires **written notice within the first two weeks of the term**. We'll arrange
+a time to make up work and exams missed for an approved observance.
 
-[*https://www.roosevelt.edu/policies*](https://www.roosevelt.edu/policies)
-
-[Religious Holidays Policy (PDF)](https://www.roosevelt.edu/policies/religious-holidays){ .file-link .file-link--pdf }
+See Roosevelt's [Religious Holidays Policy (PDF)](https://www.roosevelt.edu/policies/religious-holidays){ .file-link .file-link--pdf }
+and [university policies](https://www.roosevelt.edu/policies).
 
 ## Single parents and primary caregivers
 
-As your professor, I recognize the special challenges that single parents and primary caregivers may face. If you have a child or children and unexpected situations might cause delays or interfere with deadlines, please let me know. I will do my best to work with you to make reasonable accommodations. Your success in this class matters to me, and I am here to help you as needed.
+A change in child care can make it hard to get to class or meet a deadline. Single parents
+and primary caregivers should let me know when something unexpected comes up. I'll do my
+best to make reasonable arrangements.
 
 ## Student athletes
 
-Members of NAIA athletic teams who must miss an exam or assignment deadline for regularly scheduled competition, MUST present me with an official schedule provided by your coach (with days to be missed identified) during the first two weeks of the semester. If you do not inform me of **your schedule and anticipated absences within the first 2 weeks of the semester,** any absence will be considered unexcused. No absences are allowed for practices.
+Student athletes who will miss an exam or assignment deadline for a scheduled competition must
+give me the coach's official schedule **within the first two weeks of the semester**. Mark
+the days of the anticipated absences. Without that notice, I'll count the absences as
+unexcused. I don't allow absences for practices.

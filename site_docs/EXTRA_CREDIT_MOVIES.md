@@ -1,9 +1,14 @@
 # Approved science movies
 
-These movies are approved choices for the science-movie extra-credit category. You may ask the
-instructor to approve another movie. Older films can offer perspectives that differ from current
-mainstream movies. Television series are allowed in some cases but are not recommended because one
-or two episodes may not complete a satisfying story arc.
+I approve the movies below for science movie extra credit. Have another title in mind?
+Ask me to approve it before counting on it for credit.
+
+Give an older movie a chance. The science that worried people when the movie came out may be
+quite different from what shows up in theaters today. I sometimes approve a television series,
+although one or two episodes can leave a story unfinished. The total viewing time still has to
+exceed 80 minutes.
+
+For write-up directions, see the [extra-credit guide](spring_2027/shared/policies/EXTRA_CREDIT.md).
 
 ## Approved choices
 
@@ -193,10 +198,10 @@ or two episodes may not complete a satisfying story arc.
 
 ### Mystery Science Theater 3000
 
-Seasons 1 through 10 are available from [GizmoPlex](https://www.gizmoplex.com/) and the
+Look for the episodes on the [official MST3K channel](https://www.youtube.com/@MST3K) or in the
 [MST3K episode archive](https://mst3konline.blogspot.com/).
 
-Approved episodes include:
+I approve the following episodes for extra credit.
 
 - sK09 Phase IV
 - s01e03 The Mad Monster
@@ -327,7 +332,7 @@ Approved episodes include:
 
 ## Not approved
 
-Choose an alternative to these movies:
+These movies do not qualify for extra credit.
 
 - Outbreak (1995); watch Contagion instead.
 - Mission to Mars (2000); watch The Martian instead.
@@ -336,7 +341,7 @@ Choose an alternative to these movies:
 
 ## Pending approval
 
-Ask the instructor before using any movie in this list:
+Ask me for approval before choosing one of these movies.
 
 - 13 Going on 30 (2004)
 - Altered States (1980)
@@ -396,7 +401,7 @@ Ask the instructor before using any movie in this list:
 
 ## Further browsing
 
-Wikipedia category indexes may help identify other movies to request:
+These Wikipedia lists may help students find another title to propose.
 
 - [Films about scientists](https://en.wikipedia.org/wiki/Category:Films_about_scientists).
 - [American science-fiction films](https://en.wikipedia.org/wiki/Category:American_science_fiction_films).

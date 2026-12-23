@@ -1,35 +1,34 @@
 # BIOL 318/418 - Biostatistics
 
-Biostatistics develops the skills needed to design, analyze, and interpret biological data. The
-course uses examples from ecology, genetics, molecular biology, and related experimental sciences.
+Which statistical test fits the experiment? What does the result tell us about the biology?
+Students work through these questions in Google Sheets, using examples from ecology, genetics
+and molecular biology. Then each group writes a tutorial for classmates to try.
 
 ## Find what you need { #course-contents }
-
-The syllabus is divided into shorter pages so you can go directly to the information you need.
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
 
 - [<span class="course-page-links__title">Course information</span>
-  <span class="course-page-links__description">Section details, course format, catalog description,
-  and textbooks and technology.</span>](COURSE_DETAILS.md)
+  <span class="course-page-links__description">Wednesday meetings in Schaumburg, self-paced
+  tutorials and optional books.</span>](COURSE_DETAILS.md)
 - [<span class="course-page-links__title">Instructor information</span>
-  <span class="course-page-links__description">Dr. Voss's contact methods, office hours, response
-  times, and department leadership.</span>](../shared/INSTRUCTOR_INFORMATION.md)
+  <span class="course-page-links__description">Office hours, ways to reach me and when to expect a
+  reply.</span>](../shared/INSTRUCTOR_INFORMATION.md)
 - [<span class="course-page-links__title">Learning Objectives, Outcomes, and Goals</span>
-  <span class="course-page-links__description">Roosevelt learning goals, learning objectives,
-  course learning outcomes, and overall learning goals.</span>](COURSE_LEARNING_FRAMEWORK.md)
+  <span class="course-page-links__description">How to design a study, choose a test and interpret
+  the result.</span>](COURSE_LEARNING_FRAMEWORK.md)
 - [<span class="course-page-links__title">Coursework and grades</span>
-  <span class="course-page-links__description">Assignments, points, and the letter-grade
-  scale.</span>](ASSIGNMENTS_AND_GRADING.md)
+  <span class="course-page-links__description">Points for BIOL 318 and BIOL 418, including the
+  Graduate Regression Tutorial.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">The week-by-week course
-  schedule.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">In-person meetings, asynchronous weeks, quizzes and
+  tutorial deadlines.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
-  <span class="course-page-links__description">Grading, attendance, accommodations, academic
-  integrity, classroom expectations, safety, and withdrawal information.</span>](../shared/policies/index.md)
+  <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
+  academic integrity.</span>](../shared/policies/index.md)
 - [<span class="course-page-links__title">Help and student services</span>
-  <span class="course-page-links__description">Advising, tutoring, technology, disability
-  services, counseling, and other support.</span>](../shared/STUDENT_RESOURCES.md)
+  <span class="course-page-links__description">Where to find an advisor, tutor, counselor or help
+  with technology.</span>](../shared/STUDENT_RESOURCES.md)
 
 </nav>
 
@@ -48,7 +47,7 @@ The syllabus is divided into shorter pages so you can go directly to the informa
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
   <h2 id="complete-syllabus-downloads">Complete course syllabus</h2>
-  <p>Download all course pages, Dr. Voss course policies, and student resources as one file.</p>
+  <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"

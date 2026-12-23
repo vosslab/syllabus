@@ -432,7 +432,7 @@ def normalize_admonitions(markdown: str) -> str:
 def remove_heading_sections(markdown_text: str, heading_names: tuple[str, ...]) -> str:
 	"""Remove level-two web-navigation sections from composed documents."""
 	heading_options = "|".join(re.escape(name) for name in heading_names)
-	pattern = rf"^## (?:{heading_options})\s*$.*?(?=^## |\Z)"
+	pattern = rf"^## (?:{heading_options})(?:[ \t]+\{{[^}}\n]*\}})?[ \t]*$.*?(?=^## |\Z)"
 	without_sections = re.sub(pattern, "", markdown_text, flags=re.MULTILINE | re.DOTALL)
 	return without_sections
 

@@ -1,24 +1,18 @@
 # Biostatistics point plan
 
-Status: approved by the instructor on September 14, 2026 and incorporated into the live Fall 2026
-syllabus.
+The instructor's [final points sheet](https://docs.google.com/spreadsheets/d/1QnkZUQOxF_icSCom_2DSb6THRvEtwMzA9vwaFCmpD6s/edit#gid=1077616832)
+supersedes the September 14 plan. The [live schedule](https://docs.google.com/spreadsheets/d/1i_Whr_y3r43MynI-5QL3inDpBG8N1N8-M2nDtOB8ypg/edit)
+sets dates. Use the points sheet to resolve differences about graded work.
 
-## Approved plan
+## December 22, 2026 review
 
-Tutorial assignments contribute 50 points. Three group quizzes contribute 20 points each, for
-60 quiz points and a 110-point course total. Extra credit stays outside that denominator.
+- BIOL 318 totals 109 points. BIOL 418 adds the 25-point Graduate Regression Tutorial for 134.
+- Both sections count Discord, Student Profile, Interesting Figure, eight Blackboard Assignments,
+  two 10-point Group Quizzes and the tutorial project. Up to 12 extra-credit points sit outside
+  either total.
+- The two quizzes are on October 7 and November 4. The peer-trial video and feedback are due
+  December 9. The final tutorial is due December 16.
 
-The canonical assessment names and points are in
-[syllabus.yml](../../../site_docs/fall_2026/biostats/syllabus.yml). The derived table on
-[ASSIGNMENTS_AND_GRADING.md](../../../site_docs/fall_2026/biostats/ASSIGNMENTS_AND_GRADING.md)
-shows approximate shares and a blank Your points column in the website, PDF, and DOCX.
-
-## Remaining details
-
-- Confirm tutorial deliverable deadlines and the three group-quiz dates before adding them to
-  [SCHEDULE.md](../../../site_docs/fall_2026/biostats/SCHEDULE.md).
-- The approval did not set an extra-credit cap. The historical 12-point allowance remains
-  reference evidence, not an approved Fall 2026 cap.
-
-The June CURE redesign remains a separate proposal; this point-plan approval does not adopt its
-research-project structure.
+[Coursework and grades](../../../site_docs/fall_2026/biostats/ASSIGNMENTS_AND_GRADING.md)
+includes the generated table. See [Usage](../../USAGE.md#refresh-google-sheets) to refresh the
+table and schedule after editing the worksheets.

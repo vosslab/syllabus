@@ -1,0 +1,176 @@
+.table-cell-label {
+	display: none;
+}
+
+@media screen {
+	.md-typeset__table:has(> .table-layout--responsive) {
+		container: syllabus-table / inline-size;
+	}
+
+	@container syllabus-table (max-width: 28rem) {
+		.md-typeset table.table-layout--responsive,
+		.md-typeset .table-layout--responsive tbody {
+			display: block;
+		}
+
+		.md-typeset .table-layout--responsive colgroup {
+			display: none;
+		}
+
+		/* Keep column headers exposed to assistive technology. */
+		.md-typeset .table-layout--responsive thead {
+			clip-path: inset(50%);
+			block-size: 1px;
+			inline-size: 1px;
+			overflow: hidden;
+			position: absolute;
+		}
+
+		.md-typeset .table-layout--responsive tbody > tr {
+			border: 1px solid var(--md-default-fg-color--lightest);
+			border-block-start: 0;
+			display: grid;
+			grid-template-columns: minmax(0, 1fr);
+		}
+
+		.md-typeset table.table-layout--responsive tbody :is(td, th) {
+			border: 0;
+			display: block;
+			min-width: 0;
+			padding: 0.35rem 0.5rem;
+		}
+
+		.md-typeset .table-layout--responsive tbody th[scope="row"] {
+			font-weight: 700;
+		}
+
+		.table-cell-label {
+			display: block;
+			font-size: 0.94em;
+			font-weight: 650;
+		}
+
+		.table-cell-label::before {
+			content: attr(data-label);
+		}
+
+		.md-typeset .table-layout--point-plan tbody > tr {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+		}
+
+		.md-typeset .table-layout--point-plan tbody > tr:has(> :nth-child(5)) {
+			grid-template-columns: repeat(4, minmax(0, 1fr));
+		}
+
+		.md-typeset .table-layout--point-plan tbody th[scope="row"] {
+			grid-column: 1 / -1;
+			padding-block-end: 0.15rem;
+		}
+
+		.md-typeset table.table-layout--point-plan tbody td {
+			align-items: center;
+			display: flex;
+			flex-direction: column;
+			gap: 0.15em;
+			justify-content: space-between;
+			padding-inline: 0.12rem;
+		}
+
+		.md-typeset .table-layout--point-plan tbody td .table-cell-label {
+			text-align: center;
+		}
+
+		.md-typeset table.table-layout--point-plan tbody td + td {
+			border-inline-start: 1px solid var(--md-default-fg-color--lightest);
+		}
+
+		.md-typeset .table-layout--point-plan .point-plan-total {
+			background-color: var(--md-default-fg-color--lightest);
+			border-block: 0.12rem solid var(--syllabus-page-accent);
+		}
+
+		.md-typeset table.table-layout--point-plan .point-plan-total > :is(td, th) {
+			background-color: transparent;
+		}
+
+		.md-typeset .table-layout--schedule tbody > tr {
+			grid-template-columns: max-content minmax(0, 1fr);
+		}
+
+		.md-typeset .table-layout--schedule tbody > tr > :nth-child(n+3) {
+			grid-column: 1 / -1;
+		}
+
+		.md-typeset table.table-layout--schedule tbody td:first-child {
+			display: flex;
+			gap: 0.35em;
+		}
+
+		.md-typeset .table-layout--schedule tbody td:first-child .table-cell-label {
+			display: inline;
+		}
+
+		.md-typeset table.table-layout--schedule tbody .schedule-phase-cell {
+			border-inline-start: 0.25rem solid var(--schedule-phase-key);
+			text-align: start;
+		}
+
+		.md-typeset .schedule-phase-cell--foundations {
+			--schedule-phase-key: var(--syllabus-schedule-phase-foundations-key);
+		}
+
+		.md-typeset .schedule-phase-cell--individual {
+			--schedule-phase-key: var(--syllabus-schedule-phase-individual-key);
+		}
+
+		.md-typeset .schedule-phase-cell--group {
+			--schedule-phase-key: var(--syllabus-schedule-phase-group-key);
+		}
+
+		.md-typeset .table-layout--schedule tbody th[scope="row"] .table-cell-label,
+		.md-typeset .table-layout--schedule :is(.schedule-milestone-cell, .schedule-exam-cell) .table-cell-label,
+		.md-typeset .table-layout--point-plan tbody th .table-cell-label,
+		.md-typeset .table-layout--important-dates tbody :nth-child(-n+2) > .table-cell-label,
+		.md-typeset .table-layout--rubric tbody :nth-child(2) > .table-cell-label {
+			display: none;
+		}
+
+		.md-typeset .table-layout--attendance tbody > tr {
+			grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+		}
+
+		.md-typeset .table-layout--attendance tbody th {
+			grid-column: 1 / -1;
+		}
+
+		.md-typeset table.table-layout--attendance tbody td {
+			align-items: start;
+			display: flex;
+			flex-direction: column;
+			justify-content: space-between;
+		}
+
+		.md-typeset .table-layout--attendance tbody td .table-cell-label {
+			text-align: start;
+		}
+
+		.md-typeset .table-layout--attendance tbody th .table-cell-label,
+		.md-typeset .table-layout--project-points tbody th .table-cell-label {
+			display: none;
+		}
+
+		.md-typeset .table-layout--rubric tbody > tr {
+			grid-template-columns: max-content minmax(0, 1fr);
+		}
+
+		.md-typeset .table-layout--rubric tbody :nth-child(3) {
+			grid-column: 1 / -1;
+		}
+
+		.md-typeset .table-layout--rubric tbody th .table-cell-label,
+		.md-typeset .table-layout--important-dates tbody td:last-child .table-cell-label {
+			display: inline;
+			margin-inline-end: 0.35em;
+		}
+	}
+}

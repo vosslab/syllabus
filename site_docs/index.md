@@ -1,25 +1,29 @@
-# Fall 2026 course syllabi
+# Spring 2027 course syllabi
 
-Welcome to Dr. Neil R. Voss's course-syllabus site at Roosevelt University. The Fall 2026 semester
-runs from August 31 through December 19, 2026. Select your course to find its schedule, assignments,
-grading information, learning framework, policies, and complete syllabus downloads.
+I teach Cellular and Molecular Biology, Biochemistry, and Experimental Methods in Biochemistry
+and Biotechnology at Roosevelt University. The spring semester runs from January 19 through
+May 10, 2027.
 
-## Choose your course
+These syllabi are preliminary. Course points and detailed schedules are still being confirmed.
 
---8<-- "fall_2026/shared/fragments/TERM_COURSES.md"
+## Choose a course
+
+--8<-- "spring_2027/shared/fragments/TERM_COURSES.md"
 
 ## Policies and student support
 
-- [Important dates and deadlines](fall_2026/shared/IMPORTANT_DATES.md): academic-calendar dates,
-  university events, and other shared deadlines organized by month.
-- [Dr. Voss course policies](fall_2026/shared/policies/index.md): grading, attendance,
-  accommodations, academic integrity, course expectations, safety, and withdrawal information
-  shared by these courses.
-- [Help and student services](fall_2026/shared/STUDENT_RESOURCES.md): advising, tutoring, technology,
-  accessibility, counseling, and other Roosevelt support.
+- [Important dates and deadlines](spring_2027/shared/IMPORTANT_DATES.md) lists registration
+  and withdrawal dates.
+- [Dr. Voss course policies](spring_2027/shared/policies/index.md) explains grading, absences,
+  extensions and accommodations.
+- [Help and student services](spring_2027/shared/STUDENT_RESOURCES.md) lists contacts for advising,
+  tutoring, technology, accessibility and counseling.
 
 ## Blackboard and private course materials
 
-This public site contains syllabi and general course information. Use
-[Roosevelt Blackboard](https://blackboard.roosevelt.edu/) for private Zoom or meeting links, class
-invitations, grades, and instructor announcements.
+I post announcements, grades, private meeting links and class invitations in
+[Roosevelt Blackboard](https://blackboard.roosevelt.edu/).
+
+## Earlier syllabi
+
+The [Fall 2026 archive](fall_2026/index.md) preserves that semester's courses and downloads.

@@ -69,14 +69,22 @@
 :root {
 	--syllabus-page-accent: #007849;
 	--syllabus-calendar-month-01: #1c61db;
+	--syllabus-calendar-month-02: #923f3f;
+	--syllabus-calendar-month-03: #477337;
+	--syllabus-calendar-month-04: #85466f;
 	--syllabus-calendar-month-05: #866300;
+	--syllabus-calendar-month-06: #745aae;
 	--syllabus-calendar-month-08: #ad4a36;
 	--syllabus-calendar-month-09: #476f77;
 	--syllabus-calendar-month-10: #9f560a;
 	--syllabus-calendar-month-11: #745aae;
 	--syllabus-calendar-month-12: #477337;
 	--syllabus-calendar-month-01-table-surface: #c9daf8;
+	--syllabus-calendar-month-02-table-surface: #f4cccc;
+	--syllabus-calendar-month-03-table-surface: #d9ead3;
+	--syllabus-calendar-month-04-table-surface: #ead1dc;
 	--syllabus-calendar-month-05-table-surface: #fff2cc;
+	--syllabus-calendar-month-06-table-surface: #d9d2e9;
 	--syllabus-calendar-month-08-table-surface: #e6b8af;
 	--syllabus-calendar-month-09-table-surface: #d0e0e3;
 	--syllabus-calendar-month-10-table-surface: #fce5cd;
@@ -150,9 +158,27 @@ h1 {
 	margin-block: 1.35rem 0.6rem;
 }
 
-/* Keep each compact course schedule together instead of stranding its heading and first row. */
+/* Start tabular schedules on a fresh page so the heading stays with their opening rows. */
 #syllabus-content > h2#schedule {
 	break-before: page;
+}
+
+/* A compact topic outline can follow preceding course material and keep its list intact. */
+#syllabus-content > h2#schedule:has(~ h3 + ol) {
+	break-before: auto;
+}
+
+#schedule ~ h3 + ol {
+	break-inside: avoid;
+}
+
+#schedule ~ h3 + ol:has(+ p) {
+	break-after: avoid;
+}
+
+/* Keep this short explanation together with the heading's existing keep-with-next rule. */
+#memorization-is-not-learning + p {
+	break-inside: avoid;
 }
 
 #contents {
@@ -172,6 +198,14 @@ h1 {
 
 #contents + ul a::after {
 	content: leader(".") target-counter(attr(href), page);
+}
+
+/* Separate course material, shared policies, and student help without changing their labels. */
+#contents + ul li:has(a[href="#policies"]),
+#contents + ul li:has(a[href="#student-resources"]) {
+	border-top: 0.5pt solid #ccc;
+	margin-top: 0.45rem;
+	padding-top: 0.3rem;
 }
 
 #syllabus-content > h2#course-overview,
@@ -231,12 +265,34 @@ h6 {
 	string-set: section-title content(text);
 }
 
+/* Move a month's table with its heading when the whole table fits on a page. */
+.important-dates-month + table,
+.important-dates-month + .md-typeset__scrollwrap {
+	break-inside: avoid;
+}
+
 .important-dates-month-01 {
 	color: var(--syllabus-calendar-month-01);
 }
 
+.important-dates-month-02 {
+	color: var(--syllabus-calendar-month-02);
+}
+
+.important-dates-month-03 {
+	color: var(--syllabus-calendar-month-03);
+}
+
+.important-dates-month-04 {
+	color: var(--syllabus-calendar-month-04);
+}
+
 .important-dates-month-05 {
 	color: var(--syllabus-calendar-month-05);
+}
+
+.important-dates-month-06 {
+	color: var(--syllabus-calendar-month-06);
 }
 
 .important-dates-month-08 {
@@ -273,6 +329,15 @@ blockquote {
 	display: block;
 	height: auto;
 	max-width: 1.55in;
+}
+
+/* The block portrait already starts its caption on a new line. Keep office hours with the contacts. */
+.instructor-portrait + br {
+	display: none;
+}
+
+.table-layout--key-value:has(.instructor-portrait) td {
+	padding-block: 0.21rem;
 }
 
 .ai-forklift {
@@ -545,14 +610,17 @@ tbody tr:nth-child(even) {
 	letter-spacing: 0.06em;
 }
 
-/* Keep a two-category point plan and its total together; longer itemized plans may split. */
-.table-layout--point-plan:not(:has(tbody tr:nth-child(4))) {
+/* Keep itemized grades and their totals on a single worksheet when they fit. */
+.table-layout--point-plan {
 	break-inside: avoid;
 }
 
-/* Repeat the header hierarchy for the point-plan sum and leave room to write. */
-#course-point-plan + table tbody tr:last-child td,
-#course-point-plan + .md-typeset__scrollwrap tbody tr:last-child td {
+.table-layout--point-plan:has(tbody tr:nth-child(20)) td {
+	line-height: 1.15;
+	padding-block: 0.15rem;
+}
+
+.table-layout--point-plan .point-plan-total td {
 	background: #edf2ef;
 	border-bottom: 1.5pt solid var(--syllabus-page-accent);
 	border-top: 1.5pt solid var(--syllabus-page-accent);
@@ -569,6 +637,24 @@ tbody tr:nth-child(even) {
 	--important-dates-table-surface: var(--syllabus-calendar-month-01-table-surface);
 }
 
+.important-dates-month-02 + table,
+.important-dates-month-02 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-02);
+	--important-dates-table-surface: var(--syllabus-calendar-month-02-table-surface);
+}
+
+.important-dates-month-03 + table,
+.important-dates-month-03 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-03);
+	--important-dates-table-surface: var(--syllabus-calendar-month-03-table-surface);
+}
+
+.important-dates-month-04 + table,
+.important-dates-month-04 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-04);
+	--important-dates-table-surface: var(--syllabus-calendar-month-04-table-surface);
+}
+
 .important-dates-month-05 + table {
 	--important-dates-table-accent: var(--syllabus-calendar-month-05);
 	--important-dates-table-surface: var(--syllabus-calendar-month-05-table-surface);
@@ -577,6 +663,12 @@ tbody tr:nth-child(even) {
 .important-dates-month-05 + .md-typeset__scrollwrap {
 	--important-dates-table-accent: var(--syllabus-calendar-month-05);
 	--important-dates-table-surface: var(--syllabus-calendar-month-05-table-surface);
+}
+
+.important-dates-month-06 + table,
+.important-dates-month-06 + .md-typeset__scrollwrap {
+	--important-dates-table-accent: var(--syllabus-calendar-month-06);
+	--important-dates-table-surface: var(--syllabus-calendar-month-06-table-surface);
 }
 
 .important-dates-month-08 + table {

@@ -5,35 +5,32 @@
 | Experience | Instructor at Roosevelt since Fall 2010 |
 | Program role | Director, Bioinformatics and Computational Biology |
 | Office locations | SCH 600E, Schaumburg campus; secure Zoom link in Blackboard |
-| Course community | Secure invitation link in Blackboard |
-| Email | *nvoss [a] roosevelt.edu* |
+| Course Discord | Secure invitation link in Blackboard |
+| Email | [nvoss@roosevelt.edu](mailto:nvoss@roosevelt.edu) |
 | Telephone | (847) 619-7966 (SCH); *voice message goes to email* |
 | Mailbox | SCH 600 |
-| Response time | I will have read your email within 24 hours. I will respond within two business days; I like to think about any responses I make. |
-| Office hours | Thursday, 12:30-1:30 p.m.; Wednesday, 2:30-3:30 p.m.; also available by appointment |
+| Response time | I read email within 24 hours and reply within two business days. I like to think about my answers. |
+| Office hours | Wednesday, 2:30-3:30 p.m. and Thursday, 12:30-1:30 p.m. Also by appointment |
 
 ## How to contact me
 
-Use the course community as your first mode of contact. Post general questions in the class
-channel so everyone benefits; send a direct message for private matters. Institutional email is
-also appropriate for course matters, but please do not use my Gmail account. If I do not respond
-within the stated response time, please send a follow-up message.
+Try Discord first. Post general questions in the class channel so everyone can read the answer.
+Send me a direct message for anything private. RU email is fine too. Please keep course email
+out of my Gmail account. If two business days pass without a reply, send me a reminder.
 
-Phone contact is limited. I generally do not answer unknown numbers, the office phone does not
-receive texts, and voicemail transcription may garble details. Use the course community or
-institutional email for the quickest, clearest response. If scheduled office hours do not work,
-send two or three possible meeting times and I will try to schedule one.
+I rarely answer calls from numbers I don't recognize. My office phone can't receive texts,
+and the voicemail transcription sometimes gets the details wrong. A written message through
+Discord or RU email usually reaches me faster.
+
+If the posted office hours don't work, send two or three possible meeting times. I'll try to
+find one that works for both of us.
 
 ## When something feels urgent
 
-In academia, unlike medical emergencies or other crises, most situations do not require immediate
-attention, even those that may seem urgent. If you face a challenge such as a technical issue
-during an exam:
+If Blackboard or an assessment stops working, take a screenshot and save the error message.
+If the assessment limits the number of attempts, close it without looking at more questions
+and contact me immediately by Discord or RU email. For a Regular Assignment, start a new
+attempt once the problem clears up. Let me know if the problem puts a deadline at risk.
 
-* **Document the problem**: If you encounter difficulties with Blackboard, take screenshots and
-  note any error messages.
-* **Contact me**: Send a direct message through the course community or an institutional email
-  explaining the issue.
-* **Await my response**: I will address the problem during normal working hours. My methods for
-  resolving the issue, such as granting time extensions or resets, are designed to ensure that you
-  are not disadvantaged. **Rest assured, I will assist you as soon as I'm available.**
+I handle these problems during normal working hours. A reset or an extension may be enough
+to keep a technical problem from costing a student credit.

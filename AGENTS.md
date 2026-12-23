@@ -7,7 +7,7 @@
 
 # Repository boundaries
 
-- `site_docs/fall_2026/` is the only live course and complete-syllabus authority.
+- `site_docs/spring_2027/` is the only live course authority; `site_docs/fall_2026/` is a frozen public archive.
 - `site_docs/EXTRA_CREDIT_MOVIES.md` is the approved global website-only exception.
 - Keep tracked sources and published MkDocs content public-only. Ignored `raw/` may hold private
   internal references; never track or publish them. Private course delivery belongs in Blackboard.

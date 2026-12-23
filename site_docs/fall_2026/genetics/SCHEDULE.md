@@ -2,27 +2,27 @@
 
 # Dates and topics
 
-The schedule is drawn from the [Genetics schedule spreadsheet](https://docs.google.com/spreadsheets/d/1XLZcg8PnW4GyMxFctAKCTvzN9qImIb5S3bK6hyeDz0Q/edit).
+To study for a quiz, find its number under **Quiz coverage**. Each row with that number
+lists a topic on the quiz. **Quiz due** gives the date. Assignment numbers identify the
+work due that day. Chapter numbers refer to Genetics LibreTexts.
 
-**Quiz coverage** names the topics included; **Quiz due** marks the date the quiz is scheduled.
-Quiz numbers remain explicit, with color serving as a visual cue. Assignment numbers name
-the work due on that date. Chapter numbers in **Topic** refer to the Genetics LibreTexts.
+[Genetics schedule spreadsheet](https://docs.google.com/spreadsheets/d/1XLZcg8PnW4GyMxFctAKCTvzN9qImIb5S3bK6hyeDz0Q/edit).
 
 | Week and date | Schedule details |
 | --- | --- |
-| Week 1<br>Lecture 1<br>Tue, Sep 1 | **Topic:** Syllabus, Chapter 1: Course introduction and genetic disorders<br>**Activity:** Genetic<br>Disorders<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span> |
+| Week 1<br>Lecture 1<br>Tue, Sep 1 | **Topic:** Syllabus, Chapter 1: Course introduction and genetic disorders<br>**Activity:** Genetic Disorders<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span> |
 | Week 2<br>Lecture 2<br>Tue, Sep 8 | **Topic:** Chapter 2: Genes, genetics, genomes, DNA structure, and restriction sites<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span> |
-| Week 3<br>Lecture 3<br>Tue, Sep 15 | **Topic:** Chapter 3: DNA fragments, profiling, and genotyping; RFLP and STR analysis; blood and HLA typing; DNA fingerprinting<br>**Activity:** RFLP<br>Profiling<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span> |
-| Week 4<br>Lecture 4<br>Tue, Sep 22 | **Topic:** Chapter 4: Mendelian genetics; gametes, crosses, Punnett analysis, independent assortment, and multiple crosses<br>**Activity:** MultiGene<br>Crossover<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--2">Quiz 2</span><br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span><br>**Assignments due:** 01, 02, 03 |
+| Week 3<br>Lecture 3<br>Tue, Sep 15 | **Topic:** Chapter 3: DNA fragments, profiling, and genotyping; RFLP and STR analysis; blood and HLA typing; DNA fingerprinting<br>**Activity:** RFLP Profiling<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span> |
+| Week 4<br>Lecture 4<br>Tue, Sep 22 | **Topic:** Chapter 4: Mendelian genetics; gametes, crosses, Punnett analysis, independent assortment, and multiple crosses<br>**Activity:** MultiGene Crossover<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--2">Quiz 2</span><br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--1">Quiz 1</span><br>**Assignments due:** 01, 02, 03 |
 | Week 5<br>Lecture 5<br>Tue, Sep 29 | **Topic:** Chapter 5: Gene interactions, probability, and pedigrees; unknown genotypes, degrees of dominance, and epistasis<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--2">Quiz 2</span> |
 | Week 6<br>Lecture 6<br>Tue, Oct 6 | **Topic:** Chapter 6: Meiosis, Morgan genetics, and X-linked genes<br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--2">Quiz 2</span><br>**Assignments due:** 04, 05 |
 | Week 7<br>Tue, Oct 13 | **Topic:** MID-TERM EXAM (Chapters 1-4)<br>In person written exam during class<br>**Assignments due:** 06 |
-| Week 8<br>Lecture 7<br>Tue, Oct 20 | **Topic:** Chapter 7: Progeny probability and chi-square analysis<br>**Activity:** Mendel<br>&chi;&sup2;-test<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--3">Quiz 3</span> |
-| Week 9<br>Lecture 8<br>Tue, Oct 27 | **Topic:** Chapter 8: Linked genes, genetic mapping, linked chi-square tests, and three-point test crosses<br>**Activity:** Gene<br>Distances<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--3">Quiz 3</span> |
+| Week 8<br>Lecture 7<br>Tue, Oct 20 | **Topic:** Chapter 7: Progeny probability and chi-square analysis<br>**Activity:** Mendel &chi;&sup2;-test<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--3">Quiz 3</span> |
+| Week 9<br>Lecture 8<br>Tue, Oct 27 | **Topic:** Chapter 8: Linked genes, genetic mapping, linked chi-square tests, and three-point test crosses<br>**Activity:** Gene Distances<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--3">Quiz 3</span> |
 | Fri, Oct 30 | **Topic:** last day to drop for a "W" |
 | Week 10<br>Lecture 9<br>Tue, Nov 3 | **Topic:** Chapter 8: Tetrad analysis<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--4">Quiz 4</span><br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--3">Quiz 3</span><br>**Assignments due:** 07, 08 |
 | Week 11<br>Lecture 10<br>Tue, Nov 10 | **Topic:** Chapter 9: Chromosome abnormalities, part 1; karyotyping, nomenclature, and aneuploidy<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--4">Quiz 4</span> |
-| Week 12<br>Lecture 11<br>Tue, Nov 17 | **Topic:** Chapters 10 and 11: Gene trees and population genetics; MOVIE NIGHT<br>**Activity:** Gene<br>Trees<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--5">Quiz 5</span><br>**Assignments due:** 09, 10 |
+| Week 12<br>Lecture 11<br>Tue, Nov 17 | **Topic:** Chapters 10 and 11: Gene trees and population genetics; MOVIE NIGHT<br>**Activity:** Gene Trees<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--5">Quiz 5</span><br>**Assignments due:** 09, 10 |
 | Tue, Nov 24 | **Topic:** Thanksgiving break starts on Tuesday; NO CLASS |
 | Week 13<br>Lecture 12<br>Tue, Dec 1 | **Topic:** Chapter 9: Chromosome abnormalities, part 2; sex dosage, polyploidy, abnormal chromosomes, and meiosis with translocations<br>**Quiz coverage:** <span class="schedule-quiz-key schedule-quiz-key--5">Quiz 5</span><br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--4">Quiz 4</span> |
 | Week 14<br>Lecture 13<br>Tue, Dec 8 | **Topic:** Chapter 10: Evolution and population genetics; allele frequencies, Hardy-Weinberg, and inbreeding<br>**Quiz due:** <span class="schedule-quiz-key schedule-quiz-key--5">Quiz 5</span><br>**Assignments due:** 11, 12 |

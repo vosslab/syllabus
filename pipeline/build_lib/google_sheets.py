@@ -48,11 +48,15 @@ def validate_google_url(url: str) -> None:
 
 
 #============================================
-def fetch_csv_text(spreadsheet_id: str, user_agent: str) -> str:
-	"""Fetch the first worksheet as a bounded UTF-8 CSV document."""
+def fetch_csv_text(spreadsheet_id: str, user_agent: str, *, gid: int | None = None) -> str:
+	"""Fetch a bounded CSV, selecting a specific tab when its ID is known."""
 	if SPREADSHEET_ID_PATTERN.fullmatch(spreadsheet_id) is None:
 		raise ValueError("Google Sheets export has an unsupported spreadsheet ID")
 	export_url = f"https://docs.google.com/spreadsheets/d/{spreadsheet_id}/export?format=csv"
+	if gid is not None:
+		if type(gid) is not int or gid < 0:
+			raise ValueError("Google Sheets export has an unsupported worksheet ID")
+		export_url += f"&gid={gid}"
 	validate_google_url(export_url)
 	request = urllib.request.Request(export_url, headers={"User-Agent": user_agent})
 	opener = urllib.request.build_opener(GoogleRedirectHandler())

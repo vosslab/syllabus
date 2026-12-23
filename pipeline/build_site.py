@@ -1,4 +1,4 @@
-"""Refresh external dates and build complete downloads and the strict MkDocs site."""
+"""Refresh active-term sheets and build complete downloads and the strict MkDocs site."""
 
 # Standard Library
 import pathlib
@@ -21,9 +21,9 @@ def get_repo_root() -> pathlib.Path:
 
 #============================================
 def main() -> None:
-	"""Refresh external dates and build verified downloads and the static site."""
+	"""Refresh active-term sheets and build verified downloads and the static site."""
 	repo_root = get_repo_root()
-	print("Step 1/3: Refresh university dates and all three course schedules from Google Sheets", flush=True)
+	print("Step 1/3: Refresh configured Google Sheets for the active term", flush=True)
 	# ASVS 16.5.2, 16.5.3: fail closed instead of publishing a stale calendar.
 	subprocess.run(
 		[sys.executable, "launchers/sync_calendars.py"],

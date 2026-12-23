@@ -1,19 +1,18 @@
 # Help and student services
 
-These shared Fall 2026 pages organize university services by the task a student is trying to
-complete. Every complete syllabus download includes the overview and each topic page once.
-
 ## Find the right help
 
-- [Plan courses and manage records](student_services/ACADEMIC_ADVISING.md): academic advising,
-  department advising, registration, transcripts, credit evaluation, and graduation.
-- [Get help with learning or research](student_services/LEARNING_SUPPORT.md): tutoring, coaching,
-  libraries, study groups, laboratory support, the STEM Center, and English language support.
-- [Explore support programs and careers](student_services/PROGRAMS_AND_CAREER.md): TRIO Student
-  Support Services, McNair Scholars, internships, employment, and graduate-school planning.
-- [Use technology and join campus life](student_services/TECHNOLOGY_AND_CAMPUS.md): technology help,
-  Wi-Fi, university apps, student organizations, events, and athletics.
-- [Pay for school and meet essential needs](student_services/MONEY_AND_ESSENTIAL_NEEDS.md): financial
-  aid, emergency grants, and food or hygiene support.
-- [Find health, identity, and safety support](student_services/HEALTH_IDENTITY_AND_SAFETY.md): campus
-  safety, disability services, counseling, personal-information updates, and veterans services.
+- [Plan courses and manage records](student_services/ACADEMIC_ADVISING.md) covers choosing
+  courses, registering, requesting transcripts, checking transfer credit and applying to graduate.
+- [Get help with learning or research](student_services/LEARNING_SUPPORT.md) lists tutors,
+  coaches, study groups, libraries, laboratory contacts, the STEM Center and English tutors.
+- [Explore support programs and careers](student_services/PROGRAMS_AND_CAREER.md) explains how
+  TRIO Student Support Services, McNair Scholars and Career Services can help with college,
+  internships, jobs and graduate school.
+- [Use technology and join campus life](student_services/TECHNOLOGY_AND_CAMPUS.md) covers
+  accounts, Wi-Fi, Roosevelt apps, student organizations, events and athletics.
+- [Pay for school and meet essential needs](student_services/MONEY_AND_ESSENTIAL_NEEDS.md)
+  lists contacts for financial aid, emergency grants, food and hygiene supplies.
+- [Find health, identity, and safety support](student_services/HEALTH_IDENTITY_AND_SAFETY.md)
+  lists campus safety numbers, Disability Services, counseling, personal information changes
+  and Veterans Services.

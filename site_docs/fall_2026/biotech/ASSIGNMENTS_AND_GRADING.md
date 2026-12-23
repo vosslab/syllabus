@@ -2,21 +2,17 @@
 
 ## Course point plan
 
-<!-- course point plan from syllabus.yml -->
+--8<-- "fall_2026/shared/fragments/archive/FALL_2026_BIOTECH_POINTS.md"
 
-The individual project components total 88 points; the group project components total 91 points.
-In-class discussion totals 100 points, split between talking-point presentations (40) and
-discussion and participation (60). Seven sets of talking-point assignments contribute 72 points.
+The bold project and discussion rows are subtotals. For the [Shark Tank Assignment](PROJECTS.md#shark-tank-assignment),
+I grade the presentation, classmates grade it separately, and each student earns credit for
+completing the peer evaluation forms. The [Group Presentation](PROJECTS.md#group-presentation-requirements)
+works the same way.
 
-Extra-credit opportunities do not increase the denominator used to calculate the final percentage.
+The [Talking Point Assignments](TALKING_POINTS.md) and Talking Point Presentations earn
+separate scores. This semester the presentations account for all the In Class Discussion
+points. I don't award separate points for general participation.
 
-See [Biotechnology company projects](PROJECTS.md) for project deliverables and evaluation criteria,
-and [Talking points: one slide, one minute](TALKING_POINTS.md) for slide, presentation, and scoring
-requirements.
-
-Final percentages, rounding, and letter-grade thresholds follow the shared
-[grading policies](../shared/policies/ASSESSMENT.md#grades). The Blackboard gradebook is the
-authoritative record for scores. Submission and feedback methods may differ by assignment and use
-the current course assessment platform or other stated method.
+--8<-- "fall_2026/shared/fragments/GRADE_CALCULATION.md"
 
 <!-- assessments from syllabus.yml -->

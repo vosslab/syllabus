@@ -2,9 +2,7 @@
 
 ## Title IX and sexual misconduct policy
 
-Roosevelt University cares greatly about the health and wellbeing of our students, staff, faculty, and guests to our campuses. Federal law, specifically Title IX, and the University Sexual Misconduct Policy require that all employees are mandated reporters of incidents involving sexual or gender-based violence or harassment. More information on Title IX at Roosevelt and the complete Sexual Misconduct policy can be found by clicking on this link:
-
-Roosevelt Title IX Web Page: [https://www.roosevelt.edu/title-ix](https://www.roosevelt.edu/title-ix)
+Roosevelt University cares greatly about the health and wellbeing of our students, staff, faculty, and guests to our campuses. Federal law, specifically Title IX, and the University Sexual Misconduct Policy require that all employees are mandated reporters of incidents involving sexual or gender-based violence or harassment. See [Title IX at Roosevelt and the Sexual Misconduct Policy](https://www.roosevelt.edu/title-ix).
 
 The Title IX office will contact any student who discloses an incident regarding student rights, including the option to request an investigation, interim safety measures, and/or academic accommodations. In certain circumstances, the Title IX Coordinator may need to proceed with an investigation, even if none is requested, if there are safety risks to the student or campus community. Participation in the process is voluntary.
 
@@ -14,7 +12,7 @@ If you want a confidential place to disclose sexual assault, sexual harassment o
 
 * Toyia K. Stewart, [ConfidentialAdvisor@roosevelt.edu](mailto:ConfidentialAdvisor@roosevelt.edu), 312-244-0577
 
-* Timely Care MD. [http://www.timelycare.com/Roosevelt](http://www.timelycare.com/Roosevelt)
+* [TimelyCare](https://timelycare.com/roosevelt)
 
 These professionals are also NOT mandatory reporters and therefore NOT required to report a disclosure to the Title IX Office.
 
@@ -24,11 +22,16 @@ Prohibiting Discrimination, Harassment, Bullying and Retaliation: Roosevelt Univ
 
 Rooted in our history and founding, is our belief that each student has the right to attend a university free from discrimination. This includes, but is not limited to, discrimination based on a protected class (i.e. race, sex, age, disability, color, national origin, or religion). If you experience or witness any discriminatory behavior, know that this behavior is the opposite of what we value as an institution and that you can report it.
 
-Incident Reporting Form: [https://cm.maxient.com/reportingform.php?RooseveltUniv\&layout\_id=0](https://cm.maxient.com/reportingform.php?RooseveltUniv&layout_id=0)
+[Submit an incident report](https://cm.maxient.com/reportingform.php?RooseveltUniv&layout_id=0).
 
 ## Challenges to inclusion
 
-The instructor recognizes that the ability for students to comfortably participate in class may be affected by such factors as racial or gender inequality, access to food or housing, and substance abuse. Any student who faces such challenges to their security or access to food or housing is urged to contact the Office of the Dean of Students ([https://www.roosevelt.edu/policies/student-rights/dean-of-students](https://www.roosevelt.edu/policies/student-rights/dean-of-students)). Furthermore, if you are comfortable in doing so, please notify the instructor. This will enable the instructor to provide any resources that they may possess.
+Racial or gender inequality, substance abuse and uncertainty about food, housing or personal
+safety can make it hard to participate in class. I encourage students facing any of these
+problems to contact the [Office of the Dean of Students](https://www.roosevelt.edu/policies/student-rights/dean-of-students).
+
+Students who feel comfortable telling me can also let me know. I'll share any resources I have
+that might help.
 
 ## Roosevelt land acknowledgement
 

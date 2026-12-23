@@ -1,9 +1,10 @@
 # Important dates and deadlines
 
-This page comes from the first worksheet of the
-[Fall 2026 important-dates spreadsheet](https://docs.google.com/spreadsheets/d/1YuK02ObBJgxFlQSLx0xtKdaLNBfuOgM466Hh6MRQczE/edit).
+The [Fall 2026 calendar](https://docs.google.com/spreadsheets/d/1YuK02ObBJgxFlQSLx0xtKdaLNBfuOgM466Hh6MRQczE/edit#gid=910731999)
+lists registration, withdrawal, holiday and exam dates. Check the course schedule for
+assignment deadlines and [Roosevelt's registration page](https://www.roosevelt.edu/current-students/academics/register-classes)
+for priority dates by student group. For refunds, use
+[Banner's full-semester deadlines](https://banner.roosevelt.edu/ssbprod/bwzkidts.P_CTDeadlines?TERM=202710).
+September 8 is the last day for a full refund. The **Type** column groups events by their descriptions.
 
-The **Type** column is inferred from the event wording to make the calendar easier to scan. The
-tables are refreshed from Google Sheets during every complete site build.
-
---8<-- "generated/FALL_2026_IMPORTANT_DATES.md"
+--8<-- "fall_2026/shared/fragments/archive/FALL_2026_IMPORTANT_DATES.md"

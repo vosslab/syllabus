@@ -2,35 +2,36 @@
 
 ### Two-stage format
 
-Each quiz is worth 20 points across 20-34 questions. Multiple-choice questions are worth 1 point,
-and each response in a matching question is worth 1/2 point. You may encounter simple
-calculations, but the quiz does not test calculator speed.
+Each quiz starts with an individual attempt. The group attempt is optional. Check the course
+point plan for the value of the quizzes in this class.
 
-You will have approximately 20-30 minutes, depending on the content. The limit allows about
-1-1/2 minutes per question: enough time to read and think when you are prepared, but not enough to
-research every answer or collaborate during the individual attempt. Questions normally appear in
-random order, and you can normally move backward to review earlier answers. I may change these
-settings if quiz security requires it.
+On a 20-point quiz, I usually ask 20-34 questions. A multiple-choice answer is worth 1 point
+and each response in a matching question is worth 1/2 point. Some questions involve simple
+calculations. I have little interest in how fast someone can use a calculator.
+
+Allow about 20-30 minutes, depending on the material. I budget about 1-1/2 minutes per question.
+That gives a prepared student time to read and think. Looking up every answer would take much
+longer. I usually randomize the questions and allow students to go back to earlier answers.
+I may change either setting for quiz security.
 
 ### Individual attempt
 
-The individual attempt is completed independently through the current course assessment platform.
-It opens 20 hours before the start of class and closes when class begins. Complete and submit it
-before class so you are ready to discuss the reasoning during the group attempt.
+I open the quiz on the assessment platform 20 hours before class. It closes when class starts.
+Work alone and submit the individual attempt before class.
 
 ### Optional group attempt
 
-Groups contain 3-4 students and work together face-to-face or in a video-conference breakout room.
-Sometimes you choose your group, and sometimes I assign one. I try to keep productive groups
-together; tell me when there are classmates you work especially well with.
+Groups of 3-4 students meet in person or in a video breakout room. Sometimes I assign groups
+and sometimes students choose. I try to keep a group together when it works well. Let me know
+which classmates make good partners.
 
-The group receives questions that are the same as or similar to the individual attempt. Discuss
-why each answer makes sense instead of merely voting. One group member records and submits the
-group's answers through the current course assessment platform. The recorded group score will be at
-least 18 out of 20 points, and I may curve group scores upward when a quiz is unusually difficult.
+The group gets the same questions or similar ones. When two people disagree, I want to hear
+the reasoning behind each answer. A vote alone won't explain it. One member submits the
+group's answers on the assessment platform. On a 20-point quiz, I record a group score of at
+least 18 out of 20. I may curve the group scores upward on an unusually difficult quiz.
 
 ### Final quiz score
 
-If you complete both attempts, your final quiz score is their average. For example, an individual
-score of 14 and a group score of 20 produce a final score of 17 points. If you skip the optional
-group attempt, your individual score remains your final quiz score.
+I average the individual and group scores for students who complete both attempts. An individual
+score of 14 and a group score of 20 give a final score of 17. For students who skip the group
+attempt, the individual score is the final score.
