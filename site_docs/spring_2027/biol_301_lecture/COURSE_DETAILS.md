@@ -9,7 +9,7 @@
 | Course level | Undergraduate |
 | Meeting | Tuesday and Thursday, 11:00-11:50 a.m.<br>Thursday, 9:30-10:45 a.m. |
 | Location | SCH 612, Schaumburg campus |
-| Course attributes | Face to Face, Hybrid Course, Natural Science |
+| Course attributes | Face to Face, Natural Science |
 | Credit hours | 3.0 |
 | Session dates | January 19-May 10, 2027 |
 | Prerequisites | CHEM 210 or CHEM 211 with a grade of C- or better |
@@ -17,9 +17,13 @@
 
 ## Course format
 
-We meet in SCH 612 on Tuesdays and Thursdays. Students can join the Tuesday lecture from
-SCH 612 or over Zoom during the scheduled class time. I will provide access details in
-Blackboard. Both Thursday meetings take place in SCH 612.
+We meet in person in SCH 612 on Tuesdays from 11:00 to 11:50 a.m. and on Thursdays from
+9:30 to 10:45 a.m. and 11:00 to 11:50 a.m. Students take all quizzes and exams in person.
+
+Lecture and discussion connect the biology in *Campbell* with the questions scientists ask
+about cells. Students work through course questions in class and spend the semester learning
+to read a primary research paper through the [CREATE Writing Assignment](ASSIGNMENTS_AND_GRADING.md).
+The Tuesday afternoon lab, BIOL 301-20B, meets separately in SCH 552.
 
 ## Catalog description
 
@@ -29,12 +33,11 @@ Laboratory includes cloning methods. Lecture, laboratory, and discussion.
 
 ## Textbook and technology
 
-The course uses *Campbell Biology*, 12th edition, Pearson (ISBN 978-0-13-518874-3).
-Editions 8 through 11 are fine, so please use a copy of one of those if available.
-I don't recommend editions earlier than the eighth. Reading references are on the
-[topic outline](SCHEDULE.md).
+*Campbell Biology*, 12th edition, Pearson (ISBN 978-0-13-518874-3), is the main reference for
+the lecture. Students who already have editions 8 through 11 can use those without buying
+another copy. I don't recommend editions earlier than the eighth. The
+[lecture schedule](SCHEDULE.md) lists the Campbell chapters by topic.
 
-Students need access to Blackboard for course information and grades, and Zoom if they plan
-to join Tuesday lectures remotely.
+Students need access to Blackboard for course information and grades.
 
 <!-- lab attendance from syllabus.yml -->

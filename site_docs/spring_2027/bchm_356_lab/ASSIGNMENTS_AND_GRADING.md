@@ -10,45 +10,59 @@ write-up instructions.
 
 ## Weekly Lab Prep
 
-I look for preparation, attendance and active participation. Review the lab materials before
-class, prepare a lab notebook and arrive on time. See [Course information](COURSE_DETAILS.md)
-for materials and attendance.
+Students read the assigned lab materials before class, prepare their lab notebooks and complete
+any assigned prep questions. In lab, I look for students to arrive on time, take an active part
+in the work and keep a record of their observations and data. See
+[Course information](COURSE_DETAILS.md) for materials and attendance.
 
 ## Lab Summaries
 
-The point of a Lab Summary is to show what the data say and explain what they support. I look for
-well-organized sections, concise writing, readable figures and tables, and conclusions that account
-for sources of error.
+A Lab Summary presents the data and explains what those data support. I evaluate the organization
+and completeness of the report, the clarity of the writing, the presentation of the data and the
+reasoning behind the conclusions.
 
-- Start with the lab title and number, course, student and partner names, lab date and submission
-  date. Put the last name and page number on each page.
-- Write a single-paragraph abstract of 75-150 words that stands on its own. Include the motivation,
-  purpose, approach, main results and conclusion. Briefly note any departures from the assigned
-  methods in the body of the summary.
-- Describe the data in the Results section and refer to each numbered figure and table in the text.
-  Label axes and units. Put captions below figures and titles above tables.
-- In the Discussion, interpret the results, account for sources of error and suggest improvements.
-  End with the conclusion the data support.
-- For a group summary, list what each member contributed. Include references, with at least one
-  citation beyond the course materials.
+- **Heading.** At the top of the first page, give the lab title and number, course, student and
+  partner names, lab date and submission date. Put the student's last name and page number on
+  each page. Use 11-point type, 1.5 line spacing and justified paragraphs.
+- **Abstract.** In one paragraph of 75-150 words, give the motivation, purpose, hypothesis,
+  approach, main results and conclusion. The abstract should stand on its own, so keep citations
+  and figures in the body of the summary.
+- **Altered Methods.** Include this section when the lab group departed from the assigned methods.
+  Briefly record what changed.
+- **Results.** Describe what the group observed and refer to each numbered figure and table in
+  the text. Label axes, rows and columns with units where applicable. Write a caption below each
+  figure that explains how to read it. Put a one-sentence title above each table.
+- **Discussion.** Explain what the results mean, which sources of error matter and how the lab
+  could be improved. Address any assigned discussion questions here and end with the conclusion
+  the data support.
+- **Contributions and references.** For a group summary, state what each member contributed, such
+  as analysis, writing or preparing figures. Cite at least one source beyond the course materials.
 
 ## Lab Technique Presentation
 
-Choose an instrument or technique used in biochemistry and get the topic approved. A presentation
-runs about 15 minutes. Submit a copy before the talk and cite at least three papers on the subject.
+For the Lab Technique Presentation, students choose an instrument or technique used in biochemistry
+and get the topic approved. The talk runs about 15 minutes. Students give me a copy before
+the talk and cite at least three papers at the end.
 
-Explain how the technique applies to biomolecules, especially proteins or enzymes. Why would
-someone use it? How challenging is it to use? How does it compare with related methods? Use a
-specific application to show why the method is useful. Define technical terms for classmates,
-use images and short phrases on slides, and be ready for questions.
+I look for a clear explanation of what the technique does with biomolecules, especially proteins
+or enzymes. Explain why someone would choose it, how difficult it is to use and how it compares
+with similar techniques. A specific application helps the class see where the method is useful.
+
+Use images and short phrases on slides. Put full explanations in the speaker notes and use the
+presenter's own words. Define technical terms as they come up and be ready to answer questions from
+the class. I evaluate how well the talk is organized, how well it uses research to explain the
+technique and how clearly it is presented.
 
 ## Worksheets
 
-Worksheets cover lab concepts and data analysis.
+Worksheets ask students to apply lab concepts and interpret data. In a quantitative answer,
+identify what the result represents and include the units. When a question asks for an
+interpretation, use the observations or data in the worksheet to explain the answer.
 
-## Course setup credit pending
+## Student Profile and Discord Registration { #course-setup-credit-pending }
 
-I am still confirming whether the Student Profile and Discord Registration count for credit
-this term.
+For the **Student Profile**, students submit a photo and answer a few questions so I can put
+names to faces. For **Discord Registration**, students register for Discord and join the course
+server. I am still confirming whether these assignments count for credit this term.
 
 <!-- assessments from syllabus.yml -->

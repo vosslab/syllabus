@@ -162,6 +162,19 @@ normal ordered section rather than using an embedded-heading link exception.
 **Owner.** `site_docs/spring_2027/shared/INSTRUCTOR_INFORMATION.md`, the active course landing pages and
 manifests, `mkdocs.yml`, and `pipeline/build_lib/syllabus_content.py`.
 
+### Keep Schaumburg routing as a seasonal website guide
+
+**Decision.** Publish the Schaumburg campus guide as one Spring website page outside numbered,
+printable course manifests.
+
+**Why.** Local routes and signs need a single seasonal page that can be updated promptly without
+changing course documents.
+
+**Consequence.** Link the guide through the active website and leave archived course sources
+unchanged.
+
+**Owner.** `docs/CODE_ARCHITECTURE.md`.
+
 ### Pair Genetics schedule colors with quiz and assignment numbers
 
 **Decision.** Mark Genetics topic cells and their corresponding quiz dates with one matching color

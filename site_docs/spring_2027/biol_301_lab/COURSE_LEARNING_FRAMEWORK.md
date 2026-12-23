@@ -9,16 +9,19 @@
 Students completing this course will have achieved:
 
 - Practice with solution preparation, dilution and the use of adjustable micropipettes.
-- Experience collecting and analyzing data from agarose gel electrophoresis and
-  spectrophotometry.
+- Experience interpreting bands from agarose gel electrophoresis.
+- Experience collecting spectrophotometry data and reporting an unknown protein concentration
+  using a standard curve.
 - Experience with microbial culturing in the teaching lab.
-- Practice explaining results in a lab report and introducing a lab technique to classmates.
+- Practice explaining results in worksheets, a presentation and a full lab report.
+- Practice explaining the purpose and tradeoffs of a lab technique to classmates.
 
 ## Course Learning Outcomes:
 
 Students completing this course will be able to:
 
-- Make a solution and perform a dilution.
+- Make a solution.
+- Perform a dilution.
 - Use a micropipette properly.
 - Pour, run and analyze an agarose gel.
 - Streak cells on a plate.

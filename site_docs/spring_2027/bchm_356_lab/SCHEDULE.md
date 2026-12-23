@@ -1,23 +1,37 @@
 # Dates and topics
 
-Lab meets Friday, 10:00 a.m.-1:55 p.m., in SCH 550. The outline below gives the preliminary order.
-Meeting-by-meeting topics and assignment deadlines are still being confirmed. See
-[Important dates and deadlines](../shared/IMPORTANT_DATES.md) for university dates.
+Lab meets Friday, 10:00 a.m.-1:55 p.m., in SCH 550. The first regular meeting is January 22 and the
+last is April 30. Spring Break is March 1-7, with no lab on March 5. The university's final exam
+period is May 4-10. See [Important dates and deadlines](../shared/IMPORTANT_DATES.md) for university
+dates.
+
+## Regular lab dates
+
+| Month | Fridays |
+| --- | --- |
+| January | 22, 29 |
+| February | 5, 12, 19, 26 |
+| March | 12, 19, 26 |
+| April | 2, 9, 16, 23, 30 |
 
 ## Preliminary lab sequence
 
-1. Dilutions
-2. Pipetting techniques and lab check-in
-3. Spectrophotometry protein assay
+Meeting-by-meeting topics and assignment deadlines are still being confirmed. The outline follows
+the earlier course sequence. The four Lactalbumin sessions follow one protein through isolation and
+analysis.
+
+1. Dilutions Lecture
+2. Pipetting techniques (lab check-in)
+3. Spectrophotometry protein assay #1
 4. Phosphate Buffer Lab
 5. Lactase enzyme kinetics
-6. Preparation for equilibrium gel filtration chromatography
+6. Prep for equilibrium gel filtration chromatography
 7. Equilibrium gel filtration chromatography
 8. Lactalbumin 1: Isolation
 9. Lactalbumin 2: Chromatography
 10. Lactalbumin 3: Concentration Assay
 11. Lactalbumin 4: SDS-PAGE
 12. Thin layer chromatography
-13. Lab Technology Presentations
+13. Lab Technique Presentation
 
 --8<-- "spring_2027/shared/fragments/SYLLABUS_CHANGE_NOTICE.md"

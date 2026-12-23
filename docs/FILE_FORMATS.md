@@ -300,9 +300,16 @@ course manifests: seven PDF/DOCX pairs, or 14 unique downloads.
 
 Complete syllabi include a linked, page-numbered contents list. Its concise instructor labels are
 derived mechanically from source page filenames in Title Case, while the visible section headings
-retain their student-facing wording. PDF footers use running strings and page counters; DOCX
-footers use standard Word fields. Both place course and term information on the left, the current
-student-facing section heading in the center, and `Page X of Y` on the right.
+retain their student-facing wording. PDF footers show the short course name on the left and
+`Page X / Y` on the right. Word footers show the course code and term on the left and `Page X of Y`
+on the right. Both center the current section heading. Each document opens with the full course
+title.
+
+Spring 2027 section numbers follow the manifest reading order after the unnumbered course overview.
+The policy and student resources overviews get top-level numbers, with child numbers for their
+topic pages. Other numbered pages use child numbers for their first-level subsections. Keep
+Markdown headings unnumbered. The builder adds the numbers while preserving the original heading
+IDs, and the website and complete-document contents use the corresponding destination numbers.
 
 Every complete syllabus PDF must be smaller than 1 MiB. For the portrait and forklift, the PDF
 renderer calculates a maximum pixel width from `data-document-width` at 300 pixels per inch.

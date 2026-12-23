@@ -162,7 +162,12 @@ def classify_table_headers(headers: tuple[str, ...]) -> str:
 		return "attendance"
 	if headers == ("Percentage", "Grade"):
 		return "grade-scale"
-	if headers == ("Week and date", "Schedule details"):
+	if headers in (
+		("Week and date", "Schedule details"),
+		("Date", "Lecture topics"),
+		("Month", "Tuesdays"),
+		("Month", "Fridays"),
+	):
 		return "key-value"
 	if len(headers) == 2 and headers[0] in ("Course summary", "Field"):
 		return "key-value"

@@ -16,8 +16,11 @@
 
 ## Course format (in person)
 
-We meet once a week for lecture in Schaumburg. We'll work through examples in class, discuss
-what the results mean and practice using the material on assignments outside class.
+Both sections meet together once a week for an in-person lecture in Schaumburg. Students use
+class time to work through examples and discuss what the evidence shows. For instance, students
+interpret changes in enzyme activity from rate data and use protein structures to explain how
+proteins bind other molecules. Outside class, students read the course textbook, work through
+problems tied to the lectures and make images of molecular structures.
 
 ## Catalog description
 
@@ -27,7 +30,8 @@ certificate program.
 
 ## Textbooks and technology
 
-Read or download our free course textbook. [Upper-Level Introductory Biochemistry on LibreTexts](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29).
+Lectures draw on [Upper-Level Introductory Biochemistry on LibreTexts](https://bio.libretexts.org/Courses/Roosevelt_University/BCHM_355_455_Biochemistry_%28Roosevelt_University%29).
+Students can read or download the course textbook for free.
 
 For students who prefer a printed book, *Biochemistry: A Short Course* by Tymoczko, Berg and
 Stryer is optional. The fourth (ISBN 978-1-319-11463-3), third (ISBN 978-1-4641-2613-0) and
@@ -48,8 +52,8 @@ For more depth, consult *Biochemistry* by Berg, Tymoczko, Gatto and Stryer, *Bio
 Voet and Voet, *Lehninger Principles of Biochemistry* by Nelson and Cox, or *Introduction to
 Protein Structure* by Branden and Tooze.
 
-Check Blackboard for course announcements, grades and Spring 2027 assignment instructions.
-I am still confirming which tools students will use for graded work. See
-[Coursework and grades](ASSIGNMENTS_AND_GRADING.md) for the assignments and what they involve.
+Students can find course announcements, grades, submission instructions and deadlines in
+Blackboard. For [Protein Images](ASSIGNMENTS_AND_GRADING.md#protein-images), students use
+UCSF Chimera to make images of assigned molecular structures.
 
 <!-- lab attendance from syllabus.yml -->

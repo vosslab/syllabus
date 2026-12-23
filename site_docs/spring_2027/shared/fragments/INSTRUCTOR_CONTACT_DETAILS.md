@@ -9,7 +9,7 @@
 | Telephone | (847) 619-7966 (SCH); *voice message goes to email* |
 | Mailbox | SCH 600 |
 | Response time | I read email within 24 hours and reply within two business days. I like to think about my answers. |
-| Office hours | Contact me to arrange a meeting. Check Blackboard for office hours and Zoom access. |
+| Office hours | I post times and Zoom instructions in Blackboard. Contact me to arrange a meeting. |
 
 ## How to contact me
 
@@ -27,9 +27,10 @@ find one that works for both of us.
 
 ## When something feels urgent
 
-If Blackboard or an assessment stops working, take a screenshot and save the error message.
-If the assessment limits the number of attempts, close it without looking at more questions
-and contact me immediately. Let me know if the problem puts a deadline at risk.
+If Blackboard or an online assignment stops working, students should take a screenshot and save
+the error message. For an interrupted assignment, close the attempt. Students can start a new
+attempt once the problem clears up if the assignment allows unlimited attempts. If attempts are
+limited or the problem puts a deadline at risk, students should contact me right away.
 
 I handle these problems during normal working hours. A reset or an extension may be enough
 to keep a technical problem from costing a student credit.

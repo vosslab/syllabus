@@ -10,9 +10,13 @@ Students completing this course will have achieved:
 
 - A working knowledge of how chemical structure relates to biological function, from water
   and carbon compounds to biological macromolecules.
-- An understanding of how cells are organized and how they use enzymes, membranes and
-  signaling to carry out their functions.
-- A working knowledge of how cells copy DNA, express genes and regulate gene expression.
+- An understanding of how organelles, membranes and the cytoskeleton organize the work of
+  a cell.
+- An understanding of how cells use enzymes and transfer energy in respiration and
+  photosynthesis.
+- An understanding of how cells receive and respond to signals.
+- A working knowledge of how cells copy DNA, express genes and regulate gene expression,
+  and how viruses rely on host cells to reproduce.
 - Practice working through a primary research paper and using its figures to explain the
   experiments, evidence and questions that remain.
 

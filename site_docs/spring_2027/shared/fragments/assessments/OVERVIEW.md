@@ -1,20 +1,23 @@
 ## Assessment types
 
-The work listed above is specific to this course. Across my courses, I use five names for
-graded work.
+I use five names for graded work across my courses. See
+[Online course tools](../../policies/COURSE_DELIVERY.md#online-course-tools) for where to find
+online assignments and when they can begin.
 
-**Regular Assignment.** Students practice using the course material outside class.
+**Regular Assignment.** Students practice using the course material outside class. They can try
+again, work with classmates and ask me for help.
 
-**Practice Question Assignment.** In courses with exams, I select challenging questions from
-the material we've covered so students can prepare for an exam.
+**Practice Question Assignment.** In courses with exams, I usually choose the ten hardest
+questions from the unit as a study guide. A typical set offers 0.1 extra-credit point per
+question, for 1 point total.
 
 **Bonus Assignment.** In courses with Regular Assignments, I may offer optional extra-credit
 work outside the usual sequence.
 
-**Quiz.** A quiz is a short assessment of recent material.
+**Quiz.** Students take quizzes in person on recent material. If I offer a group portion,
+students complete that portion in person too.
 
-**Exam.** Students work independently to show what they've learned. Exams may be face to face
-or online.
+**Exam.** Students take exams independently and in person.
 
 ### Memorization is not learning
 

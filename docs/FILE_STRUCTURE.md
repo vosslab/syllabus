@@ -36,7 +36,7 @@ site_docs/
 |-- EXTRA_CREDIT_MOVIES.md           Global website-only approved movie catalog
 |-- assets/
 |   |-- fonts/                       Self-hosted text/icon fonts and licenses
-|   |-- images/                      Protein logo and light/dark instructor portraits
+|   |-- images/                      Protein logo, instructor portraits, and Schaumburg maps
 |   |-- javascripts/accessibility.js Accessible table behavior
 |   `-- stylesheets/                 Website and PDF presentation
 |-- spring_2027/
@@ -46,6 +46,7 @@ site_docs/
 |   |-- bchm_355_lecture/             BCHM 355/455 sources
 |   |-- bchm_356_lab/                 BCHM 356/456 sources
 |   `-- shared/                      Current policies, instructor, dates, and services
+|       `-- SCHAUMBURG.md             Spring website campus guide
 |-- fall_2026/
 |   |-- index.md                     Frozen archive overview
 |   |-- biostats/                    BIOL 318/418 sources
@@ -118,6 +119,7 @@ pipeline/
     |-- markdown_text.py                 Spreadsheet text normalization and Markdown escaping
     |-- syllabus_content.py              Source validation and Markdown composition
     |-- syllabus_model.py                Manifest model, loading, and path validation
+    |-- syllabus_numbering.py            Section numbers and stable heading IDs
     |-- syllabus_rendering.py            DOCX/PDF rendering, checks, and publication
     `-- table_layouts.py                  Content-derived cross-format table sizing
 ```

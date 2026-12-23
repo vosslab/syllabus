@@ -9,11 +9,21 @@ import build_lib.external_links
 import build_lib.syllabus_model
 import build_lib.syllabus_content
 import build_lib.markdown_includes
+import build_lib.syllabus_numbering
+
+
+SITE_SECTION_NUMBERS: dict[pathlib.Path, str] = {}
 
 
 #============================================
 def on_config(config: dict[str, object]) -> dict[str, object]:
 	"""Enable website-only link and table behavior."""
+	SITE_SECTION_NUMBERS.clear()
+	docs_root = pathlib.Path(config["docs_dir"])
+	for manifest in build_lib.syllabus_model.load_registered_manifests(docs_root):
+		for path, number in build_lib.syllabus_numbering.section_numbers(manifest).items():
+			if SITE_SECTION_NUMBERS.setdefault(path, number) != number:
+				raise ValueError(f"{path}: shared section number differs between syllabi")
 	config["mdx_configs"].setdefault("pipeline.build_lib.table_layouts", {})["responsive"] = True
 	site_url = config["site_url"]
 	markdown_extensions = config["markdown_extensions"]
@@ -106,4 +116,13 @@ def on_page_markdown(
 				docs_root,
 			)
 		expanded = build_lib.syllabus_content.apply_assessment_examples_link(expanded, manifest)
+	if source_path in SITE_SECTION_NUMBERS:
+		expanded = build_lib.syllabus_numbering.number_navigation(
+			expanded, source_path, SITE_SECTION_NUMBERS,
+		)
+		number = SITE_SECTION_NUMBERS[source_path]
+		if number:
+			expanded = build_lib.syllabus_numbering.number_headings(
+				expanded, 1, (number,), build_lib.syllabus_numbering.parent_numbers(SITE_SECTION_NUMBERS),
+			)
 	return expanded

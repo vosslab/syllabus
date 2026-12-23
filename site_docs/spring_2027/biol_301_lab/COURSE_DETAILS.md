@@ -18,9 +18,11 @@
 
 ## Course format
 
-We meet in person in SCH 552 on Tuesdays. Students do the lab work during the scheduled
-session and use the resulting data in worksheets, presentations and reports. Students prepare
-their notebooks before lab and bring them for the notebook check.
+The lab meets in person on Tuesdays from 1:30 to 4:30 p.m. in SCH 552. Students use the lab
+manual to prepare their notebooks before each session and record what they do and observe
+during lab. Those records are the basis for the
+[worksheets, presentations and reports](ASSIGNMENTS_AND_GRADING.md). The lecture section,
+BIOL 301-20A, meets separately.
 
 ## Catalog description
 
@@ -33,12 +35,12 @@ Laboratory includes cloning methods. Lecture, laboratory, and discussion.
 - Lab coat
 - Safety glasses or goggles
 - Lab notebook
-- Black Sharpie marker
+- Black Sharpie marker for labeling
 - Lab manuals from Blackboard
 
-Wear closed-toe shoes and long pants with no exposed skin below the waist. Wear a lab coat
-and eye protection in every lab. Keep food and drinks out of the lab and leave personal
-audio devices off. If a student needs to leave during a lab, they should tell their lab
-partner and the instructor.
+Students wear closed-toe shoes and long pants that leave no skin exposed below the waist.
+A lab coat and eye protection are required at every lab. Students keep food and drinks out of
+the lab, leave personal audio devices off and work courteously with their lab partners. If a
+student needs to leave during a session, they tell their lab partner and the instructor.
 
 <!-- lab attendance from syllabus.yml -->

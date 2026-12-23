@@ -14,6 +14,7 @@ import yaml
 # local repo modules
 import build_lib.syllabus_model
 import build_lib.markdown_includes
+import build_lib.syllabus_numbering
 
 
 SECRET_PATTERNS = (
@@ -627,6 +628,7 @@ def compose_markdown(manifest: build_lib.syllabus_model.SyllabusManifest) -> str
 	"""Compose course and shared sources in manifest order."""
 	parts = []
 	contents = ["# Contents", ""]
+	numbers = build_lib.syllabus_numbering.section_numbers(manifest)
 	document_anchors = {}
 	for index, section_path in enumerate(manifest.sections):
 		anchor = "course-overview" if index == 0 else section_path.stem.lower().replace("_", "-")
@@ -651,6 +653,8 @@ def compose_markdown(manifest: build_lib.syllabus_model.SyllabusManifest) -> str
 		markdown = rebase_document_urls(markdown, section_path, manifest)
 		anchor = document_anchors[section_path.resolve()]
 		title = get_instructor_page_title(section_path, is_overview=index == 0)
+		if numbers.get(section_path):
+			title = f"{numbers[section_path]} {title}"
 		contents.append(f"- [{title}](#{anchor})")
 		parts.append(prepare_section(markdown, is_overview=index == 0, anchor=anchor))
 	for section_path in manifest.shared_sections:
@@ -661,6 +665,7 @@ def compose_markdown(manifest: build_lib.syllabus_model.SyllabusManifest) -> str
 			section_path,
 			manifest.docs_root,
 		)
+		markdown = build_lib.syllabus_numbering.number_navigation(markdown, section_path, numbers)
 		markdown = rewrite_document_links(markdown, section_path, document_anchors)
 		markdown = rebase_document_urls(markdown, section_path, manifest)
 		is_policy_index = section_path.name == "index.md" and section_path.parent.name == "policies"
@@ -668,9 +673,15 @@ def compose_markdown(manifest: build_lib.syllabus_model.SyllabusManifest) -> str
 			markdown = remove_heading_sections(markdown, ("Policy topics", "Student support"))
 		anchor = document_anchors[section_path.resolve()]
 		title = get_instructor_page_title(section_path)
+		if numbers.get(section_path):
+			title = f"{numbers[section_path]} {title}"
 		contents.append(f"- [{title}](#{anchor})")
 		parts.append(prepare_section(markdown, is_overview=False, anchor=anchor))
 	contents.append("")
 	combined = "\n".join(contents) + "\n" + "\n\n".join(parts)
+	if numbers:
+		combined = build_lib.syllabus_numbering.number_headings(
+			combined, 2, tuple(numbers.values()), build_lib.syllabus_numbering.parent_numbers(numbers),
+		)
 	scan_text_for_secrets(combined, str(manifest.path))
 	return combined

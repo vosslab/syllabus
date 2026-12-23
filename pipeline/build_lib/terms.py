@@ -1,6 +1,7 @@
 """Register the live term and the public syllabus archive."""
 
 ACTIVE_TERM_DIRECTORY = "spring_2027"
+NUMBERED_TERMS = frozenset(("spring_2027",))
 TERM_COURSES = {
 	"spring_2027": (
 		"biol_301_lecture",

@@ -49,6 +49,20 @@ task-focused pages under `shared/student_services/`. Course manifests list the o
 every topic page, so the website supports quick lookup while PDF and DOCX syllabi retain the
 complete resource set without duplicating content.
 
+The Spring website links [SCHAUMBURG.md](../site_docs/spring_2027/shared/SCHAUMBURG.md) from the
+home page, Spring overview, and MkDocs navigation. Each Spring course links it as an unnumbered
+card after the eight numbered syllabus sections. The guide sits outside the course manifests and
+their PDF and DOCX downloads. Desk staff times reflect informal instructor observations. Route
+directions end at suite 600 for Dr. Voss (SCH 600E) and Dr. Seiser (SCH 600A).
+
+The [schaumburg_routes.svg](../site_docs/assets/images/schaumburg_routes.svg) schematic places
+north at the top. The 2017 first-floor plan places north at the bottom. The instructor supplied
+`Campus_SCHaumburg_map-2017.pdf`. Page 1 was rasterized at 300 dpi with `pdftoppm` and encoded
+with `cwebp -lossless -z 9` as the 3300 x 2550
+[schaumburg_first_floor_2017.webp](../site_docs/assets/images/schaumburg_first_floor_2017.webp).
+The [PALETTE_CONTRAST_AUDIT.md](PALETTE_CONTRAST_AUDIT.md) measures four route SVG foreground
+colors on white at a target ratio of 5.5:1.
+
 Instructor information follows the same edit-once boundary at
 `shared/INSTRUCTOR_INFORMATION.md`. Each course landing page links directly to that route, and each
 manifest lists it immediately after `COURSE_DETAILS.md`, so course logistics and instructor contact
@@ -123,14 +137,17 @@ website links share one filename contract.
 The runnable `pipeline/build_syllabi.py` file owns orchestration and CLI flow. The library modules
 and two narrow Pandoc adapters own the implementation:
 
-- `pipeline/build_lib/terms.py` owns approved course registration
-  and the sole active-term selection.
+- `pipeline/build_lib/terms.py` owns approved course registration, the sole active-term selection,
+  and the terms that use section numbering.
 - [pipeline/build_lib/syllabus_model.py](../pipeline/build_lib/syllabus_model.py) loads manifest
   structure, validates shared course-theme metadata and source containment, and defines the
   immutable manifest model.
 - [pipeline/build_lib/syllabus_content.py](../pipeline/build_lib/syllabus_content.py) scans public
   sources, validates learning content and Markdown, expands includes, and composes complete-document
   Markdown.
+- [pipeline/build_lib/syllabus_numbering.py](../pipeline/build_lib/syllabus_numbering.py) derives
+  section numbers from each manifest for the MkDocs hook and complete-document composer. It uses
+  Python-Markdown to retain the heading IDs resolved from the original titles.
 - [pipeline/build_lib/syllabus_rendering.py](../pipeline/build_lib/syllabus_rendering.py) renders,
   verifies, stages, and publishes DOCX and PDF artifacts.
 - `pipeline/build_lib/table_layouts.py` classifies the closed set of syllabus tables and calculates
@@ -153,6 +170,10 @@ MkDocs reads `site_docs/`, calls
 colors and expand authorized fragments, applies the Material theme, repository overrides, custom
 CSS and JavaScript, and copies downloads and assets into `site/`. `mkdocs.yml` owns navigation,
 hook registration, theme configuration, social links, and the public site URL.
+
+For Spring 2027, the hook adds the manifest-derived numbers to article headings and course,
+policy, and student resources contents links. It checks that a shared page has the same number
+in every course that includes it.
 
 The MkDocs hook injects a website-only Markdown tree processor configured from the canonical
 `site_url`. During static page generation, it leaves site navigation, anchors, downloads, and
@@ -183,7 +204,9 @@ document anchors, removes web-only controls, and the rendering library sends por
 Pandoc. A Pandoc AST filter translates explicit document-image width metadata at that renderer
 boundary. The tracked
 `pipeline/syllabus_reference.docx` owns Word styles. Python post-processing adds metadata,
-language, and semantic table properties before output verification.
+language, and semantic table properties before output verification. It adds linked page
+references in the contents. For numbered syllabi, it removes the list bullets from those entries
+and starts the syllabus body on a new page.
 Table post-processing reruns the shared content calculation over the Word cells so DOCX does not
 maintain a parallel width map. Exact-header series use the same combined demand and therefore the
 same Word column widths as each other.

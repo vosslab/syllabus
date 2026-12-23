@@ -23,6 +23,7 @@ history. Those belong in the appropriate technical documentation or changelog.
   second-person "you" language.
 - Give each course landing page a clear, clickable table of contents so students can find what
   they need quickly.
+- I want numbered headings in the Spring 2027 syllabi.
 - Treat source page filenames as the concise instructor titles used for generated-document
   navigation. Keep the Markdown headings as student-facing titles, and derive the instructor
   titles mechanically instead of maintaining a separate mapping.
@@ -89,9 +90,9 @@ history. Those belong in the appropriate technical documentation or changelog.
 - Keep McNair Scholars separate from TRIO SSS: McNair supports research and graduate-school
   preparation, while TRIO SSS supports undergraduate persistence. Include the Chicago STEM Center
   as a study, tutoring, technology, and community space in AUD 835.
-- The future Schaumburg campus section should include Megan Hoppe (they/them), its Research and
-  Instruction Librarian, and their help with materials, research skills, and individual or group
-  research. Keep temporary events out of shared resources until their scope is decided.
+- Include Megan Hoppe (they/them), Schaumburg's Research and Instruction Librarian, and their
+  help with materials, research skills, and individual or group research in the campus guide.
+  Keep temporary events out of shared resources until their scope is decided.
 - Departmental peer tutoring supports selected introductory and lower-level sciences, not my
   current 300- or 400-level courses. Keep schedules in Blackboard and advertise confirmed Spring
   tutor openings to strong upper-level undergraduates.
@@ -116,11 +117,17 @@ history. Those belong in the appropriate technical documentation or changelog.
 - BIOL 318/418 is a hybrid course based at the Schaumburg campus, with one in-person meeting hour
   and mostly self-paced Google Sheets tutorials. BIOL 480 is a videoconferenced lecture connecting
   Chicago and Schaumburg classrooms and uses a discussion-flipped format.
-- Automatically graded assignments return scores on the assessment platform. Blackboard is only
-  for course information and the gradebook, not graded work; transfer scores there at midterm and
-  semester end. Keep directions neutral until I choose LibreTexts ADAPT or my PLE.
+- My policies change from semester to semester. When using older syllabi for policy evidence,
+  Fall 2026 policies are likely more current than Spring 2026 policies.
+- For Fall 2026, use the assessment platform for graded work and automatic scoring. Use
+  Blackboard for course information and the gradebook. Transfer scores there at midterm and
+  semester end.
 - I am still choosing the assignment platform for all three Fall 2026 courses and am trying to
   build my own. I will not know the platform until after Labor Day at the earliest.
+- For Spring 2027, I plan to try my experimental Peptidyle Learning Engine (PLE) for assignments.
+  Blackboard Ultra assignments are my fallback. Leave LibreTexts ADAPT out of the Spring courses.
+- All my Spring 2027 classes meet in person. I use Zoom only for office hours.
+- In Spring 2027, all my quizzes and exams will be face-to-face again.
 - I spend about the first hour of each course reviewing the syllabus, shared course policies, and
   student resources. Use that review and students' confirmation of awareness for the department
   acknowledgment item; do not turn it into a contract or platform-dependent graded activity.

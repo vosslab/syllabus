@@ -4,7 +4,8 @@ I teach Cellular and Molecular Biology, Biochemistry, and Experimental Methods i
 and Biotechnology at Roosevelt University. The spring semester runs from January 19 through
 May 10, 2027.
 
-These syllabi are preliminary. Course points and detailed schedules are still being confirmed.
+These preliminary syllabi include lecture dates with planned topics, and lab meeting dates with
+a proposed order of activities. I am still confirming course point plans and assessment deadlines.
 
 ## Choose a course
 
@@ -14,6 +15,8 @@ These syllabi are preliminary. Course points and detailed schedules are still be
 
 - [Important dates and deadlines](spring_2027/shared/IMPORTANT_DATES.md) lists registration
   and withdrawal dates.
+- [Schaumburg campus guide](spring_2027/shared/SCHAUMBURG.md) gives directions to classrooms,
+  faculty offices and the main desk.
 - [Dr. Voss course policies](spring_2027/shared/policies/index.md) explains grading, absences,
   extensions and accommodations.
 - [Help and student services](spring_2027/shared/STUDENT_RESOURCES.md) lists contacts for advising,

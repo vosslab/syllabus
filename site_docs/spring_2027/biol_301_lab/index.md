@@ -4,7 +4,8 @@ In the lab, students learn to use a micropipette, measure protein concentration,
 agarose gel and explain what their results show. Students also give a short talk about a
 tool or technique a molecular or cellular biologist uses to answer a question.
 
-**Preliminary Spring 2027 syllabus.** Assignment points and dates are pending.
+**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, assignment
+deadlines and which activity goes with each lab date.
 
 ## Find what you need { #course-contents }
 
@@ -22,15 +23,22 @@ tool or technique a molecular or cellular biologist uses to answer a question.
   <span class="course-page-links__description">Notebook checks, worksheets, reports, presentations
   and the lab practical.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Lab topics and activities.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Tuesday lab dates and the proposed order of
+  activities.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
+- [<span class="course-page-links__title">University dates</span>
+  <span class="course-page-links__description">Registration, holidays and withdrawal
+  deadlines.</span>](../shared/IMPORTANT_DATES.md)
 - [<span class="course-page-links__title">Help and student services</span>
   <span class="course-page-links__description">Advising, tutoring, counseling and technology
   help.</span>](../shared/STUDENT_RESOURCES.md)
 - [<span class="course-page-links__title">Required lecture section</span>
   <span class="course-page-links__description">BIOL 301-20A meets Tuesday and Thursday in SCH 612.</span>](../biol_301_lecture/index.md)
+- [<span class="course-page-links__title">Schaumburg campus guide</span>
+  <span class="course-page-links__description">Directions to SCH 552, faculty offices and the main
+  desk.</span>](../shared/SCHAUMBURG.md)
 
 </nav>
 

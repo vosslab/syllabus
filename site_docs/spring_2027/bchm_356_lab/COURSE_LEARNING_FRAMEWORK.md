@@ -25,10 +25,11 @@ Students completing this course will be able to:
 
 - Relate enzyme assay results to enzyme activity and explain what an enzyme kinetics experiment
   measures.
-- Connect the properties of a protein to methods used to isolate and analyze it.
+- Connect the properties of a protein to the methods used to isolate, separate and characterize it
+  in the Lactalbumin series.
 - Compare biochemical techniques and explain why a particular method suits a question.
-- Describe data in words and present them in numbered, labeled figures and tables with appropriate
-  units.
+- Describe observed results in words and present them in numbered, labeled figures and tables with
+  appropriate units.
 - Interpret results, discuss sources of error and say what conclusions the data support.
 - Find and cite papers on a biochemical technique and explain its uses in a presentation classmates
   can follow.
@@ -37,7 +38,8 @@ Students completing this course will be able to:
 
 Overall, this course aims to accomplish:
 
-- A habit of arriving prepared and keeping a clear record of the lab work.
+- A habit of arriving prepared and keeping a lab notebook that students can use to interpret results
+  across meetings.
 - Confidence using chemical principles to reason about biological questions.
 - A better sense of what different biochemical methods measure and where their results have limits.
 - Care with quantitative results, units and the quality of evidence behind a conclusion.

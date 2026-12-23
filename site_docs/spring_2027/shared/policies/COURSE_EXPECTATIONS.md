@@ -18,14 +18,17 @@ I'll adjust the pace to the class, explain difficult ideas and answer questions 
 and labs. I want everyone to have a chance to speak and to get a respectful hearing.
 
 When I use lecture slides, I'll post a preview in Blackboard before class and the full slides
-afterward. I'll give feedback on graded work and work with students on their course goals.
+within 36 hours after class. I'll give feedback on graded work and work with students on their
+course goals.
 [Instructor information](../INSTRUCTOR_INFORMATION.md) lists my usual response times.
 
 ## Feedback timing
 
+Automatically graded assignments show scores on the platform after each submission. I transfer
+scores from outside Blackboard to the official gradebook at midterm and at the end of the semester.
+
 I release quiz and exam scores and review materials after the testing window closes for the
-whole class when the course uses timed assessments. That includes extra time for approved
-make-ups and accommodations.
+whole class, including the time allowed for approved make-ups and accommodations.
 
 ## Classroom expectations
 

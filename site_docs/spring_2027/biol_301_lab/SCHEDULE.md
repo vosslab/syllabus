@@ -1,9 +1,24 @@
 # Dates and topics
 
-This is the lab topic outline. Spring 2027 lab activity dates and assignment deadlines are
-pending. See [University important dates](../shared/IMPORTANT_DATES.md) for semester deadlines.
+The lab meets in person on Tuesdays from 1:30 to 4:30 p.m. in SCH 552. The first lab is
+January 19 and the last regular lab is April 27.
+
+## Regular lab meetings
+
+| Month | Tuesdays |
+| --- | --- |
+| January | 19, 26 |
+| February | 2, 9, 16, 23 |
+| March | 9, 16, 23, 30 |
+| April | 6, 13, 20, 27 |
+
+Spring Break is March 1-7. The university's final exam period is May 4-10. See
+[University important dates](../shared/IMPORTANT_DATES.md) for semester deadlines.
 
 ## Lab topics
+
+The topic sequence is preliminary. Dates for individual activities, presentations and
+assessments will be announced.
 
 1. Dilutions lecture
 2. Pipetting techniques and lab check-in

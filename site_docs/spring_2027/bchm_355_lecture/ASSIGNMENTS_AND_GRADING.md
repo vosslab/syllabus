@@ -2,32 +2,60 @@
 
 ## Course point plan
 
-The Spring 2027 point values, course totals, extra-credit opportunities and any requirements
-specific to BCHM 455 are pending. Check Blackboard for posted grades and see the
-[grading policy](../shared/policies/ASSESSMENT.md#grades) for the letter-grade scale.
+The final grade is based on the points a student earns out of the points available. The
+[grading policy](../shared/policies/ASSESSMENT.md#grades) explains the letter-grade scale.
+Spring 2027 point values, course totals, extra-credit opportunities and any requirements specific
+to BCHM 455 are pending. Students can find posted grades in Blackboard.
 
 ## Assignments
 
-I am still confirming Spring 2027 assignment platforms, submission instructions and deadlines,
-including whether LibreTexts ADAPT Homework will count for credit. I will post instructions
-in Blackboard.
+Blackboard will list the Spring 2027 submission instructions and deadlines.
 
-- **Blackboard Homework.** Work through problems tied to the lecture material and submit answers.
-- **LibreTexts ADAPT Homework.** Practice solving biochemistry problems.
-- **Protein Images.** Students make their own image of the assigned protein structure and
-  answer questions about the protein. I have used UCSF Chimera for the images and Google Forms
-  for the questions.
-- **Student Profile.** Students submit a photo showing their face and answer questions about
-  career goals, their favorite biology subject, hopes and concerns about the course, a favorite
-  local restaurant and something interesting they did over break. This helps me put names to faces.
-- **Discord Signup.** Join the course Discord server.
-- **DNA Videos Evaluation Form.** Watch the assigned films on the history of DNA structure and
-  evaluate them in the form.
+### Lecture assignments
+
+Students solve problems on material covered in lecture, such as interpreting an enzyme activity
+graph or predicting an amino acid's charge from its structure and the pH. These assignments
+prepare students for the kinds of questions they will see on quizzes and exams.
+
+I use Blackboard Ultra as the default place for lecture assignments. Once the Peptidyle Learning
+Engine (PLE) is ready, I plan to try it for one low-stakes assignment. If PLE is unavailable,
+students use Blackboard Ultra. Before expanding the pilot, I'll check that students can open
+diagrams, save answers, return to their work, submit it and see feedback.
+I'll also check that the scores match the Blackboard gradebook.
+
+### Protein Images
+
+Students use UCSF Chimera to make their own PNG image of an assigned molecular structure and
+submit it with answers to questions about the structure. Each assignment specifies what the
+image needs to show. A particular view or color scheme can make it possible to see an ion
+channel's pore or distinguish a bound molecule from the surrounding protein. A complete
+submission includes an image that shows the requested features and answers that use the
+structure as evidence.
+
+### DNA Videos Evaluation Form
+
+Students watch the assigned films on the discovery of DNA's structure and submit the evaluation
+form. Recent offerings used *The Race for the Double Helix* (BBC, 1987) and *Secret of Photo 51*
+(NOVA, 2003). Students compare how the films portray Rosalind Franklin's work and
+the credit given to the scientists involved. Specific scenes or evidence from the films should
+support the comparison. The Spring viewing and submission instructions will be in Blackboard.
+
+### Student Profile and Discord Signup
+
+For the **Student Profile**, students submit a photo showing their face and answer questions
+about career goals, their favorite biology subject, what they hope to learn, what concerns them
+about the course, a favorite local restaurant and something interesting they did over break.
+The profile helps me put names to faces. For **Discord Signup**, students join the course server,
+where they can ask questions about lecture material and assignments.
 
 ## Quizzes and exams
 
-In Group Quizzes, students work through recent material with classmates. On exams, I ask students
-to apply the concepts and explain their reasoning. Quiz and exam dates, exam coverage and scoring
-are pending.
+Students take all quizzes and exams in person. **Group Quizzes** cover recent material and give
+students practice comparing answers and explaining their reasoning. Students complete any
+individual and group portions in class. Quiz dates, timing and scoring are pending.
+
+Past exams have included multiple-choice and matching questions that apply the same ideas from
+assignments and quizzes to new problems, along with short answers that show how students reason
+through a problem. Spring 2027 exam dates, coverage and format will be announced.
 
 <!-- assessments from syllabus.yml -->

@@ -29,6 +29,7 @@ import markdown.treeprocessors
 import build_lib.syllabus_model
 import build_lib.syllabus_content
 import build_lib.table_layouts
+import build_lib.terms
 
 
 # Generated public artifacts are documents, never executable server-side content (ASVS 5.3.1).
@@ -114,6 +115,27 @@ def configure_docx_table_widths(
 		table.columns[column_index].width = column_width
 		for cell in table.columns[column_index].cells:
 			cell.width = column_width
+	return None
+
+
+#============================================
+def compact_docx_calendar_dates(table: object) -> None:
+	"""Give the Date column's weekday, month, and day more room in Word."""
+	for cell in table.columns[0].cells:
+		properties = cell._tc.get_or_add_tcPr()
+		margins = properties.find(docx.oxml.ns.qn("w:tcMar"))
+		if margins is None:
+			margins = docx.oxml.OxmlElement("w:tcMar")
+			properties.insert_element_before(
+				margins, "w:textDirection", "w:tcFitText", "w:vAlign", "w:hideMark",
+			)
+		for edge in ("w:left", "w:right"):
+			margin = margins.find(docx.oxml.ns.qn(edge))
+			if margin is None:
+				margin = docx.oxml.OxmlElement(edge)
+				margins.append(margin)
+			margin.set(docx.oxml.ns.qn("w:w"), "30")
+			margin.set(docx.oxml.ns.qn("w:type"), "dxa")
 	return None
 
 
@@ -282,15 +304,13 @@ def configure_docx_footer(
 
 
 #============================================
-def configure_docx_contents(document: object) -> None:
-	"""Add dotted leaders and page-reference fields to the linked contents list."""
+def configure_docx_contents(
+	document: object,
+	page_reference_aliases: dict[str, str],
+	numbered_sections: bool,
+) -> None:
+	"""Format the front contents and attach page references to its links."""
 	contents_started = False
-	# LibreOffice cannot resolve these two Pandoc section bookmarks as page references. Their first
-	# subsection bookmarks occupy the same starting page and remain interoperable with Word.
-	page_reference_aliases = {
-		"course-details": "course-overview",
-		"student-resources": "academic-progress-and-learning",
-	}
 	usable_width = (
 		document.sections[0].page_width
 		- document.sections[0].left_margin
@@ -303,6 +323,8 @@ def configure_docx_contents(document: object) -> None:
 		if not contents_started:
 			continue
 		if paragraph.style.name.startswith("Heading "):
+			if numbered_sections:
+				paragraph.paragraph_format.page_break_before = True
 			break
 		hyperlink = paragraph._p.find(docx.oxml.ns.qn("w:hyperlink"))
 		if hyperlink is None:
@@ -310,6 +332,9 @@ def configure_docx_contents(document: object) -> None:
 		anchor = hyperlink.get(docx.oxml.ns.qn("w:anchor"))
 		if not anchor:
 			continue
+		if numbered_sections:
+			# The link text already carries the section number.
+			paragraph._p.get_or_add_pPr()._remove_numPr()
 		page_anchor = page_reference_aliases.get(anchor, anchor)
 		paragraph.paragraph_format.tab_stops.add_tab_stop(
 			usable_width,
@@ -334,9 +359,18 @@ def postprocess_docx(
 	document.core_properties.language = manifest.language
 	set_document_language(document, manifest.language)
 	configure_docx_footer(document, manifest)
-	configure_docx_contents(document)
+	term_dir = manifest.path.parent.parent.name
+	page_reference_aliases = {}
+	if term_dir == "fall_2026":
+		# Preserve the two same-page aliases used by the frozen Fall Word documents.
+		page_reference_aliases = {
+			"course-details": "course-overview",
+			"student-resources": "academic-progress-and-learning",
+		}
+	configure_docx_contents(document, page_reference_aliases, term_dir in build_lib.terms.NUMBERED_TERMS)
 	tables_with_content = []
 	for table in document.tables:
+		table.style = "Table"
 		if not table.rows:
 			continue
 		headers = tuple(cell.text.strip() for cell in table.rows[0].cells)
@@ -363,10 +397,9 @@ def postprocess_docx(
 					emphasize_table_row(row)
 		merge_docx_schedule_exam_cells(table, headers)
 		merge_docx_schedule_stage_cells(table, headers)
-	for table in document.tables:
-		table.style = "Table"
-		if table.rows:
-			format_table_header(table.rows[0])
+		format_table_header(table.rows[0])
+		if term_dir == build_lib.terms.ACTIVE_TERM_DIRECTORY and layout_profile.profile == "important-dates":
+			compact_docx_calendar_dates(table)
 		for row in table.rows:
 			prevent_row_split(row)
 	document.save(docx_path)

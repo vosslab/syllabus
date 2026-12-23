@@ -4,8 +4,8 @@ How does a protein's shape affect what it does? What can reaction rates tell us 
 We'll use chemistry to work through questions like these, from the properties of water and
 amino acids to the biochemistry of our senses.
 
-**Preliminary Spring 2027 syllabus.** The course point plan, exam details and assignment dates
-are pending.
+**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, quiz and exam
+dates, and assignment deadlines.
 
 ## Find what you need { #course-contents }
 
@@ -21,17 +21,23 @@ are pending.
   <span class="course-page-links__description">How we use chemistry to explain what happens in
   living systems.</span>](COURSE_LEARNING_FRAMEWORK.md)
 - [<span class="course-page-links__title">Coursework and grades</span>
-  <span class="course-page-links__description">Homework, Protein Images, quizzes and
+  <span class="course-page-links__description">Lecture assignments, Protein Images, quizzes and
   exams.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Lecture topics and university
-  deadlines.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Thursday lecture dates and planned
+  topics.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
+- [<span class="course-page-links__title">University dates</span>
+  <span class="course-page-links__description">Registration, holidays and withdrawal
+  deadlines.</span>](../shared/IMPORTANT_DATES.md)
 - [<span class="course-page-links__title">Help and student services</span>
   <span class="course-page-links__description">Where to find an advisor, tutor, counselor or help
   with technology.</span>](../shared/STUDENT_RESOURCES.md)
+- [<span class="course-page-links__title">Schaumburg campus guide</span>
+  <span class="course-page-links__description">Directions to SCH 612, faculty offices and the main
+  desk.</span>](../shared/SCHAUMBURG.md)
 
 </nav>
 

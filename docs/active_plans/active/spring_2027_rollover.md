@@ -2,8 +2,8 @@
 
 ## Purpose and repository boundary
 
-The Banner records below are the confirmed course-offering facts supplied for TERM=202720. This
-planning file preserves those facts and tracks the rollover described in [USAGE.md](../../USAGE.md).
+The tables below preserve the Banner listings supplied for TERM=202720 as of December 22, 2026.
+This planning file tracks the rollover described in [USAGE.md](../../USAGE.md).
 It is not a student-facing course source. Spring 2027 is the sole active authority; Fall 2026 is
 a frozen public archive preserving its finalized public routes, excluding the already retired
 Genetics and Biotechnology Discussion marks pages. Implementation and review status are distinct
@@ -73,8 +73,12 @@ course.
 Both sections have session dates January 19-May 10, 2027. The catalog description is: "Biological
 principles relating to cellular and subcellular levels of organization. Topics include introductory
 biochemistry, cell biology and ultrastructure, and cell physiology. Laboratory includes cloning
-methods. Lecture, laboratory, and discussion." The 301-20A notes say the Tuesday lecture meets at
-the Schaumburg campus and is accessible through Zoom.
+methods. Lecture, laboratory, and discussion." The original BIOL 301-20A notes listed Zoom access
+for Tuesday lecture at the Schaumburg campus.
+
+On December 22, 2026, Dr. Voss confirmed that all Spring classes meet in person. This supersedes
+the original BIOL 301-20A Hybrid Course attribute and Zoom note for syllabus purposes. All BIOL
+301-20A Tuesday and Thursday meetings take place in SCH 612. Zoom is available for office hours.
 
 ## Spring 2027 full-semester deadlines
 
@@ -111,7 +115,7 @@ Spring builds currently refresh only the university calendar. Register Spring po
 worksheets when confirmed; until then, retain preliminary course Markdown. Keep Spring and Fall
 worksheet IDs separate. Use the points sheet for graded work and the schedule
 for dates. For BCHM 355/455 and 356/456, check whether the graduate sections have different
-requirements or totals. For BIOL 301, keep the Tuesday Zoom option with the lecture only.
+requirements or totals.
 
 The approved term lifecycle and migration checklist are recorded below. Do not publish these
 Banner facts by copying them into the Fall 2026 pages.
@@ -121,7 +125,7 @@ Banner facts by copying them into the Fall 2026 pages.
 The goal is to move the existing course content from Google Drive into the MkDocs syllabus site,
 not to change the courses. Spring 2027 is the only active term. Its source tree is
 `site_docs/spring_2027/`, with `biol_301_lecture/`, `biol_301_lab/`, `bchm_355_lecture/`, and
-`bchm_356_lab/`. Preserve all supplied Banner offering facts and deadline detail when preparing
+`bchm_356_lab/`. Use the supplied Banner listing and deadline detail where current when preparing
 the new course sources. Use the university calendar tab `gid=1090334076` for Spring dates.
 
 Keep `site_docs/fall_2026/` as a public historical archive preserving its finalized public routes.
@@ -136,10 +140,11 @@ produce seven PDF/DOCX pairs, or 14 unique downloads, with distinct BIOL 301-20A
 existing Fall names preserved. Generated `site_docs/downloads/`, `site_docs/generated/`, `site/`,
 `output/`, and `department_checklists/` remain disposable output.
 
-Use the course documents from Google Drive as the source for Spring syllabus content. Banner
-supplied by the instructor governs logistics; the points source governs graded work when it differs
-from schedule material. Existing Spring 2024 instructor PDFs can inform migration. Do not carry
-forward old public deadlines or publish unconfirmed values. Preliminary editions can be prepared
+Use the course documents from Google Drive as the source for Spring syllabus content. Apply the
+instructor's current meeting format and use the supplied Banner facts for the remaining logistics.
+The points source governs graded work when it differs from schedule material. Existing Spring 2024
+instructor PDFs can inform migration. Do not carry forward old public deadlines or publish
+unconfirmed values. Preliminary editions can be prepared
 while course-specific details are still being confirmed. This plan records the approved scope and
 completed local preliminary migration and checks. These checks do not establish final instructor
 approval or publication. `assessments: [course_specific]` selects only the shared overview, leaving
@@ -171,3 +176,11 @@ detailed course rules in the migrated Markdown.
 - [x] **2026-12-22 - Review local output (preliminary):** completed accessibility review and ran
   2,130 pytest checks, including untracked tests. These results cover local preliminary artifacts
   only; this plan does not record instructor approval or publication.
+- [x] **2026-12-22 - Review Spring campus guide (local)** - added manifest-derived section numbering
+  and confirmed new-tab descriptions render correctly. The Spring-only Schaumburg guide directs
+  students from the public circular-drive entrance using the verified 2017 floor plan. It does not
+  assume a secondary entrance or office positions and includes desk and faculty links. The
+  [campus notes](../../TODO.md) list the directions to check on the next visit. Local evidence
+  included 2,155 pytest checks including untracked sources, and 226 PDF checklist references
+  matched their heading pages where applicable. This is separate from the earlier 2,130-check
+  result.

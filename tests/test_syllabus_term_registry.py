@@ -119,7 +119,9 @@ def test_course_specific_assessment_composes_overview_and_authored_details(
 	manifest_path = write_manifest(course_root, "Spring 2027", "BIOL 301-20A")
 	manifest = build_lib.syllabus_model.load_manifest(manifest_path, tmp_path)
 	combined = build_lib.syllabus_content.compose_markdown(manifest)
-	assert combined.count("### Assessment types") == 1
+	assert combined.count("### 1.1 Assessment types {#assessment-types}") == 1
+	assert "- [1 Assignments and Grading](#assignments-and-grading)" in combined
+	assert "## 1 Coursework and grades {#assignments-and-grading}" in combined
 	assert "https://biologyproblems.org/biochemistry/" in combined
 	assert "Course-authored assessment details." in combined
 	assert "Preliminary syllabus" in combined

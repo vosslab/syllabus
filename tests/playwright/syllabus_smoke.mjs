@@ -3,6 +3,7 @@
 // - The course lists and term downloads come from each term's shared/fragments/TERM_COURSES.md.
 //   Blackboard context comes from site_docs/index.md.
 // - Each term's shared/IMPORTANT_DATES.md includes its calendar tables.
+// - The linked route map and room directions come from Spring's shared/SCHAUMBURG.md.
 // - Main headings, prose, tables, course-contents links, and download links come from the three
 //   current and archived course landing pages.
 // - Typography, course-contents cards, and focus-visible behavior come from
@@ -56,6 +57,7 @@ const STUDENT_SERVICE_ROUTES = [
 	"/fall_2026/shared/student_services/HEALTH_IDENTITY_AND_SAFETY/",
 ];
 
+const SCHAUMBURG_ROUTE = "/spring_2027/shared/SCHAUMBURG/";
 const ROUTES = [
 	"/",
 	"/spring_2027/",
@@ -64,6 +66,7 @@ const ROUTES = [
 	"/spring_2027/shared/policies/",
 	"/spring_2027/shared/policies/ASSESSMENT/",
 	"/spring_2027/shared/STUDENT_RESOURCES/",
+	SCHAUMBURG_ROUTE,
 	"/fall_2026/",
 	"/fall_2026/shared/IMPORTANT_DATES/",
 	...COURSE_ROUTES,
@@ -175,9 +178,16 @@ async function checkExternalLinkBehavior(page, siteOrigin, route) {
 			const relTokens = new Set(link.rel.split(/\s+/).filter(Boolean));
 			const hasNewTabDescription = [...describedBy].some((descriptionId) => {
 				const description = document.getElementById(descriptionId);
+				const style = description && window.getComputedStyle(description);
+				const bounds = description?.getBoundingClientRect();
 				return (
 					description?.classList.contains("md-visually-hidden") &&
-					description.textContent.trim() === "Opens in a new tab."
+					description.textContent.trim() === "Opens in a new tab." &&
+					style.visibility === "visible" &&
+					style.display !== "none" &&
+					bounds.width > 0 && bounds.width <= 1 &&
+					bounds.height > 0 && bounds.height <= 1 &&
+					description.getAttribute("aria-hidden") !== "true"
 				);
 			});
 			if (
@@ -271,6 +281,7 @@ async function checkCourseContentsNavigation(page, siteOrigin, courseRoute) {
 	await contentsNavigation.waitFor({ state: "visible" });
 	const contentsLinks = await contentsNavigation.getByRole("link").all();
 	assert.ok(contentsLinks.length > 0, "Course contents navigation has no links");
+	const spring = SPRING_COURSES.has(courseRoute);
 	const instructorLink = contentsNavigation.getByRole("link", {
 		name: "Instructor information",
 	});
@@ -291,12 +302,18 @@ async function checkCourseContentsNavigation(page, siteOrigin, courseRoute) {
 		].map((segment) => `${courseRoute}${segment}/`),
 		`${termRoute}shared/policies/`,
 		`${termRoute}shared/STUDENT_RESOURCES/`,
+		...(spring ? [SCHAUMBURG_ROUTE] : []),
 	];
 	const destinations = [];
+	const sectionNumbers = [];
 	for (const contentsLink of contentsLinks) {
-		const title = contentsLink.locator(".course-page-links__title");
+		const title = (await contentsLink.locator(".course-page-links__title").textContent()).trim();
 		const description = contentsLink.locator(".course-page-links__description");
-		assert.ok((await title.textContent()).trim(), "Course contents link has no title");
+		assert.ok(title, "Course contents link has no title");
+		const sectionNumber = title.match(/^\d+/)?.[0];
+		if (spring) {
+			sectionNumbers.push(sectionNumber);
+		}
 		assert.ok(
 			(await description.textContent()).trim(),
 			"Course contents link has no description",
@@ -309,14 +326,39 @@ async function checkCourseContentsNavigation(page, siteOrigin, courseRoute) {
 		assert.equal(destination.origin, siteOrigin);
 		const destinationResponse = await page.request.get(destination.href);
 		assert.equal(destinationResponse.status(), 200, `${destination.pathname} did not load`);
+		if (spring && sectionNumber) {
+			const heading = await page.evaluate((html) => {
+				const destinationDocument = new DOMParser().parseFromString(html, "text/html");
+				return destinationDocument.querySelector("article h1")?.textContent;
+			}, await destinationResponse.text());
+			assert.equal(
+				heading?.trim().match(/^\d+/)?.[0],
+				sectionNumber,
+				`${destination.pathname} heading number must match its contents card`,
+			);
+		}
 		await contentsLink.focus();
 		assert.equal(
 			await contentsLink.evaluate((element) => element.matches(":focus-visible")),
 			true,
 		);
 	}
+	if (spring) {
+		assert.equal(destinations[6], `${termRoute}shared/IMPORTANT_DATES/`, `${courseRoute} must link University dates as section 7`);
+	}
 	for (const requiredPath of requiredPaths) {
 		assert.ok(destinations.includes(requiredPath), `${courseRoute} lacks a link to ${requiredPath}`);
+	}
+	if (spring) {
+		assert.deepEqual(
+			sectionNumbers.slice(0, 8),
+			["1", "2", "3", "4", "5", "6", "7", "8"],
+			`${courseRoute} must number the first eight contents cards in order`,
+		);
+		assert.ok(
+			sectionNumbers.slice(8).every((number) => number === undefined),
+			`${courseRoute} must leave cards after section 8 unnumbered`,
+		);
 	}
 	const firstLink = contentsLinks[0];
 	const firstDestination = new URL(await firstLink.getAttribute("href"), page.url());
@@ -365,6 +407,33 @@ async function checkMobileBiotechSchedule(page) {
 	for (const date of dates) {
 		assert.ok(await date.isVisible(), `Missing mobile schedule date ${await date.textContent()}`);
 	}
+}
+
+async function checkMobileSchaumburgGuide(page) {
+	const article = page.getByRole("article");
+	const map = article.locator(".schaumburg-map a img");
+	await map.waitFor({ state: "visible" });
+	assert.ok((await map.getAttribute("alt"))?.trim(), "Route map needs alternative text");
+	const mapMetrics = await map.evaluate(async (image) => {
+		await image.decode();
+		const imageBounds = image.getBoundingClientRect();
+		const articleBounds = image.closest("article").getBoundingClientRect();
+		return {
+			source: image.currentSrc,
+			destination: image.closest("a").href,
+			fits: imageBounds.left >= articleBounds.left - 1 && imageBounds.right <= articleBounds.right + 1,
+		};
+	});
+	assert.equal(mapMetrics.destination, mapMetrics.source, "Map link must open the route map");
+	assert.ok(mapMetrics.fits, "Route map must fit inside the mobile reading column");
+	const directions = await article.innerText();
+	for (const room of ["612", "550", "552", "600E", "600A", "102", "140"]) {
+		assert.match(directions, new RegExp(`\\bSCH\\s+${room}\\b`), `Missing room SCH ${room} in guide text`);
+	}
+	assert.ok(
+		await article.locator('a[href$="/schaumburg_first_floor_2017.webp"]').isVisible(),
+		"Guide must link to the full first-floor plan",
+	);
 }
 
 async function getResponsiveReadingMetrics(page, baseUrl, width) {
@@ -488,6 +557,9 @@ try {
 				if (viewport.name === "mobile" && route === "/fall_2026/biotech/SCHEDULE/") {
 					await checkMobileBiotechSchedule(page);
 				}
+				if (viewport.name === "mobile" && route === SCHAUMBURG_ROUTE) {
+					await checkMobileSchaumburgGuide(page);
+				}
 				assert.deepEqual(
 					externalFontRequests,
 					[],
@@ -521,7 +593,13 @@ try {
 		assert.ok((await article.locator("h1").textContent()).startsWith(courseCode));
 		const spring = SPRING_COURSES.has(courseRoute);
 		if (spring) {
-			assert.match(await article.innerText(), /preliminary|preview/i);
+			const articleText = await article.innerText();
+			assert.match(articleText, /preliminary|preview/i);
+			if (courseRoute === "/spring_2027/biol_301_lecture/") {
+				assert.match(articleText, /\bSCH\s+612\b/, "BIOL 301 lecture must list its classroom");
+				assert.match(articleText, /\bin[- ]person\b/i, "BIOL 301 lecture must meet in person");
+				assert.doesNotMatch(articleText, /\b(?:Zoom|hybrid)\b/i, "BIOL 301 lecture offers in-person meetings only");
+			}
 		}
 		const links = article.locator(".syllabus-downloads").getByRole("link", {
 			name: spring ? /syllabus(?: preview)? \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,

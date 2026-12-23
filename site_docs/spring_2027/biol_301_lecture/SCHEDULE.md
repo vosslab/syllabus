@@ -1,35 +1,60 @@
 # Dates and topics
 
-This is the lecture topic outline. Spring 2027 meeting-by-meeting topics, quiz and exam dates,
-and assignment deadlines are pending. See [University important dates](../shared/IMPORTANT_DATES.md)
-for semester deadlines.
+This is the preliminary Spring 2027 lecture schedule. Readings refer to *Campbell Biology*.
+Quiz and exam dates and assignment deadlines will be announced. See
+[University important dates](../shared/IMPORTANT_DATES.md) for semester deadlines.
 
-## Unit 1
+We meet in person in SCH 612 on Tuesdays from 11:00 to 11:50 a.m. and on Thursdays from
+9:30 to 10:45 a.m. and 11:00 to 11:50 a.m. Students take all quizzes and exams in person.
 
-1. Course introduction and syllabus
-2. Building blocks of life (elements and water, then carbon), chapters 2-4
-3. Macromolecules (polymers, carbohydrates, lipids and proteins), chapter 5
-4. Cells, chapters 5-6
-5. Microbiology and membranes, then a closer look at membranes, chapters 7 and 27
-6. Unit 1 Exam, chapters 2-7 and 27
+## Unit 1. Molecules and cells { #unit-1 }
 
-## Unit 2
+The first lecture is Tuesday, January 19. The Unit 1 Exam covers chapters 2-7 and 27.
 
-1. Energy, chapter 8
-2. Enzymes and glycolysis, chapters 8-9
-3. Cell energetics I (cellular respiration), chapter 9
-4. Cell energetics II (photosynthesis), chapter 10
-5. Cell communication, chapter 11
-6. Unit 2 Exam, chapters 8-11
+| Date | Lecture topics |
+| --- | --- |
+| Tue, Jan 19 | Course introduction and syllabus |
+| Thu, Jan 21 | Building blocks of life: elements and water (chapters 2-3) |
+| Tue, Jan 26 | Building blocks of life: carbon (chapter 4) |
+| Thu, Jan 28 | Macromolecules: polymers, carbohydrates, lipids and proteins (chapter 5) |
+| Tue, Feb 2 | Macromolecules: nucleic acids and chapter review (chapter 5) |
+| Thu, Feb 4 | Cells: introduction, microscopy and organelles (chapter 6) |
+| Tue, Feb 9 | Cells: cytoskeleton, cell movement and junctions (chapter 6) |
+| Thu, Feb 11 | Microbiology: bacteria and their classification (chapter 27) |
+| Tue, Feb 16 | Membranes: structure, proteins and diffusion (chapter 7) |
+| Thu, Feb 18 | Agenda to be announced |
 
-## Unit 3
+## Unit 2. Energy and cell communication { #unit-2 }
 
-1. DNA Game Show, then DNA replication, chapter 16
-2. DNA structure and genes, chapters 16-17
-3. Central dogma I (transcription and GMOs), chapter 17
-4. Central dogma II (translation), chapter 17
-5. Cancer discussion, chapter 18
-6. Prokaryotic gene expression, chapter 18
-7. Eukaryotic gene expression and viruses, chapters 18-19
-8. Viruses, chapter 19
-9. Unit 3 Exam, chapters 16-19
+The Unit 2 Exam covers chapters 8-11.
+
+| Date | Lecture topics |
+| --- | --- |
+| Tue, Feb 23 | Energy and metabolism (chapter 8) |
+| Thu, Feb 25 | Enzymes and glycolysis (chapters 8-9) |
+| Mar 1-7 | Spring Break. No classes. |
+| Tue, Mar 9 | Cell energetics I: cellular respiration and fermentation (chapter 9) |
+| Thu, Mar 11 | Cell energetics II: photosynthesis and the light reactions (chapter 10) |
+| Tue, Mar 16 | Cell energetics II: electron flow, chemiosmosis, the Calvin cycle, and C3 and C4 plants (chapter 10) |
+| Thu, Mar 18 | Cell communication: signal reception and transduction (chapter 11) |
+| Tue, Mar 23 | Cell communication: cellular responses and cell death, then Unit 2 review (chapters 8-11) |
+| Thu, Mar 25 | Agenda to be announced |
+
+## Unit 3. DNA and gene expression { #unit-3 }
+
+The Unit 3 Exam covers chapters 16-19.
+
+| Date | Lecture topics |
+| --- | --- |
+| Tue, Mar 30 | DNA Game Show, genome sizes and experiments that identified DNA as the genetic material (chapter 16) |
+| Thu, Apr 1 | DNA structure, replication, telomeres and DNA packaging (chapter 16) |
+| Tue, Apr 6 | Central dogma I: genes and transcription (chapter 17) |
+| Thu, Apr 8 | Central dogma I: GMOs and RNA processing (chapter 17) |
+| Tue, Apr 13 | Central dogma II: translation, the genetic code and tRNA (chapter 17) |
+| Thu, Apr 15 | Central dogma II: ribosomes, stages of translation and mutations. Introduction to cancer (chapters 17-18). |
+| Tue, Apr 20 | Cancer discussion: how cancer develops and spreads, types of cancer and treatment (chapter 18) |
+| Thu, Apr 22 | Prokaryotic and eukaryotic gene expression (chapter 18) |
+| Tue, Apr 27 | Post-translational processing and developmental biology (chapters 17-18) |
+| Thu, Apr 29 | Viruses and other pathogens, with discussion of *Contagion* (chapter 19) |
+
+The last regular lecture is Thursday, April 29. The university's final exam period is May 4-10.

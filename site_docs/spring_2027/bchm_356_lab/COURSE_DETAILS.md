@@ -18,9 +18,15 @@
 
 ## Course format (face-to-face)
 
-The two sections are cross-listed and meet together in the lab. Students prepare before each
-meeting, work with biochemical methods in class and use their results in worksheets and lab
-summaries. Check Blackboard for the lab manual and other course materials.
+The two sections are cross-listed and meet together in the lab. Blackboard houses the lab manual
+and preparation materials. Students read the materials before class so they can explain the purpose
+of the day's work and discuss questions with their lab partners.
+
+Students use their lab notebooks to record what they observe and what changes during the lab. In a
+series such as Lactalbumin, the record from one meeting helps explain results in the next. Students
+draw on these records for their worksheets and Lab Summaries. The Lab Technique Presentation gives
+students a chance to look beyond the methods they use in lab and explain one to the class. See
+[Coursework and grades](ASSIGNMENTS_AND_GRADING.md) for what each assignment asks students to do.
 
 ## Catalog description
 

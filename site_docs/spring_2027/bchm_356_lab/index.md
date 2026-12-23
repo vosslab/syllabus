@@ -4,8 +4,8 @@ What can an enzyme assay tell us? How can we tell what we have isolated from a m
 In this lab, students use biochemical methods to answer those questions, write up their
 results and explain a laboratory technique to the class.
 
-**Preliminary Spring 2027 syllabus.** I am still confirming the point plan, deadlines and
-detailed lab schedule.
+**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, assignment
+deadlines and which activity goes with each lab date.
 
 ## Find what you need { #course-contents }
 
@@ -24,14 +24,20 @@ detailed lab schedule.
   <span class="course-page-links__description">Weekly Lab Prep, Lab Summaries, Worksheets and
   the Lab Technique Presentation.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">The preliminary lab sequence and university
-  deadlines.</span>](SCHEDULE.md)
+  <span class="course-page-links__description">Friday lab dates and the proposed order of
+  activities.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
+- [<span class="course-page-links__title">University dates</span>
+  <span class="course-page-links__description">Registration, holidays and withdrawal
+  deadlines.</span>](../shared/IMPORTANT_DATES.md)
 - [<span class="course-page-links__title">Help and student services</span>
   <span class="course-page-links__description">Where to find academic, laboratory and technology
   support.</span>](../shared/STUDENT_RESOURCES.md)
+- [<span class="course-page-links__title">Schaumburg campus guide</span>
+  <span class="course-page-links__description">Directions to SCH 550, faculty offices and the main
+  desk.</span>](../shared/SCHAUMBURG.md)
 
 </nav>
 

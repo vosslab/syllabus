@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 738" role="img"
+     aria-labelledby="map-title map-description">
+  <title id="map-title">Walking routes at Roosevelt University's Schaumburg Campus</title>
+  <desc id="map-description">
+    North is up. Enter from the circular drive and walk past SCH 102 to the information desk.
+    For SCH 612, take the first corridor to your left and turn right at its end. Pass room 614,
+    then find SCH 612 on your right. For the labs and offices, walk straight past the desk and
+    take the second corridor to your left. SCH 600 is on your left by room 601. SCH 550 and
+    SCH 552 are on your right, with SCH 550 first. Office suite SCH 600 includes Seiser in 600A
+    and Voss in 600E. Schematic, not to scale.
+  </desc>
+  <style>
+    .ink { color: #1C3431; }
+    .lecture { color: #104681; }
+    .labs { color: #00624D; }
+    .offices { color: #883B04; }
+    text { fill: currentColor; font-family: system-ui, sans-serif; font-weight: 600; }
+    .room-number { font-size: 40px; font-weight: 800; }
+    .label { font-size: 27px; }
+    .small-label { font-size: 23px; }
+    .wall { fill: none; stroke: currentColor; stroke-opacity: .60; stroke-width: 2.5; }
+    .room-fill { fill: currentColor; fill-opacity: .08; }
+    .route {
+      fill: none;
+      stroke: currentColor;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-width: 6;
+    }
+    .lab-route { stroke-dasharray: 14 10; }
+    .office-route { stroke-dasharray: 1 12; }
+    .direction { fill: currentColor; stroke: white; stroke-width: 2; }
+  </style>
+  <defs>
+    <path id="route-chevron" d="M -11,-10 11,0 -11,10 -5,0 Z"/>
+  </defs>
+
+  <rect width="740" height="738" fill="white"/>
+
+  <g id="circular-drive" class="ink">
+    <path class="room-fill" d="M 93,18 H 259 Q 241,38 241,73 A 65,65 0 0 1 111,73 Q 111,38 93,18 Z"/>
+    <path class="wall" d="M 93,18 Q 111,38 111,73 A 65,65 0 0 0 241,73 Q 241,38 259,18"/>
+    <circle cx="176" cy="72" r="40" fill="white"/>
+    <circle class="wall" cx="176" cy="72" r="40"/>
+    <circle cx="176" cy="72" r="19" fill="currentColor" opacity=".11"/>
+    <text class="label" x="263" y="85">Circular drive</text>
+  </g>
+
+  <g id="north-arrow" class="ink" text-anchor="middle">
+    <text class="small-label" x="680" y="42">N</text>
+    <path fill="currentColor" d="M 680,51 693,84 680,77 667,84 Z"/>
+  </g>
+
+  <g id="floor-plan" class="ink">
+    <!-- Main hall, with a wider lobby at the information desk. -->
+    <path class="room-fill" d="M 36,193 H 144 V 284 Q 125,293 125,317 H 36 Z"/>
+    <path class="wall" d="M 144,193 H 36 V 317 H 125 M 36,267 H 144"/>
+    <path class="room-fill" d="M 208,193 H 665 V 284 H 208 Z"/>
+    <path class="wall" d="M 208,193 H 665 V 284 H 208 V 193 M 328,193 V 284
+                          M 441,193 V 284 M 555,193 V 284"/>
+    <path class="wall" d="M 144,180 H 160 M 192,180 H 208 M 144,180 V 283
+                          Q 125,296 125,317 Q 125,338 145,349 V 568 M 208,180 V 193"/>
+    <path class="wall" d="M 208,506 V 350"/>
+
+    <!-- Office suite and courtyard between the two cross corridors. -->
+    <path class="wall" d="M 208,350 H 241 M 208,506 H 241 M 416,350 H 660"/>
+    <path class="room-fill offices" d="M 241,350 H 416 V 493 H 241 Z"/>
+    <path class="wall" d="M 241,350 H 416 V 493 H 372 M 273,493 H 241 V 350"/>
+    <path class="wall" d="M 273,493 V 499 Q 322,530 372,499 V 493"/>
+    <rect x="426" y="374" width="121" height="118" rx="5" fill="currentColor" fill-opacity=".09"/>
+    <rect x="432" y="380" width="109" height="106" rx="3" class="wall"/>
+    <path class="wall" d="M 655,350 H 556 V 506 H 655 M 556,424 H 655
+                          M 655,350 V 369 M 655,394 V 447 M 655,478 V 506"/>
+    <path class="room-fill lecture" d="M 557,425 H 654 V 505 H 557 Z"/>
+
+    <!-- The two labs border a shared recess off the lower cross corridor. -->
+    <path class="wall" d="M 665,284 H 712 V 568 H 665 M 416,506 H 556 M 208,568 H 377"/>
+    <path class="room-fill labs" d="M 377,581 H 665 V 673 H 377 Z"/>
+    <path class="wall" d="M 377,568 V 673 H 665 V 568 M 377,581 H 435 M 463,581 H 577
+                          M 605,581 H 665 M 521,581 V 673"/>
+  </g>
+
+  <g id="shared-route" class="ink">
+    <path class="route" d="M 176,158 V 311"/>
+    <use href="#route-chevron" class="direction" transform="translate(176 238) rotate(90)"/>
+    <circle cx="176" cy="317" r="11" fill="currentColor" stroke="white" stroke-width="3"/>
+  </g>
+
+  <g id="route-to-612" class="lecture">
+    <path class="route" d="M 186,317 H 680 Q 686,317 686,323 V 452 Q 686,461 677,461 H 665"/>
+    <use href="#route-chevron" class="direction" transform="translate(384 317)"/>
+    <use href="#route-chevron" class="direction" transform="translate(686 405) rotate(90)"/>
+    <use href="#route-chevron" class="direction" transform="translate(663 461) rotate(180)"/>
+  </g>
+
+  <g id="route-to-labs" class="labs">
+    <path class="route lab-route" d="M 176,328 V 526 Q 176,537 187,537 H 582 Q 591,537 591,546 V 564
+                                    M 449,537 V 564"/>
+    <use href="#route-chevron" class="direction" transform="translate(176 438) rotate(90)"/>
+    <use href="#route-chevron" class="direction" transform="translate(241 537)"/>
+    <use href="#route-chevron" class="direction" transform="translate(523 537)"/>
+    <use href="#route-chevron" class="direction" transform="translate(449 569) rotate(90)"/>
+    <use href="#route-chevron" class="direction" transform="translate(591 569) rotate(90)"/>
+  </g>
+
+  <g id="route-to-offices" class="offices">
+    <path class="route office-route" d="M 322,536 V 509"/>
+    <use href="#route-chevron" class="direction" transform="translate(322 513) rotate(-90)"/>
+  </g>
+
+  <g id="map-labels" class="ink">
+    <path class="wall" d="M 193,177 216,157 H 228 M 164,325 121,354 H 103"/>
+    <text class="label" x="239" y="166">Main entrance</text>
+    <text class="small-label" x="15" y="379">Information<tspan x="15" dy="26">desk</tspan></text>
+    <text text-anchor="middle" x="90" y="219" class="small-label">SCH</text>
+    <text text-anchor="middle" x="90" y="252" font-size="35" font-weight="800">102</text>
+    <text text-anchor="middle" x="486" y="441" class="small-label">Courtyard</text>
+    <text text-anchor="middle" x="604" y="399" font-size="33">614</text>
+    <g class="lecture" text-anchor="middle">
+      <text class="small-label" x="604" y="454">SCH</text>
+      <text class="room-number" x="604" y="491">612</text>
+    </g>
+    <g class="offices" text-anchor="middle">
+      <text x="329" y="395" font-size="35" font-weight="800">SCH 600</text>
+      <text class="small-label" x="329" y="433">600A Seiser</text>
+      <text class="small-label" x="329" y="461">600E Voss</text>
+    </g>
+    <text class="small-label" x="322" y="495" text-anchor="middle">601</text>
+    <g class="labs" text-anchor="middle">
+      <text class="small-label" x="449" y="613">SCH</text>
+      <text class="room-number" x="449" y="655">550</text>
+      <text class="small-label" x="593" y="613">SCH</text>
+      <text class="room-number" x="593" y="655">552</text>
+    </g>
+  </g>
+
+  <g id="map-key" class="ink">
+    <text x="27" y="613" class="small-label">Schematic</text>
+    <text x="27" y="641" class="small-label">Not to scale</text>
+    <path class="wall" d="M 27,691 H 714"/>
+    <g class="lecture">
+      <path class="route" d="M 29,715 H 74"/>
+      <text class="small-label" x="89" y="723">Classroom</text>
+    </g>
+    <g class="labs">
+      <path class="route lab-route" d="M 276,715 H 322"/>
+      <text class="small-label" x="337" y="723">Labs</text>
+    </g>
+    <g class="offices">
+      <path class="route office-route" d="M 496,715 H 542"/>
+      <text class="small-label" x="557" y="723">Offices</text>
+    </g>
+  </g>
+</svg>

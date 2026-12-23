@@ -2,6 +2,19 @@
 
 ### Behavior or Interface Changes
 
+- Hold all Spring classes in person, including the Tuesday BIOL 301 lecture in SCH 612.
+  Blackboard carries Zoom access for office hours.
+- Number Spring syllabus sections 1 through 8 and their subsections from the manifest order
+  across the site, PDF, and Word. Keep existing heading links and leave course titles and
+  overviews unnumbered. Word contents use the section numbers and end with a page break.
+- Add the Spring website's [Schaumburg campus guide](../site_docs/spring_2027/shared/SCHAUMBURG.md)
+  with classroom and office directions, main desk and library contacts, and faculty research.
+- Restore specific Spring assignments and deliverables from the instructor's course materials.
+  The two preliminary lecture calendars list 38 topics and four open meeting slots. Each lab
+  lists 14 regular meeting dates and a separate undated topic sequence.
+- For Spring, use Blackboard Ultra assignments initially and as the fallback. Plan one low-stakes
+  BCHM 355/455 assignment in Peptidyle Learning Engine after the pilot readiness checks. Exclude
+  LibreTexts ADAPT and hold all Spring quizzes and exams face-to-face.
 - Register Spring 2027 as the sole active term with four course directories. Preserve three Fall
   courses as a frozen public archive and build all seven registered PDF/DOCX pairs together with
   14 unique filenames, including separate BIOL 301-20A and -20B downloads.
@@ -21,6 +34,12 @@
   now appear in the department review.
 
 ### Fixes and Maintenance
+
+- Visually clip shared new-tab descriptions while preserving their article and footer accessibility
+  relationships, eliminating the stray notice text at the bottom of published pages.
+- Correct the BCHM 355 DNA Videos Evaluation Form film credits to *The Race for the Double Helix*
+  (BBC, 1987) and *Secret of Photo 51* (NOVA, 2003).
+- Adjusted Word calendar date-cell padding and PDF contact pagination.
 
 - Reconciled active maintainer docs with the Spring registry, frozen archive boundary, configured
   Sheets refresh, preview commands, and seven-pair download contract. Consolidated duplicate

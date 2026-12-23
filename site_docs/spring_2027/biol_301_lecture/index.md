@@ -5,14 +5,15 @@ of water and carbon, then ask how cells use membranes, enzymes and genes to stay
 respond to their surroundings. In the CREATE Writing Assignment, students spend the semester
 working through a research paper one figure at a time.
 
-**Preliminary Spring 2027 syllabus.** Assignment points and dates are pending.
+**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, quiz and exam
+dates, and assignment deadlines.
 
 ## Find what you need { #course-contents }
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
 
 - [<span class="course-page-links__title">Course information</span>
-  <span class="course-page-links__description">Class meetings, Tuesday Zoom option and the
+  <span class="course-page-links__description">Class meetings and the
   Campbell Biology textbook.</span>](COURSE_DETAILS.md)
 - [<span class="course-page-links__title">Instructor information</span>
   <span class="course-page-links__description">Office hours and ways to reach me.</span>](../shared/INSTRUCTOR_INFORMATION.md)
@@ -23,16 +24,22 @@ working through a research paper one figure at a time.
   <span class="course-page-links__description">Exams, quizzes, assignments and the six CREATE
   Writing Assignment steps.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Lecture topics and Campbell Biology
+  <span class="course-page-links__description">Lecture dates, planned topics and Campbell Biology
   chapters.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, extensions, accommodations and
   academic integrity.</span>](../shared/policies/index.md)
+- [<span class="course-page-links__title">University dates</span>
+  <span class="course-page-links__description">Registration, holidays and withdrawal
+  deadlines.</span>](../shared/IMPORTANT_DATES.md)
 - [<span class="course-page-links__title">Help and student services</span>
   <span class="course-page-links__description">Advising, tutoring, counseling and technology
   help.</span>](../shared/STUDENT_RESOURCES.md)
 - [<span class="course-page-links__title">Required lab section</span>
   <span class="course-page-links__description">BIOL 301-20B meets Tuesday in SCH 552.</span>](../biol_301_lab/index.md)
+- [<span class="course-page-links__title">Schaumburg campus guide</span>
+  <span class="course-page-links__description">Directions to SCH 612, faculty offices and the main
+  desk.</span>](../shared/SCHAUMBURG.md)
 
 </nav>
 
@@ -45,7 +52,7 @@ working through a research paper one figure at a time.
 | Section | BIOL 301-20A |
 | Meeting | Tuesday and Thursday, 11:00-11:50 a.m.<br>Thursday, 9:30-10:45 a.m. |
 | Location | SCH 612, Schaumburg campus |
-| Format | In person with a Tuesday lecture Zoom option |
+| Format | In-person lectures, quizzes and exams |
 | Session | January 19-May 10, 2027 |
 | Credit hours | 3.0 |
 

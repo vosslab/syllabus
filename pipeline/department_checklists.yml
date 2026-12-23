@@ -30,7 +30,7 @@ items:
     evidence:
       - label: Instructor information
         path: ../shared/INSTRUCTOR_INFORMATION/
-    note: The physical office is SCH 600E. Blackboard carries Zoom access instructions.
+    note: The physical office is SCH 600E. Blackboard lists Zoom access for office hours.
   - id: primary_contact
     group: Required - Instructor and program information
     label: Primary contact
@@ -134,7 +134,7 @@ items:
     evidence:
       - label: Preliminary course schedule
         path: SCHEDULE/
-    note: The schedule outlines course topics. Confirm the final week-by-week sequence and dates.
+    note: The schedule lists regular meeting dates and preliminary topics. Confirm the final sequence and assessment dates.
   - id: core_attributes
     group: Required - Course information
     label: CORE attributes, as applicable
@@ -215,7 +215,10 @@ items:
         path: ASSIGNMENTS_AND_GRADING/
       - label: Feedback timing
         path: ../shared/policies/COURSE_EXPECTATIONS/#feedback-timing
-    note: The shared policy describes feedback after timed assessments. Confirm course-specific feedback dates.
+    note: >-
+      Automatically graded work shows scores after submission. Scores from outside Blackboard
+      transfer at midterm and semester end. Quiz and exam feedback follows the close of the
+      testing window. Confirm course-specific feedback dates.
   - id: withdrawal_date
     group: Required - University deadlines
     label: Withdrawal date
@@ -406,11 +409,14 @@ items:
     label: Assignment submission
     status: needs_review
     evidence:
-      - label: Course expectations
-        path: ../shared/policies/COURSE_EXPECTATIONS/
+      - label: Online course tools
+        path: ../shared/policies/COURSE_DELIVERY/#online-course-tools
       - label: Coursework and grades
         path: ASSIGNMENTS_AND_GRADING/
-    note: Confirm how students will submit each type of graded work.
+    note: >-
+      Blackboard Ultra handles online assignments initially and if Peptidyle Learning Engine
+      is unavailable. BCHM 355/455 plans one low-stakes pilot assignment after the readiness
+      checks. Quizzes and exams are in person. Confirm submission instructions for individual assignments.
   - id: late_work
     group: Suggested - Course policies
     label: Late assignments or missed exams
@@ -426,7 +432,9 @@ items:
     evidence:
       - label: Preliminary course schedule
         path: SCHEDULE/
-    note: Confirm dated topics, activity milestones, and work due each week.
+    note: >-
+      The lecture schedules pair preliminary topics with dates. The lab schedules list regular
+      meeting dates and a separate topic sequence. Confirm topic dates, milestones, and deadlines.
   - id: schedule_disclaimer
     group: Suggested - Course schedule
     label: Schedule-change disclaimer
@@ -439,6 +447,13 @@ items:
 courses:
   - directory: biol_301_lecture
     overrides:
+      course_meetings:
+        evidence:
+          - label: Section information
+            path: COURSE_DETAILS/#section-information
+          - label: Course format
+            path: COURSE_DETAILS/#course-format
+        note: All Tuesday and Thursday lecture meetings take place in person in SCH 612.
       core_attributes:
         status: covered
         evidence:
@@ -454,7 +469,7 @@ courses:
         evidence:
           - label: Textbook and technology
             path: COURSE_DETAILS/#textbook-and-technology
-        note: The lecture identifies Blackboard and Zoom access for the Tuesday remote option.
+        note: Students use Blackboard for course information and grades.
       optional_resources:
         status: not_applicable
         evidence: []

@@ -181,6 +181,21 @@ h1 {
 	break-inside: avoid;
 }
 
+/* Keep campus safety contacts with the emergency instruction when that paragraph follows. */
+#campus-safety + ul:has(+ p) {
+	break-after: avoid;
+	break-inside: avoid;
+}
+
+#campus-safety + ul + p {
+	break-inside: avoid;
+}
+
+/* Keep the academic advisor's contact details together. */
+#academic-advising-contact + p + ul {
+	break-inside: avoid;
+}
+
 #contents {
 	string-set: section-title content(text);
 }

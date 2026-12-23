@@ -8,7 +8,7 @@ understanding a Roosevelt bill.
 - **Phone:** (866) 421-0935.
 - **Email:** [fas@roosevelt.edu](mailto:fas@roosevelt.edu).
 - **Appointments:** Email the office or use Navigate for an in-person, phone or online meeting.
-  See [Financial Aid Services](https://www.roosevelt.edu/tuition-aid/contact) for hours and Zoom.
+  See [Financial Aid Services](https://www.roosevelt.edu/tuition-aid/contact) for current hours and appointment details.
 
 ## Laker grant (student emergency fund)
 

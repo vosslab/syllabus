@@ -2,8 +2,8 @@
   <li>
     <a class="term-course-link" href="../../biol_301_lecture/">
       BIOL 301-20A - Cellular and Molecular Biology Lecture
-    </a> meets Tuesdays and Thursdays from 11:00 to 11:50 a.m. and Thursdays from 9:30 to 10:45 a.m.
-    in SCH 612. Students can also join the Tuesday lecture by Zoom.
+    </a> meets in person in SCH 612 on Tuesdays from 11:00 to 11:50 a.m. and on Thursdays from
+    9:30 to 10:45 a.m. and 11:00 to 11:50 a.m.
     <span class="term-course-downloads">
       <span>Preliminary syllabus</span>
       <a class="file-link file-link--pdf term-download-link"
