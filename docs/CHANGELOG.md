@@ -1,3 +1,10 @@
+## 2026-12-23
+
+### Behavior or Interface Changes
+
+- Expand the [BIOL 301-20A learning framework](../site_docs/spring_2027/biol_301_lecture/COURSE_LEARNING_FRAMEWORK.md)
+  to cover all three lecture units and the reasoning students practice in CREATE.
+
 ## 2026-12-22
 
 ### Behavior or Interface Changes
