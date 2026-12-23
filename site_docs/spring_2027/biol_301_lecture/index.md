@@ -5,9 +5,6 @@ of water and carbon, then ask how cells use membranes, enzymes and genes to stay
 respond to their surroundings. In the CREATE Writing Assignment, students spend the semester
 working through a research paper one figure at a time.
 
-**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, quiz and exam
-dates, and assignment deadlines.
-
 ## Find what you need { #course-contents }
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
@@ -57,19 +54,19 @@ dates, and assignment deadlines.
 | Credit hours | 3.0 |
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
-  <h2 id="complete-syllabus-downloads">Preliminary syllabus downloads</h2>
+  <h2 id="complete-syllabus-downloads">Syllabus downloads</h2>
   <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"
          href="../../downloads/Voss-BIOL_301-20A-Spring_2027-Syllabus.pdf">
-        Download the preliminary syllabus (PDF)
+        Download the syllabus (PDF)
       </a>
     </li>
     <li>
       <a class="file-link file-link--docx"
          href="../../downloads/Voss-BIOL_301-20A-Spring_2027-Syllabus.docx">
-        Download the preliminary syllabus (DOCX)
+        Download the syllabus (DOCX)
       </a>
     </li>
   </ul>

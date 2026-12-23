@@ -1,11 +1,11 @@
 # Dates and topics
 
 BCHM 355-20 and BCHM 455-20 meet together on Thursdays from 2:00 to 4:30 p.m. in SCH 612.
-The first regular lecture is planned for January 21 and the last for April 29. Quiz and exam dates
-and assignment deadlines are pending. See the
+Regular lectures run from January 21 through April 29. Check Blackboard for quiz and exam dates
+and assignment deadlines. See the
 [university dates and deadlines](../shared/IMPORTANT_DATES.md) for the Spring 2027 session.
 
-## Preliminary lecture schedule { #lecture-topics }
+## Lecture schedule { #lecture-topics }
 
 | Date | Lecture topics |
 | --- | --- |
@@ -24,6 +24,6 @@ and assignment deadlines are pending. See the
 | Thu, Apr 15 | Fatty acids, phospholipids and steroids. |
 | Thu, Apr 22 | Membrane structure and membrane proteins. |
 | Thu, Apr 29 | The biochemistry of smell, taste, touch, sight and hearing. |
-| May 4-10 | University final exam period. Course exam date and time pending. |
+| May 4-10 | University final exam period. |
 
 --8<-- "spring_2027/shared/fragments/SYLLABUS_CHANGE_NOTICE.md"

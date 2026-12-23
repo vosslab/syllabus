@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Remove publication status labels from Spring syllabi, course listings and downloads.
+  Keep open decisions in the instructor's gaps list.
 - Replace lecture participation points with attendance and require two-thirds of lecture
   days to pass. Count both BIOL 301 Thursday periods as one day.
 - Draft Spring lecture point tables with three 100-point exams and about five 20-point

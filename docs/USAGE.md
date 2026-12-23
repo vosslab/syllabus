@@ -66,7 +66,8 @@ are generated output. Regenerate them rather than editing them as content source
 2. Use current Banner logistics and apply the instructor's confirmed updates when they supersede
    earlier syllabus wording or Banner delivery notes. Confirm current dates and use the points
    source for graded work, scores and exact assignment labels when it differs from the schedule.
-   Mark unresolved details as preliminary pending confirmation. For Spring 2027, the instructor
+   Track open decisions in the instructor's review list. Keep publication status labels out
+   of course pages and downloads. For Spring 2027, the instructor
    confirmed that all lectures, labs, quizzes and exams take place in person and that Zoom is only
    for office hours. This update supersedes the earlier Banner Zoom note for the Tuesday BIOL 301
    lecture, which meets in SCH 612.

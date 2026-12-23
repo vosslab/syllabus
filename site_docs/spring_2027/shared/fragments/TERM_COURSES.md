@@ -5,13 +5,13 @@
     </a> meets in person in SCH 612 on Tuesdays from 11:00 to 11:50 a.m. and on Thursdays from
     9:30 to 10:45 a.m. and 11:00 to 11:50 a.m.
     <span class="term-course-downloads">
-      <span>Preliminary syllabus</span>
+      <span>Syllabus</span>
       <a class="file-link file-link--pdf term-download-link"
          href="../../../downloads/Voss-BIOL_301-20A-Spring_2027-Syllabus.pdf"
-         aria-label="BIOL 301-20A - Cellular and Molecular Biology Lecture preliminary syllabus (PDF)">PDF</a>
+         aria-label="BIOL 301-20A - Cellular and Molecular Biology Lecture syllabus (PDF)">PDF</a>
       <a class="file-link file-link--docx term-download-link"
          href="../../../downloads/Voss-BIOL_301-20A-Spring_2027-Syllabus.docx"
-         aria-label="BIOL 301-20A - Cellular and Molecular Biology Lecture preliminary syllabus (DOCX)">DOCX</a>
+         aria-label="BIOL 301-20A - Cellular and Molecular Biology Lecture syllabus (DOCX)">DOCX</a>
     </span>
   </li>
   <li>
@@ -19,13 +19,13 @@
       BIOL 301-20B - Cellular and Molecular Biology Laboratory
     </a> meets Tuesday, 1:30-4:30 p.m. in SCH 552. Students register for both BIOL 301 sections.
     <span class="term-course-downloads">
-      <span>Preliminary syllabus</span>
+      <span>Syllabus</span>
       <a class="file-link file-link--pdf term-download-link"
          href="../../../downloads/Voss-BIOL_301-20B-Spring_2027-Syllabus.pdf"
-         aria-label="BIOL 301-20B - Cellular and Molecular Biology Laboratory preliminary syllabus (PDF)">PDF</a>
+         aria-label="BIOL 301-20B - Cellular and Molecular Biology Laboratory syllabus (PDF)">PDF</a>
       <a class="file-link file-link--docx term-download-link"
          href="../../../downloads/Voss-BIOL_301-20B-Spring_2027-Syllabus.docx"
-         aria-label="BIOL 301-20B - Cellular and Molecular Biology Laboratory preliminary syllabus (DOCX)">DOCX</a>
+         aria-label="BIOL 301-20B - Cellular and Molecular Biology Laboratory syllabus (DOCX)">DOCX</a>
     </span>
   </li>
   <li>
@@ -33,13 +33,13 @@
       BCHM 355/455 - Biochemistry
     </a> meets Thursday, 2:00-4:30 p.m. in SCH 612. The undergraduate and graduate sections meet together.
     <span class="term-course-downloads">
-      <span>Preliminary syllabus</span>
+      <span>Syllabus</span>
       <a class="file-link file-link--pdf term-download-link"
          href="../../../downloads/Voss-BCHM_355_455-Spring_2027-Syllabus.pdf"
-         aria-label="BCHM 355/455 - Biochemistry preliminary syllabus (PDF)">PDF</a>
+         aria-label="BCHM 355/455 - Biochemistry syllabus (PDF)">PDF</a>
       <a class="file-link file-link--docx term-download-link"
          href="../../../downloads/Voss-BCHM_355_455-Spring_2027-Syllabus.docx"
-         aria-label="BCHM 355/455 - Biochemistry preliminary syllabus (DOCX)">DOCX</a>
+         aria-label="BCHM 355/455 - Biochemistry syllabus (DOCX)">DOCX</a>
     </span>
   </li>
   <li>
@@ -47,13 +47,13 @@
       BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology
     </a> meets Friday, 10:00 a.m.-1:55 p.m. in SCH 550. The undergraduate and graduate sections meet together.
     <span class="term-course-downloads">
-      <span>Preliminary syllabus</span>
+      <span>Syllabus</span>
       <a class="file-link file-link--pdf term-download-link"
          href="../../../downloads/Voss-BCHM_356_456-Spring_2027-Syllabus.pdf"
-         aria-label="BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology preliminary syllabus (PDF)">PDF</a>
+         aria-label="BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology syllabus (PDF)">PDF</a>
       <a class="file-link file-link--docx term-download-link"
          href="../../../downloads/Voss-BCHM_356_456-Spring_2027-Syllabus.docx"
-         aria-label="BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology preliminary syllabus (DOCX)">DOCX</a>
+         aria-label="BCHM 356/456 - Experimental Methods in Biochemistry and Biotechnology syllabus (DOCX)">DOCX</a>
     </span>
   </li>
 </ul>

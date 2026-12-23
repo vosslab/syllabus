@@ -14,12 +14,11 @@ dates.
 | March | 12, 19, 26 |
 | April | 2, 9, 16, 23, 30 |
 
-## Preliminary lab sequence
+## Lab sequence
 
-The list below shows an earlier semester's sequence. After the first few planned labs,
-student interests help determine which experiments we do. Some Fridays include both the
-end of one experiment and preparation for the next. Spring dates for specific activities
-and assignment deadlines are still pending.
+The sequence below shows how a series of experiments can build on one another. After
+the first few labs, student interests help determine which experiments we do. Some
+Fridays we finish one experiment and prepare for the next.
 
 1. Dilutions Lecture
 2. Pipetting techniques (lab check-in)

@@ -17,8 +17,7 @@ Spring Break is March 1-7. The university's final exam period is May 4-10. See
 
 ## Lab topics
 
-The topic sequence is preliminary. Dates for individual activities, presentations and
-assessments will be announced.
+I'll announce dates for lab activities, presentations and assessments in class and on Blackboard.
 
 1. Dilutions lecture
 2. Pipetting techniques and lab check-in

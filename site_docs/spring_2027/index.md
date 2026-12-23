@@ -1,8 +1,6 @@
 # Spring 2027
 
-The semester runs from January 19 through May 10, 2027. These preliminary syllabi include lecture
-dates with planned topics, and lab meeting dates with a proposed order of activities. I am still
-confirming course point plans and assessment deadlines.
+The semester runs from January 19 through May 10, 2027.
 
 ## Courses
 

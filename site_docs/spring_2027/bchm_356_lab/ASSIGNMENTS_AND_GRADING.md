@@ -5,7 +5,7 @@
 BCHM 355/455 lecture and BCHM 356/456 lab are separate courses. I grade them separately
 and cannot combine their grades.
 
-Weekly Lab Prep is worth 5 points per lab. Assignment counts and other point values are pending.
+Weekly Lab Prep is worth 5 points per lab. Check Blackboard for assignment points and due dates.
 Blackboard is the official gradebook. The
 [grading policy](../shared/policies/ASSESSMENT.md#grades) explains how I round percentages and
 assign letter grades.
@@ -66,10 +66,10 @@ Worksheets ask students to apply lab concepts and interpret data. In a quantitat
 identify what the result represents and include the units. When a question asks for an
 interpretation, use the observations or data in the worksheet to explain the answer.
 
-## Student Profile and Discord Registration { #course-setup-credit-pending }
+## Student Profile and Discord Registration
 
 For the **Student Profile**, students submit a photo and answer a few questions so I can put
 names to faces. For **Discord Registration**, students register for Discord and join the course
-server. I am still confirming whether these assignments count for credit this term.
+server.
 
 <!-- assessments from syllabus.yml -->

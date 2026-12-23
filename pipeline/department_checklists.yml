@@ -132,9 +132,9 @@ items:
     label: Course schedule
     status: needs_review
     evidence:
-      - label: Preliminary course schedule
+      - label: Course schedule
         path: SCHEDULE/
-    note: The schedule lists regular meeting dates and preliminary topics. Confirm the final sequence and assessment dates.
+    note: The schedule lists regular meeting dates and topics. Confirm the final sequence and assessment dates.
   - id: core_attributes
     group: Required - Course information
     label: CORE attributes, as applicable
@@ -203,7 +203,7 @@ items:
     label: Major due dates
     status: needs_review
     evidence:
-      - label: Preliminary course schedule
+      - label: Course schedule
         path: SCHEDULE/
     note: Confirm the Spring deadlines for major assignments and assessments.
   - id: feedback_dates
@@ -419,8 +419,8 @@ items:
         path: ASSIGNMENTS_AND_GRADING/
     note: >-
       Blackboard Ultra handles online assignments initially and if Peptidyle Learning Engine
-      is unavailable. BCHM 355/455 plans one low-stakes pilot assignment after the readiness
-      checks. Quizzes and exams are in person. Submission instructions vary by assignment.
+      is unavailable. BCHM 355/455 may use PLE for one low-stakes assignment. Quizzes and
+      exams are in person. Submission instructions vary by assignment.
   - id: late_work
     group: Suggested - Course policies
     label: Late assignments or missed exams
@@ -434,10 +434,10 @@ items:
     label: Detailed weekly course schedule
     status: needs_review
     evidence:
-      - label: Preliminary course schedule
+      - label: Course schedule
         path: SCHEDULE/
     note: >-
-      The lecture schedules pair preliminary topics with dates. The lab schedules list regular
+      The lecture schedules pair topics with dates. The lab schedules list regular
       meeting dates and a separate topic sequence. Confirm topic dates, milestones, and deadlines.
   - id: schedule_disclaimer
     group: Suggested - Course schedule
@@ -452,7 +452,7 @@ courses:
   - directory: biol_301_lecture
     overrides:
       assignment_points:
-        note: The draft estimates 544 points. Confirm the final values against the Spring points sheet.
+        note: The point plan estimates 544 points. Confirm the final values against the Spring points sheet.
       attendance:
         evidence:
           - label: Lecture attendance
@@ -566,7 +566,7 @@ courses:
         note: >-
           Only BCHM 355 students receive 1 bonus point on every quiz. BCHM 355 and 455 have
           separate exam curves. BCHM 355 students can complete graduate assignments for
-          bonus points. The draft estimates 577 points. Confirm values against the Spring points sheet.
+          bonus points. The point plan estimates 577 points. Confirm values against the Spring points sheet.
   - directory: bchm_356_lab
     overrides:
       late_work:

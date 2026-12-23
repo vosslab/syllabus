@@ -4,9 +4,6 @@ In the lab, students learn to use a micropipette, measure protein concentration,
 agarose gel and explain what their results show. Students also give a short talk about a
 tool or technique a molecular or cellular biologist uses to answer a question.
 
-**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, assignment
-deadlines and which activity goes with each lab date.
-
 ## Find what you need { #course-contents }
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
@@ -23,7 +20,7 @@ deadlines and which activity goes with each lab date.
   <span class="course-page-links__description">Notebook checks, worksheets, reports, presentations
   and the lab practical.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Tuesday lab dates and the proposed order of
+  <span class="course-page-links__description">Tuesday lab dates and the order of
   activities.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, accommodations and
@@ -56,19 +53,19 @@ deadlines and which activity goes with each lab date.
 | Credit hours | 2.0 |
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
-  <h2 id="complete-syllabus-downloads">Preliminary syllabus downloads</h2>
+  <h2 id="complete-syllabus-downloads">Syllabus downloads</h2>
   <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"
          href="../../downloads/Voss-BIOL_301-20B-Spring_2027-Syllabus.pdf">
-        Download the preliminary syllabus (PDF)
+        Download the syllabus (PDF)
       </a>
     </li>
     <li>
       <a class="file-link file-link--docx"
          href="../../downloads/Voss-BIOL_301-20B-Spring_2027-Syllabus.docx">
-        Download the preliminary syllabus (DOCX)
+        Download the syllabus (DOCX)
       </a>
     </li>
   </ul>

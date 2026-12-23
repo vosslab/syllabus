@@ -4,9 +4,6 @@ How does a protein's shape affect what it does? What can reaction rates tell us 
 We'll use chemistry to work through questions like these, from the properties of water and
 amino acids to the biochemistry of our senses.
 
-**Preliminary Spring 2027 syllabus.** I am still confirming the course point plan, quiz and exam
-dates, and assignment deadlines.
-
 ## Find what you need { #course-contents }
 
 <nav class="course-page-links" aria-labelledby="course-contents" markdown="1">
@@ -24,7 +21,7 @@ dates, and assignment deadlines.
   <span class="course-page-links__description">Lecture assignments, Protein Images, quizzes and
   exams.</span>](ASSIGNMENTS_AND_GRADING.md)
 - [<span class="course-page-links__title">Dates and topics</span>
-  <span class="course-page-links__description">Thursday lecture dates and planned
+  <span class="course-page-links__description">Thursday lecture dates and
   topics.</span>](SCHEDULE.md)
 - [<span class="course-page-links__title">Dr. Voss course policies</span>
   <span class="course-page-links__description">Grading, attendance, accommodations and
@@ -55,19 +52,19 @@ dates, and assignment deadlines.
 | Credit hours | 3.0 |
 
 <div class="syllabus-downloads" aria-labelledby="complete-syllabus-downloads">
-  <h2 id="complete-syllabus-downloads">Preliminary syllabus downloads</h2>
+  <h2 id="complete-syllabus-downloads">Syllabus downloads</h2>
   <p>Each file includes the course pages, policies and student resources.</p>
   <ul>
     <li>
       <a class="file-link file-link--pdf"
          href="../../downloads/Voss-BCHM_355_455-Spring_2027-Syllabus.pdf">
-        Download the preliminary syllabus (PDF)
+        Download the syllabus (PDF)
       </a>
     </li>
     <li>
       <a class="file-link file-link--docx"
          href="../../downloads/Voss-BCHM_355_455-Spring_2027-Syllabus.docx">
-        Download the preliminary syllabus (DOCX)
+        Download the syllabus (DOCX)
       </a>
     </li>
   </ul>

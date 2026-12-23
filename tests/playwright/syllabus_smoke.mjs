@@ -603,7 +603,7 @@ try {
 		const spring = SPRING_COURSES.has(courseRoute);
 		if (spring) {
 			const articleText = await article.innerText();
-			assert.match(articleText, /preliminary|preview/i);
+			assert.doesNotMatch(articleText, /\b(?:draft|preliminary|trial|pilot|preview)\b/i);
 			if (courseRoute === "/sp27/301/") {
 				assert.match(articleText, /\bSCH\s+612\b/, "BIOL 301 lecture must list its classroom");
 				assert.match(articleText, /\bin[- ]person\b/i, "BIOL 301 lecture must meet in person");
@@ -611,7 +611,7 @@ try {
 			}
 		}
 		const links = article.locator(".syllabus-downloads").getByRole("link", {
-			name: spring ? /syllabus(?: preview)? \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,
+			name: spring ? /^Download the syllabus \((PDF|DOCX)\)$/i : /complete course syllabus \((PDF|DOCX)\)$/i,
 		});
 		const term = spring ? "Spring_2027" : "Fall_2026";
 		await checkSyllabusDownloads(contentsPage, links, downloadPaths([courseCode], term), true);
@@ -630,7 +630,7 @@ try {
 	assert.match(faviconResponse.headers()["content-type"], /^image\/svg\+xml/);
 	const homeMain = homePage.getByRole("article");
 	await homeMain.getByRole("heading", { level: 1, name: "Spring 2027 course syllabi" }).waitFor();
-	await checkTermCourseList(homePage, SPRING_COURSES, "Spring_2027", "preliminary syllabus");
+	await checkTermCourseList(homePage, SPRING_COURSES, "Spring_2027", "syllabus");
 	const archiveLink = homeMain.getByRole("link", { name: "Fall 2026 archive", exact: true });
 	assert.equal(new URL(await archiveLink.getAttribute("href"), homePage.url()).pathname, "/fall_2026/");
 	const blackboardLink = homeMain.getByRole("link", {
@@ -689,7 +689,7 @@ try {
 	await termPage.waitForURL(`${staticServer.baseUrl}/sp27/301/schedule/?slide=1#unit-2`);
 	await termPage.locator("#unit-2").waitFor();
 	await termPage.goto(`${staticServer.baseUrl}/spring_2027/`);
-	await checkTermCourseList(termPage, SPRING_COURSES, "Spring_2027", "preliminary syllabus");
+	await checkTermCourseList(termPage, SPRING_COURSES, "Spring_2027", "syllabus");
 	await termPage.goto(`${staticServer.baseUrl}/fall_2026/`);
 	await checkTermCourseList(termPage, FALL_COURSES, "Fall_2026", "complete syllabus");
 	const searchResponse = await termPage.request.get(`${staticServer.baseUrl}/search/search_index.json`);

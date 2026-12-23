@@ -3,11 +3,11 @@
 ## Current syllabus build
 
 [VERSION](../VERSION) identifies the rolling publication series. Spring 2027 is the active
-syllabus term. The highlights describe the preliminary sources and the site built from them.
+syllabus term.
 
 ### Highlights
 
-- The home page and Spring overview link directly to four preliminary syllabi with PDF and
+- The home page and Spring overview link directly to four syllabi with PDF and
   Word downloads. BIOL 301 lecture and lab have separate syllabi. Course point plans and
   assessment deadlines still await confirmation.
 - Fall 2026 retains its three syllabi and downloads in a frozen public archive.

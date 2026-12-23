@@ -2,7 +2,7 @@
 
 ## Course point plan
 
-**Draft point plan.** Expect about five group quizzes. Back-to-back quizzes usually
+Expect about five group quizzes. Back-to-back quizzes usually
 count for 20 points, then 10. Assignment points vary with the number of problems.
 The estimated total excludes extra credit and bonuses.
 

@@ -1,6 +1,6 @@
 # Dates and topics
 
-This is the preliminary Spring 2027 lecture schedule. Readings refer to
+Readings refer to
 [OpenStax *Biology 2e*](https://openstax.org/details/books/biology-2e). Each range links
 to its first section.
 

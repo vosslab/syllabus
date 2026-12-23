@@ -24,6 +24,8 @@ history. Those belong in the appropriate technical documentation or changelog.
 - Give each course landing page a clear, clickable table of contents so students can find what
   they need quickly.
 - I want numbered headings in the Spring 2027 syllabi.
+- Keep draft, preliminary and trial labels out of student-facing syllabi and download links.
+  Track unfinished decisions in the instructor's gaps list.
 - BIOL 301 is undergraduate only. I message students with separate and combined grades,
   each option's credit-weighted GPA and a reply deadline. Students can choose either option.
   I recommend the higher GPA and use it if they don't reply by the deadline.

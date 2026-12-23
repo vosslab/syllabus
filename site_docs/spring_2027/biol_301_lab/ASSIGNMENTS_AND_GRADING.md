@@ -2,7 +2,7 @@
 
 ## Course point plan
 
-Daily Preparation is worth 5 points per lab. Other point values and due dates are pending.
+Daily Preparation is worth 5 points per lab. Check Blackboard for assignment points and due dates.
 
 **BIOL 301 lab has no extra credit.** Students taking both sections can earn extra credit
 in lecture only.

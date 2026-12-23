@@ -8,7 +8,7 @@ and complete PDF and DOCX syllabi from the same public course sources.
 **[Open the course syllabi on GitHub Pages](https://vosslab.github.io/syllabus/)**
 
 Students can use the public site without installing anything. The current build contains
-preliminary Spring 2027 syllabi for Cellular and Molecular Biology lecture and lab, Biochemistry,
+Spring 2027 syllabi for Cellular and Molecular Biology lecture and lab, Biochemistry,
 and Experimental Methods in Biochemistry and Biotechnology. It includes shared dates, policies,
 resources, syllabus downloads, and the three Fall 2026 courses in a frozen public archive.
 
@@ -51,11 +51,12 @@ course Markdown + shared policies + student resources + Google Sheets
 
 - [Refresh configured Google Sheets sources](docs/USAGE.md#refresh-google-sheets). Spring currently
   uses the university calendar; course worksheets await confirmation. Course directions, learning
-  frameworks, preliminary schedules, and policies live in Markdown.
+  frameworks, schedules, and policies live in Markdown.
 - Course-specific colors provide a restrained website and PDF identity; DOCX remains neutral.
 - Atkinson Hyperlegible Next is self-hosted for predictable, readable website typography.
 - Credential scanning rejects common meeting links, passcodes, and private invitations.
-- The build retains Spring's preliminary labels until the instructor confirms course details.
+- The [Spring review list](docs/active_plans/audits/spring_2027_syllabus_gaps.md) tracks open
+  decisions outside the student-facing syllabi.
 
 ## Build the student-ready site
 

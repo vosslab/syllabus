@@ -15,9 +15,8 @@ responsible for attending class and checking both RU email and Blackboard regula
 
 - **Blackboard** has course information, announcements, private course links and the official
   gradebook.
-- **Online assignments.** Students use Blackboard Ultra for online assignments unless I tell the
-  class an assignment is on my experimental Peptidyle Learning Engine (PLE). Once PLE is ready, I
-  plan to try it with one low-stakes assignment in BCHM 355/455. PLE is free for students.
+- **Online assignments.** Students use Blackboard Ultra. In BCHM 355/455, I may assign one
+  low-stakes activity on the Peptidyle Learning Engine (PLE). PLE is free for students.
 
     Online assignments begin no earlier than Week 3. Course orientation and platform setup may
     come earlier. I'll tell students where to complete and submit each assignment. If PLE is

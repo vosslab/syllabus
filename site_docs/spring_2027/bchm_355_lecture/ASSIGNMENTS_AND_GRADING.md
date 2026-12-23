@@ -9,7 +9,7 @@ The final grade is based on the points a student earns out of the points availab
 [grading policy](../shared/policies/ASSESSMENT.md#grades) explains the letter-grade scale.
 I post grades in Blackboard.
 
-**Draft point plan.** Expect about five group quizzes. Back-to-back quizzes usually
+Expect about five group quizzes. Back-to-back quizzes usually
 count for 20 points, then 10. Assignment points vary with the number of problems.
 The estimated total excludes extra credit and bonuses.
 
@@ -45,11 +45,8 @@ Students solve problems on material covered in lecture, such as interpreting an 
 graph or predicting an amino acid's charge from its structure and the pH. These assignments
 prepare students for the kinds of questions they will see on quizzes and exams.
 
-I use Blackboard Ultra as the default place for lecture assignments. Once the Peptidyle Learning
-Engine (PLE) is ready, I plan to try it for one low-stakes assignment. If PLE is unavailable,
-students use Blackboard Ultra. Before expanding the pilot, I'll check that students can open
-diagrams, save answers, return to their work, submit it and see feedback.
-I'll also check that the scores match the Blackboard gradebook.
+Use Blackboard Ultra for lecture assignments unless I direct the class to the Peptidyle
+Learning Engine (PLE). If PLE is unavailable, use Blackboard Ultra.
 
 ### Protein Images
 
@@ -80,8 +77,8 @@ where they can ask questions about lecture material and assignments.
 
 Students take all quizzes and exams in person. **Group Quizzes** cover recent material and give
 students practice comparing answers and explaining their reasoning. Students complete any
-individual and group portions in class. Quiz dates, duration and the weighting of individual
-and group scores are pending.
+individual and group portions in class. Each quiz's instructions explain the time limit
+and how the individual and group scores count.
 
 Past exams have included multiple-choice and matching questions that apply the same ideas from
 assignments and quizzes to new problems, along with short answers that show how students reason

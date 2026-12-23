@@ -107,8 +107,9 @@ for the exception for undergraduates who remain enrolled full-time.
 The Banner listing establishes course identity, section logistics, catalog descriptions,
 prerequisites, cross-listing, attributes, and fees. It does not establish the course-specific
 learning objectives, assignment names and points, exam or quiz plan, laboratory activities and
-requirements, or week-by-week schedule. Migrate those from Dr. Voss's course materials, retaining
-preliminary notices wherever current details remain unresolved. Confirm that the shared Fall 2026
+requirements, or week-by-week schedule. Migrate those from Dr. Voss's course materials. Track
+open decisions in the [Spring gaps list](../audits/spring_2027_syllabus_gaps.md).
+Confirm that the shared Fall 2026
 policies and student services remain current for Spring before reusing them.
 
 Spring builds currently refresh only the university calendar. Register Spring points and schedule
