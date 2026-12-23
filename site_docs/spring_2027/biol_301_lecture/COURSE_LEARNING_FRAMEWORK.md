@@ -8,81 +8,55 @@
 
 Students completing this course will have achieved:
 
-- A working knowledge of how the chemistry of water and carbon compounds helps explain
-  the structure and function of carbohydrates, lipids, proteins and nucleic acids.
-- An understanding of how membranes, organelles and the cytoskeleton work together to
-  move materials within a cell and between cells.
-- An understanding of how enzymes control the rates of reactions and how cells use ATP
-  to do work.
-- Practice tracing carbon and energy through cellular respiration, fermentation and
-  photosynthesis.
-- An understanding of how cells receive signals and how those signals influence cell
-  activity, division and death.
-- A working knowledge of how cells package and copy DNA, regulate gene expression and
-  make proteins.
-- An understanding of what viruses need from a host cell to reproduce.
-- Experience working through a primary research paper, figure by figure, to decide what
-  the experiments show and what question to ask next.
+- An understanding of how water and carbon chemistry shape biological molecules.
+- A working knowledge of how membranes, organelles and the cytoskeleton move materials.
+- An understanding of how enzymes speed reactions and ATP powers cellular work.
+- Practice tracing carbon and energy through respiration, fermentation and photosynthesis.
+- An understanding of how signals affect cell activity, division and death.
+- A working knowledge of DNA packaging, replication, gene regulation and protein synthesis.
+- An understanding of why viruses need a host cell to reproduce.
+- Experience reading a research paper figure by figure.
 
-## Course Learning Outcomes:
+## Learning Outcomes: { #course-learning-outcomes }
 
 Students completing this course will be able to:
 
-- Explain how water molecules surround a dissolved ion and predict how adding a polar
-  functional group affects a molecule's solubility in water.
-- Identify a carbohydrate, lipid, protein or nucleic acid from its structure and explain
-  how a feature of that structure helps the molecule do its job.
-- Choose a light or electron microscope for a particular question and explain what
-  detail the microscope needs to resolve.
-- Distinguish prokaryotic from eukaryotic cells by their internal structures and use
-  cell wall evidence to classify bacteria.
-- Trace a protein from a ribosome to its release from the cell and explain the roles
-  of the endoplasmic reticulum, Golgi apparatus and transport vesicles.
-- Predict how damage to the cytoskeleton or a cell junction would affect cell movement
-  or the passage of substances between cells.
-- Use the concentrations on either side of a membrane and the properties of its transport
-  proteins to predict whether a solute can move by diffusion or requires active transport.
-- Explain how a catalyst lowers activation energy and use reaction rates to determine
-  how an inhibitor affects enzyme activity.
-- Account for the ATP used and made in glycolysis and explain how fermentation allows
-  glycolysis to continue when oxygen is scarce.
-- Compare how mitochondria and chloroplasts build a proton gradient and predict what
-  happens to ATP production if protons leak across the membrane.
-- Trace the carbon in a sugar molecule back to carbon dioxide and explain how the light
-  reactions supply the Calvin cycle with ATP and NADPH.
-- Use evidence about which steps in a signaling pathway still work to locate a break
-  between the receptor and the cellular response.
-- Explain how scientists used experimental evidence to identify DNA as the genetic material.
-- Compare how prokaryotic and eukaryotic cells organize and package DNA and use genome
-  data to distinguish genome size from gene number.
-- Use base pairing to explain how DNA is copied and distinguish the products of DNA
-  replication, transcription and translation.
-- Follow a gene from DNA through RNA processing to a protein and use the genetic code
-  to predict how a mutation could change the amino acid sequence.
-- Compare how bacteria and eukaryotes regulate transcription and translation. Explain
-  how cells with the same DNA can make different proteins during development.
-- Explain how a mutation that disrupts control of cell division or cell death can
-  contribute to cancer.
-- Identify the parts of a virus and compare what happens to the viral DNA and the host
-  bacterium in the lytic and lysogenic cycles of a bacteriophage.
-- Explain a molecular biology result to classmates in discussion and in written class
-  and lab reports.
-- In the CREATE Writing Assignment, map the ideas in an abstract, identify the question
-  behind a figure and point to the comparison that answers it.
-- Propose a follow-up experiment and explain how two possible results would answer
-  a question the paper leaves open.
+- Explain how water surrounds an ion and how polar groups affect solubility.
+- Use structure to identify the four classes of macromolecules and explain their functions.
+- Choose a light or electron microscope based on the detail needed.
+- Distinguish prokaryotic and eukaryotic cells and classify bacteria by cell wall features.
+- Trace a protein from the ribosome through the endoplasmic reticulum and Golgi to secretion.
+- Predict how damage to the cytoskeleton or cell junctions affects movement or transport.
+- Use gradients and membrane properties to decide when transport requires energy.
+- Explain how enzymes lower activation energy.
+- Use reaction rates to determine how an inhibitor affects an enzyme.
+- Account for ATP use and production in glycolysis.
+- Explain how fermentation keeps glycolysis going when oxygen is scarce.
+- Compare how mitochondria and chloroplasts build a proton gradient.
+- Predict how a proton leak affects ATP production in mitochondria and chloroplasts.
+- Explain how the Calvin cycle uses ATP and NADPH to turn carbon dioxide into sugar.
+- Locate a break in a signaling pathway from the steps that still work.
+- Explain the experimental evidence that identified DNA as the genetic material.
+- Compare DNA packaging, genome size and gene counts in prokaryotes and eukaryotes.
+- Explain how base pairing guides DNA replication.
+- Identify the products of replication, transcription, RNA processing and translation.
+- Use the genetic code to predict how a mutation affects an amino acid sequence.
+- Compare how bacteria and eukaryotes control transcription and translation.
+- Explain how cells with the same DNA make different proteins during development.
+- Explain how mutations affecting cell division or death can contribute to cancer.
+- Identify viral structures and compare the lytic and lysogenic cycles of a bacteriophage.
+- Explain a molecular biology result in discussion and in class and lab reports.
+- Map the ideas in an abstract for the CREATE Writing Assignment.
+- Identify the question behind a figure and the comparison that answers it.
+- Propose a follow-up experiment and explain what two possible results would mean.
 
 ## Learning Goals:
 
 Overall, this course aims to accomplish:
 
-- A habit of looking at a molecule's structure for clues to what it does in a cell.
-- Confidence in working through an unfamiliar problem by following one molecule, atom
-  or signal at a time.
-- The ability to recognize a familiar mechanism in a new setting, such as the way
-  protons drive ATP production in both chloroplasts and mitochondria.
-- A habit of asking what evidence would distinguish two explanations for the same result.
-- Confidence reading a research paper closely enough to explain a figure to a classmate
-  and defend an interpretation of the data.
-- Curiosity about how discoveries in cell biology change the way we think about cancer,
-  viral infections and other questions about human health.
+- A sense of what a molecule's shape tells us about its function.
+- Confidence tackling a new problem by following one atom, molecule or signal at a time.
+- An eye for what chloroplasts and mitochondria have in common when they make ATP.
+- The habit of asking what evidence would distinguish two explanations.
+- Confidence explaining a figure to a classmate and defending an interpretation.
+- Curiosity about what cell biology can tell us about cancer and viral infections.

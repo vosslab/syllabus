@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Shorten Spring learning statements and use Learning Outcomes consistently across courses.
+  Preserve the existing heading links and the Fall 2026 wording.
 - Publish short Spring course URLs for lecture slides and preserve prior Spring links.
   See the [sharing examples](USAGE.md#share-links-in-slides).
 - Expand the [BIOL 301-20A learning framework](../site_docs/spring_2027/biol_301_lecture/COURSE_LEARNING_FRAMEWORK.md)
@@ -9,6 +11,8 @@
 
 ### Fixes and Maintenance
 
+- Draft the distinctions among objectives, outcomes and goals for instructor review in
+  [LEARNING_FRAMEWORK.md](LEARNING_FRAMEWORK.md).
 - Derive short URLs from registered semesters and course names. Include future Fall examples
   in the [sharing guide](USAGE.md#share-links-in-slides).
 

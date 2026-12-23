@@ -46,12 +46,13 @@ history. Those belong in the appropriate technical documentation or changelog.
   information is already long.
 - Give students a concise sense of who I am on the instructor-information page, but keep it limited
   and do not repeat facts that are already in the instructor table.
-- Target six bullet points each for a first draft under Learning Objectives, Course Learning
+- Keep each learning statement short and to the point.
+- Target six bullet points each for a first draft under Learning Objectives, Learning
   Outcomes, and Learning Goals, and preserve more detailed established lists when they remain
   accurate. Use `raw/` course content as evidence, not public source text.
 - Preserve `Learning Objectives:` followed by
   `Students completing this course will have achieved:`.
-- Preserve `Course Learning Outcomes:` followed by
+- Preserve `Learning Outcomes:` followed by
   `Students completing this course will be able to:`.
 - Preserve `Learning Goals:` followed by `Overall, this course aims to accomplish:`. These pairs
   distinguish the purpose and tone of each section.

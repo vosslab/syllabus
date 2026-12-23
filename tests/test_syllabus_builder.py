@@ -470,7 +470,7 @@ def test_learning_framework_requires_all_four_ordered_sections(tmp_path: pathlib
 		"## Roosevelt learning goals\n\n- Communication.\n\n"
 		"## Learning Objectives:\n\n"
 		"Students completing this course will have achieved:\n\n- Experience.\n\n"
-		"## Course Learning Outcomes:\n\n"
+		"## Learning Outcomes:\n\n"
 		"Students completing this course will be able to:\n\n- Apply knowledge.\n\n"
 		"## Learning Goals:\n\n"
 		"Overall, this course aims to accomplish:\n\n- Growth.\n",

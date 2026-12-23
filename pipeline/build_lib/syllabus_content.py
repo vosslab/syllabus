@@ -30,7 +30,7 @@ REQUIRED_LEARNING_MARKERS = (
 	"## Roosevelt learning goals",
 	"## Learning Objectives:",
 	"Students completing this course will have achieved:",
-	"## Course Learning Outcomes:",
+	"## Learning Outcomes:",
 	"Students completing this course will be able to:",
 	"## Learning Goals:",
 	"Overall, this course aims to accomplish:",
@@ -189,6 +189,9 @@ def validate_course_learning_framework(
 		)
 	marker_positions = []
 	for marker in REQUIRED_LEARNING_MARKERS:
+		# The frozen Fall 2026 syllabi retain their original heading.
+		if marker == "## Learning Outcomes:" and framework_path.parent.parent == docs_root / "fall_2026":
+			marker = "## Course Learning Outcomes:"
 		position = markdown.find(marker)
 		if position < 0:
 			raise ValueError(f"{framework_path}: missing required learning marker: {marker}")

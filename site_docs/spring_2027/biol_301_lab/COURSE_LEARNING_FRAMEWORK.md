@@ -8,15 +8,14 @@
 
 Students completing this course will have achieved:
 
-- Practice with solution preparation, dilution and the use of adjustable micropipettes.
-- Experience interpreting bands from agarose gel electrophoresis.
-- Experience collecting spectrophotometry data and reporting an unknown protein concentration
-  using a standard curve.
-- Experience with microbial culturing in the teaching lab.
+- Practice preparing solutions, making dilutions and using adjustable micropipettes.
+- Experience interpreting bands on an agarose gel.
+- Practice using absorbance and a standard curve to find an unknown protein concentration.
+- Experience with microbial cultures in the teaching lab.
 - Practice explaining results in worksheets, a presentation and a full lab report.
-- Practice explaining the purpose and tradeoffs of a lab technique to classmates.
+- Practice explaining a technique's purpose and tradeoffs to classmates.
 
-## Course Learning Outcomes:
+## Learning Outcomes: { #course-learning-outcomes }
 
 Students completing this course will be able to:
 
@@ -26,16 +25,14 @@ Students completing this course will be able to:
 - Pour, run and analyze an agarose gel.
 - Streak cells on a plate.
 - Use a spectrophotometer.
-- Present results with clearly labeled figures and tables, and explain possible errors and
-  improvements.
-- Explain why a researcher would choose a particular instrument or technique and how it
-  compares with similar methods.
+- Present results in clearly labeled figures and tables.
+- Explain possible errors and suggest improvements.
+- Compare similar techniques or instruments and explain which one fits the question.
 
 ## Learning Goals:
 
 Overall, this course aims to accomplish:
 
-- Confidence using basic lab tools and keeping a record of what happened at the bench.
-- The ability to use reliable measurements to answer a question about a sample and explain
-  where the uncertainty comes from.
-- Clear written and oral explanations of lab methods and results.
+- Confidence using basic lab tools and keeping an accurate record at the bench.
+- The ability to explain what a measurement tells us about a sample and where uncertainty arises.
+- Clear explanations of methods and results, in writing and in person.

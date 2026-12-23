@@ -355,7 +355,7 @@ items:
     label: Professional or disciplinary competencies
     status: covered
     evidence:
-      - label: Course learning outcomes
+      - label: Learning outcomes
         path: COURSE_LEARNING_FRAMEWORK/#course-learning-outcomes
     note: Course outcomes identify disciplinary analysis, communication, and application skills.
   - id: attendance

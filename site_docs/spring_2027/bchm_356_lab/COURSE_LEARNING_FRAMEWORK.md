@@ -8,41 +8,31 @@
 
 Students completing this course will have achieved:
 
-- An understanding of the chemical principles behind enzyme catalysis, protein folding and cellular
-  respiration.
-- An understanding of how the structure and function of biochemical systems relate at scales from
-  molecules to whole organisms.
-- Practice looking at familiar biological questions from the perspective of chemistry, and at
-  chemical questions from the perspective of biology.
-- An understanding of how changes in biochemistry can contribute to metabolic disease and practice
-  explaining those changes to nonscientists.
-- Practice communicating about biochemistry in group work, discussions and written assignments.
-- Stronger research, quantitative analysis and critical thinking skills.
+- An understanding of the chemistry behind enzyme catalysis, protein folding and respiration.
+- A working knowledge of structure and function in molecules and whole organisms.
+- Practice using chemistry to answer biological questions and biology to answer chemical ones.
+- Experience explaining the biochemical causes of metabolic disease to nonscientists.
+- Practice discussing biochemistry with classmates and writing about it.
+- Practice finding papers and evaluating quantitative evidence.
 
-## Course Learning Outcomes:
+## Learning Outcomes: { #course-learning-outcomes }
 
 Students completing this course will be able to:
 
-- Relate enzyme assay results to enzyme activity and explain what an enzyme kinetics experiment
-  measures.
-- Connect the properties of a protein to the methods used to isolate, separate and characterize it
-  in the Lactalbumin series.
-- Compare biochemical techniques and explain why a particular method suits a question.
-- Describe observed results in words and present them in numbered, labeled figures and tables with
-  appropriate units.
-- Interpret results, discuss sources of error and say what conclusions the data support.
-- Find and cite papers on a biochemical technique and explain its uses in a presentation classmates
-  can follow.
+- Use assay results to explain enzyme activity and what a kinetics experiment measures.
+- Explain how protein properties guide isolation, separation and analysis in the Lactalbumin series.
+- Compare methods and choose one that answers a particular question.
+- Describe results in words and in numbered, labeled figures and tables with units.
+- Explain possible errors and what conclusions the data support.
+- Find and cite papers on a technique and explain its uses to classmates in a presentation.
 
 ## Learning Goals:
 
 Overall, this course aims to accomplish:
 
-- A habit of arriving prepared and keeping a lab notebook that students can use to interpret results
-  across meetings.
-- Confidence using chemical principles to reason about biological questions.
-- A better sense of what different biochemical methods measure and where their results have limits.
-- Care with quantitative results, units and the quality of evidence behind a conclusion.
-- Clear, concise scientific writing that distinguishes what students observed from how they
-  interpret it.
-- The ability to explain why a technique is useful to people who have never worked with it.
+- The habit of preparing for lab and keeping notes that still make sense a week later.
+- Confidence using chemistry to explain a biological result.
+- A sense of which questions each method can answer.
+- The habit of checking values and units before drawing a conclusion.
+- Clear, concise writing that separates observations from interpretations.
+- Confidence explaining a technique to someone who has never used it.
