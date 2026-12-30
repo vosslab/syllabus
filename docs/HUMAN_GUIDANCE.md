@@ -156,9 +156,11 @@ history. Those belong in the appropriate technical documentation or changelog.
   to the BIOL 301 writing schedule without skipping any steps. I set the deadlines.
 - [Paper Snapshot](https://vosslab.github.io/research-paper-analyzer/) sets the W2
   article selection requirements for BIOL 301 lecture.
-- In Spring 2027, all my quizzes and exams will be face-to-face again.
+- Since 2026, I give all exams in person. Spring 2027 quizzes are also in person.
 - Students take the same quiz twice in person. For 20 questions,
   I usually allow 30 minutes individually and 20 minutes in groups.
+- I raise group quiz scores below 90% to 90% before averaging the group score with
+  each student's individual score. The minimum applies only to the group score.
 - Grade lecture attendance only, with 1 point per week. Students must attend at least
   two-thirds of lecture days to pass. BIOL 301 counts Tuesday and Thursday as half a point
   each, with both Thursday periods counted together. BCHM counts Thursday as 1 point.
@@ -171,8 +173,7 @@ history. Those belong in the appropriate technical documentation or changelog.
 - Release quiz and exam feedback after all authorized testing arrangements close. BIOL 480 also
   follows its dated project sequence.
 - My five assessment classifications are Regular Assignment, Practice Question Assignment, Bonus
-  Assignment, Quiz, and Exam. List all five in the Assessment types overview for every course;
-  face-to-face and online exams are delivery variants of Exam.
+  Assignment, Quiz, and Exam. List all five in the Assessment types overview for every course.
 - Courses with exams use Practice Question Assignments for focused preparation with selected
   challenging questions from covered material. In general, use the ten hardest questions from the
   unit as a study guide, worth 0.1 extra-credit point each and 1 point total.

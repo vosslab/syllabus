@@ -2,8 +2,10 @@
 
 ### Behavior or Interface Changes
 
+- Clarify that all exams are in person and students work independently. Describe how
+  lecture quizzes work in the shared assessment overview.
 - Explain how students take the same quiz individually and again in groups in both Spring lectures,
-  including the in-class procedure and a worked scoring example.
+  including the 90% minimum on the group score and an example of how I calculate the grade.
 
 ## 2026-12-23
 

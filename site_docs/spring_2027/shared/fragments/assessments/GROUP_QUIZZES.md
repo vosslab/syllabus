@@ -11,13 +11,13 @@ phones, books and notes put away until everyone has finished.
 a fresh copy of the same quiz. I usually allow 20 minutes for 20 questions. Each group
 turns in one set of answers.
 
-If three people picked B and one picked D, I want to hear why someone picked D. I also
-want to know why the other three picked B. A show of hands won't tell us who's right.
+**Quiz grade.** If a group scores below 90%, I raise its score to 90%. This minimum
+applies only to the group score. I then average each student's individual score with
+the group's score. Students who take only the individual quiz keep their individual score.
 
-**Quiz grade.** I average each student's score with the group's score. If a group earns
-20/20, a student who scored 14/20 alone earns **17/20** for the quiz. A classmate in
-the same group who scored 18/20 earns **19/20**. Both examples are before any bonus.
-Students who complete only the individual quiz keep their individual score.
+For example, a student earns 12/20 individually and the group earns 14/20. I raise the
+group score to **18/20**. Averaging 12/20 and 18/20 gives the student **15/20** for
+the quiz before any bonus.
 
 Quizzes cover recent lectures and readings. To prepare, work through the related
 assignments until you can explain your answers. If you expect to miss a quiz, let me
