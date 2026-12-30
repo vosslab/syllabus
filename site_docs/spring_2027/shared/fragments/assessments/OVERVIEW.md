@@ -2,9 +2,15 @@
 
 I use five types of graded work across my courses. Some courses use only a few of them.
 
-**Regular Assignment.** Students practice using the course material outside class. They can try
-again, work with classmates and ask me for help. See
-[Online course tools](../../policies/COURSE_DELIVERY.md#online-course-tools) for where to find
+**Regular Assignment.** I usually use the same Biology Problems question generators for
+regular assignments, group quizzes and exams. A quiz or exam may ask students to solve
+a new version of a problem they've already practiced on an assignment.
+
+Students work on regular assignments outside class. They can try again, work with classmates
+and ask me for help. In most of my courses, I care more about what students can master
+with practice than how quickly they can solve an unfamiliar problem.
+
+See [Online course tools](../../policies/COURSE_DELIVERY.md#online-course-tools) for where to find
 online assignments and when they can begin.
 
 **Practice Question Assignment.** In courses with exams, I usually choose the ten hardest

@@ -172,6 +172,9 @@ history. Those belong in the appropriate technical documentation or changelog.
   acknowledgment item; do not turn it into a contract or platform-dependent graded activity.
 - Release quiz and exam feedback after all authorized testing arrangements close. BIOL 480 also
   follows its dated project sequence.
+- I usually use the same BPQ generators for Regular Assignments, Group Quizzes and Exams.
+  In most of my classes, I value practice and mastery over how quickly students process
+  new material.
 - My five assessment classifications are Regular Assignment, Practice Question Assignment, Bonus
   Assignment, Quiz, and Exam. List all five in the Assessment types overview for every course.
 - Courses with exams use Practice Question Assignments for focused preparation with selected

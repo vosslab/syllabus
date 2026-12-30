@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Explain how practicing on regular assignments prepares students for new versions of
+  the same problems on group quizzes and exams.
 - Clarify that all exams are in person and students work independently. Describe how
   lecture quizzes work in the shared assessment overview.
 - Explain how students take the same quiz individually and again in groups in both Spring lectures,
