@@ -11,23 +11,22 @@ responsible for attending class and checking both RU email and Blackboard regula
 
 --8<-- "spring_2027/shared/fragments/SYLLABUS_CHANGE_NOTICE.md"
 
-## Online course tools
-
-- **Blackboard** has course information, announcements, private course links and the official
-  gradebook.
-- **Online assignments.** Students use Blackboard Ultra. In BCHM 355/455, I may assign one
-  low-stakes activity on the Peptidyle Learning Engine (PLE). PLE is free for students.
-
-    Online assignments begin no earlier than Week 3. Course orientation and platform setup may
-    come earlier. I'll tell students where to complete and submit each assignment. If PLE is
-    unavailable, I'll announce an extension and provide a way to submit through Blackboard Ultra.
-
-- **Discord** is available for courses that use a course server. Find the invitation in Blackboard.
-
 ## Course format
 
-I hold all Spring 2027 lectures, labs, quizzes and exams in person. I use Zoom only for office
+I hold all Spring 2027 lectures, labs, group quizzes and exams in person. I use Zoom only for office
 hours.
 
 Each course's Course information page lists the meeting time, classroom and campus and explains
 how we spend our time together.
+
+## Online course tools
+
+- **Online assignments.** The Peptidyle Learning Engine (PLE) is the **primary platform**
+  for online assignments. PLE is free for students. **Blackboard Ultra is the backup.**
+
+    Online assignments begin no earlier than Week 3. Course orientation and platform setup may
+    come earlier. Each assignment includes submission instructions.
+
+- **Blackboard** has course information, announcements, private course links and the official
+  gradebook.
+- **Discord** is available for courses that use a course server. Find the invitation in Blackboard.

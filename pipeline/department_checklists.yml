@@ -418,9 +418,9 @@ items:
       - label: Coursework and grades
         path: ASSIGNMENTS_AND_GRADING/
     note: >-
-      Blackboard Ultra handles online assignments initially and if Peptidyle Learning Engine
-      is unavailable. BCHM 355/455 may use PLE for one low-stakes assignment. Quizzes and
-      exams are in person. Submission instructions vary by assignment.
+      Students use the Peptidyle Learning Engine (PLE) for online assignments. Blackboard
+      Ultra is the backup. Group quizzes and exams are in person. Submission
+      instructions vary by assignment.
   - id: late_work
     group: Suggested - Course policies
     label: Late assignments or missed exams

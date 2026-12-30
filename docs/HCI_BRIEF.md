@@ -22,9 +22,9 @@ offline reading and archival use.
 - Link earlier terms through labeled archive navigation. Keep the active courses and downloads
   prominent.
 - Describe what students use Blackboard for in the active term. In Spring 2027 it holds
-  announcements, the official gradebook, and private course links. Blackboard Ultra is the
-  initial and fallback platform for online assignments. The planned Peptidyle pilot and
-  in-person exams and quizzes are described in
+  announcements, the official gradebook, and private course links. Students use Peptidyle
+  Learning Engine for online assignments. Blackboard Ultra is the backup.
+  See the in-person exam and group quiz policy in
   [COURSE_DELIVERY.md](../site_docs/spring_2027/shared/policies/COURSE_DELIVERY.md).
 - Organize navigation by term, course, and task-oriented section.
 - Use subject-based course paths so cross-listed students recognize the course topic without one

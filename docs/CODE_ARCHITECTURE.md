@@ -76,8 +76,8 @@ selects only the universal overview and leaves detailed rules in course Markdown
 No quizzes or No exams notices from an incomplete plan. The model maps that closed YAML vocabulary to
 an ordered set of composite assessment sections. The universal overview is a separate student
 glossary that defines all five pedagogical assessment types on every course page: Regular
-Assignment, Practice Question Assignment, Bonus Assignment, Quiz, and Exam. Face-to-face and online
-exams are delivery variants of Exam rather than additional pedagogical types.
+Assignment, Practice Question Assignment, Bonus Assignment, Group Quiz, and Exam for Spring 2027.
+The frozen Fall 2026 overview uses Quiz.
 
 Each composite section owns one H2 root and may attach separately authored H3 topics derived from
 category presence or absence. The website hook and complete-document composer materialize the

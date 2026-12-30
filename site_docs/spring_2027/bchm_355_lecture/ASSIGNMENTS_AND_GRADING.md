@@ -41,9 +41,6 @@ Students solve problems on material covered in lecture, such as interpreting an 
 graph or predicting an amino acid's charge from its structure and the pH. These assignments
 prepare students for the kinds of questions they will see on quizzes and exams.
 
-Use Blackboard Ultra for lecture assignments unless I direct the class to the Peptidyle
-Learning Engine (PLE). If PLE is unavailable, use Blackboard Ultra.
-
 ### Protein Images
 
 Students use UCSF Chimera to make their own PNG image of an assigned molecular structure and

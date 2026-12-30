@@ -154,7 +154,5 @@ counts days attended independently of these scores.
   lists Mar 11 as Social Justice Day without a no-class designation. Both Thursday lectures
   currently meet. Check for exceptions and use the official May 4-10 final exam slots once
   available.
-- [ ] **PLE pilot.** Choose one low-stakes BCHM 355/455 assignment if the readiness checks
-  pass. Blackboard Ultra is already the default and fallback.
 - [ ] **Optional review.** Revisit the [draft learning framework](../../LEARNING_FRAMEWORK.md)
   when ready. The three student-facing sections are already present in every course.

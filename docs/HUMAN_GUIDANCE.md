@@ -147,8 +147,10 @@ history. Those belong in the appropriate technical documentation or changelog.
   semester end.
 - I am still choosing the assignment platform for all three Fall 2026 courses and am trying to
   build my own. I will not know the platform until after Labor Day at the earliest.
-- For Spring 2027, I plan to try my experimental Peptidyle Learning Engine (PLE) for assignments.
-  Blackboard Ultra assignments are my fallback. Leave LibreTexts ADAPT out of the Spring courses.
+- For Spring 2027, I use Peptidyle Learning Engine (PLE) for online assignments.
+  Blackboard Ultra is the backup.
+  Leave LibreTexts ADAPT out of the Spring courses.
+- When I say a PLE pilot, I mean about four or five Regular Assignments.
 - All my Spring 2027 classes meet in person. I use Zoom only for office hours.
 - I won't know Spring 2027 office hours until the semester starts.
 - Use the BCHM 356/456 lab absence policy for BIOL 301 lab as well.
@@ -176,7 +178,8 @@ history. Those belong in the appropriate technical documentation or changelog.
   In most of my classes, I value practice and mastery over how quickly students process
   new material.
 - My five assessment classifications are Regular Assignment, Practice Question Assignment, Bonus
-  Assignment, Quiz, and Exam. List all five in the Assessment types overview for every course.
+  Assignment, Group Quiz, and Exam. I no longer give regular quizzes. List all five in the
+  Assessment types overview for every course. Keep platform instructions in the course policies.
 - Courses with exams use Practice Question Assignments for focused preparation with selected
   challenging questions from covered material. In general, use the ten hardest questions from the
   unit as a study guide, worth 0.1 extra-credit point each and 1 point total.

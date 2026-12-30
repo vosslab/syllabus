@@ -2,6 +2,8 @@
 
 ### Behavior or Interface Changes
 
+- Name Group Quiz in the Spring assessment overview and keep platform instructions in
+  course policies. Identify PLE as the primary platform and Blackboard Ultra as the backup.
 - Explain how practicing on regular assignments prepares students for new versions of
   the same problems on group quizzes and exams.
 - Clarify that all exams are in person and students work independently. Describe how
@@ -70,9 +72,7 @@
 - Restore specific Spring assignments and deliverables from the instructor's course materials.
   The two preliminary lecture calendars list 38 topics and four open meeting slots. Each lab
   lists 14 regular meeting dates and a separate undated topic sequence.
-- For Spring, use Blackboard Ultra assignments initially and as the fallback. Plan one low-stakes
-  BCHM 355/455 assignment in Peptidyle Learning Engine after the pilot readiness checks. Exclude
-  LibreTexts ADAPT and hold all Spring quizzes and exams face-to-face.
+- Exclude LibreTexts ADAPT and hold all Spring quizzes and exams face-to-face.
 - Register Spring 2027 as the sole active term with four course directories. Preserve three Fall
   courses as a frozen public archive and build all seven registered PDF/DOCX pairs together with
   14 unique filenames, including separate BIOL 301-20A and -20B downloads.

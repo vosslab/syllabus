@@ -74,8 +74,9 @@ alone and adds neither detailed assessment fragments nor inferred No quizzes/No 
 Course Markdown supplies the confirmed rules; missing Spring details remain explicitly preliminary.
 
 This four-key detail-fragment vocabulary is separate from the student-facing taxonomy. The shared
-Assessment types overview appears in every course and always defines all five classifications:
-Regular Assignment, Practice Question Assignment, Bonus Assignment, Quiz, and Exam. Courses with
+Assessment types overview appears in every course. Spring 2027 uses Regular Assignment,
+Practice Question Assignment, Bonus Assignment, Group Quiz, and Exam. The frozen Fall 2026
+overview uses Quiz. Courses with
 exams use Practice Question Assignments, and any course with Regular Assignments may also use Bonus
 Assignments. Face-to-face and online exams are delivery variants of Exam.
 
