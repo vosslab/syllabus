@@ -15,10 +15,6 @@ The estimated total excludes extra credit and bonuses.
 
 <!-- course point plan from syllabus.yml -->
 
-**BCHM 355 and 455 grading.** Only BCHM 355 undergraduates receive **1 bonus point on
-every quiz**. I curve exam scores separately for BCHM 355 undergraduates and BCHM 455
-graduate students.
-
 Earn up to **12 points** for [extra-credit write-ups](../shared/policies/EXTRA_CREDIT.md).
 Each of the four categories is worth **3 points**.
 
@@ -73,12 +69,14 @@ about the course, a favorite local restaurant and something interesting they did
 The profile helps me put names to faces. For **Discord Signup**, students join the course server,
 where they can ask questions about lecture material and assignments.
 
-## Quizzes and exams
+--8<-- "spring_2027/shared/fragments/assessments/GROUP_QUIZZES.md"
 
-Students take all quizzes and exams in person. **Group Quizzes** cover recent material and give
-students practice comparing answers and explaining their reasoning. Students complete any
-individual and group portions in class. Each quiz's instructions explain the time limit
-and how the individual and group scores count.
+Only BCHM 355 students receive **1 bonus point per quiz**, even if they skip the group attempt.
+
+## Exams { #quizzes-and-exams }
+
+Students take exams in person. I curve exam scores separately for BCHM 355 undergraduates
+and BCHM 455 graduate students.
 
 Past exams have included multiple-choice and matching questions that apply the same ideas from
 assignments and quizzes to new problems, along with short answers that show how students reason

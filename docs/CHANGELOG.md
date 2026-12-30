@@ -1,3 +1,10 @@
+## 2026-12-30
+
+### Behavior or Interface Changes
+
+- Explain the individual and optional group attempts in both Spring lecture syllabi,
+  including the in-class procedure and a worked scoring example.
+
 ## 2026-12-23
 
 ### Behavior or Interface Changes

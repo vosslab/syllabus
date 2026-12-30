@@ -19,9 +19,11 @@ regardless of the point total.
 Tuesday and Thursday each count for &frac12; point. The two Thursday periods count as one
 attendance day. If you expect to miss class, contact me before lecture starts.
 
-## Exams and quizzes { #exams-quizzes-and-assignments }
+--8<-- "spring_2027/shared/fragments/assessments/GROUP_QUIZZES.md"
 
-Students take all quizzes and exams in person. Chapter numbers refer to OpenStax *Biology 2e*.
+## Exams { #exams-quizzes-and-assignments }
+
+Students take exams in person. Chapter numbers refer to OpenStax *Biology 2e*.
 The [lecture schedule](SCHEDULE.md) identifies the sections covered in each unit.
 
 - **Unit 1 Exam** covers the building blocks of life, macromolecules, cell structure,
@@ -31,9 +33,8 @@ The [lecture schedule](SCHEDULE.md) identifies the sections covered in each unit
 - **Unit 3 Exam** covers DNA replication, transcription, translation, gene regulation and
   viruses (main readings in chapters 14-17 and 21).
 
-Group quizzes check recent lecture material and readings, including facts students are expected
-to recall. On exams, students use those facts to work through problems, analyze evidence and
-explain their reasoning.
+On exams, students use the facts they recall on quizzes to work through problems, analyze
+evidence and explain their reasoning.
 
 ## Chapter assignments and discussion
 

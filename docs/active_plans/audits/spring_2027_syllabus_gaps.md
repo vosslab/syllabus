@@ -99,7 +99,7 @@ counts days attended independently of these scores.
   are open in the syllabus. The slide inventory treats them as tentative. Specify which
   Thursday period the exam uses and what happens in the other period. Give the Unit 3
   slot and say whether it serves as the final.
-- [ ] **Group quizzes.** Give dates and format.
+- [ ] **Group quizzes.** Give dates and confirm the estimated 20 and 15 minutes per attempt.
 - [ ] **Assignments.** Set the chapter assignment dates and deadlines for
   CREATE W1-W6. Allow time for W2 article approval before the second concept map.
 - [x] **W2 article selection.** [Paper Snapshot](https://vosslab.github.io/research-paper-analyzer/)
@@ -130,7 +130,7 @@ counts days attended independently of these scores.
 
 - [ ] **Feb 18 and Apr 1.** Fill both open Thursdays. Confirm exam dates, coverage,
   question formats and the final exam slot.
-- [ ] **Group Quizzes.** Give dates, duration, and how individual and group scores combine.
+- [ ] **Group quizzes.** Give dates and confirm the estimated 20 and 15 minutes per attempt.
 - [ ] **Graduate assignments.** Identify which assignments differ, how many bonus points
   BCHM 355 students can earn and whether they submit both versions or just the graduate one.
 - [ ] **Assignments.** Confirm the dates of lecture assignments and Protein
