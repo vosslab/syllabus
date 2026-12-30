@@ -2,7 +2,7 @@
 
 ### Behavior or Interface Changes
 
-- Explain the individual and optional group attempts in both Spring lecture syllabi,
+- Explain how students take the same quiz individually and again in groups in both Spring lectures,
   including the in-class procedure and a worked scoring example.
 
 ## 2026-12-23

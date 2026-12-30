@@ -14,8 +14,7 @@ question, for 1 point total.
 **Bonus Assignment.** In courses with Regular Assignments, I may offer optional extra-credit
 work outside the usual sequence.
 
-**Quiz.** Students take quizzes in person on recent material. If I offer a group portion,
-students complete that portion in person too.
+**Quiz.** Students take quizzes in person on recent material.
 
 **Exam.** Students take exams independently and in person.
 

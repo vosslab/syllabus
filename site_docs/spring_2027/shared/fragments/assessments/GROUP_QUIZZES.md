@@ -1,20 +1,24 @@
 ## Group quizzes
 
-Everyone takes the quiz individually first. **Only the group attempt is optional.**
-Both attempts take place in person during the same class. Each quiz covers recent lectures
-and readings. To prepare, finish the related assignments and practice explaining why each
-answer makes sense. If you expect to miss a quiz, contact me before it starts.
+Students take the same quiz twice during one class meeting, first individually and then
+in small groups.
 
-**Individual attempt (about 20 minutes).** Students work alone, hand in their quizzes and
-wait quietly until everyone finishes. Students keep phones, books and notes put away
-while classmates are still working.
+**Individual quiz.** I hand out a copy to each student. For 20 questions, I usually allow
+30 minutes. As students finish, they hand me their quizzes and wait quietly. Please keep
+phones, books and notes put away until everyone has finished.
 
-**Optional group attempt (about 15 minutes).** Once everyone has turned in the individual
-quiz, I give each group of three or four students a fresh copy of the same quiz. When answers
-differ, each student explains their reasoning. The group agrees on one set of answers and
-turns in one copy.
+**Group quiz.** Once I have all the quizzes, I give each group of three or four students
+a fresh copy of the same quiz. I usually allow 20 minutes for 20 questions. Each group
+turns in one set of answers.
 
-**How I grade it.** I average the individual and group scores for students who complete
-both attempts. Students who skip the group attempt keep their individual score.
-For example, an individual score of 14/20 and a group score of 20/20 give **17/20**
-before any bonus. Skipping the group attempt leaves the score at **14/20**.
+If three people picked B and one picked D, I want to hear why someone picked D. I also
+want to know why the other three picked B. A show of hands won't tell us who's right.
+
+**Quiz grade.** I average each student's score with the group's score. If a group earns
+20/20, a student who scored 14/20 alone earns **17/20** for the quiz. A classmate in
+the same group who scored 18/20 earns **19/20**. Both examples are before any bonus.
+Students who complete only the individual quiz keep their individual score.
+
+Quizzes cover recent lectures and readings. To prepare, work through the related
+assignments until you can explain your answers. If you expect to miss a quiz, let me
+know before it starts.

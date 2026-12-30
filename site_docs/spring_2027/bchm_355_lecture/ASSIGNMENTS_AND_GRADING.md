@@ -71,7 +71,7 @@ where they can ask questions about lecture material and assignments.
 
 --8<-- "spring_2027/shared/fragments/assessments/GROUP_QUIZZES.md"
 
-Only BCHM 355 students receive **1 bonus point per quiz**, even if they skip the group attempt.
+Only BCHM 355 students receive **1 bonus point per quiz**.
 
 ## Exams { #quizzes-and-exams }
 

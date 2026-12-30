@@ -157,6 +157,8 @@ history. Those belong in the appropriate technical documentation or changelog.
 - [Paper Snapshot](https://vosslab.github.io/research-paper-analyzer/) sets the W2
   article selection requirements for BIOL 301 lecture.
 - In Spring 2027, all my quizzes and exams will be face-to-face again.
+- Students take the same quiz twice in person. For 20 questions,
+  I usually allow 30 minutes individually and 20 minutes in groups.
 - Grade lecture attendance only, with 1 point per week. Students must attend at least
   two-thirds of lecture days to pass. BIOL 301 counts Tuesday and Thursday as half a point
   each, with both Thursday periods counted together. BCHM counts Thursday as 1 point.
